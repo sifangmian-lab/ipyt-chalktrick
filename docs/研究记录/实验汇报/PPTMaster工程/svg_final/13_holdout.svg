@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Microsoft YaHei" data-pptx-page-role="content">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<g id="heading" data-pptx-bounds="60 18 1160 138">
+<text x="64" y="43" font-size="18" fill="#006C61" font-weight="700">验证设计  /  S10</text>
+<text x="64" y="105" font-size="45" fill="#132C32" font-weight="700">按整条独立笔画做两级留出检验</text>
+<text x="66" y="148" font-size="22" fill="#40585A">先用实测力和轨迹检查沉积与成像，再检验完整链条。</text>
+</g>
+<g id="observed-input" data-pptx-bounds="66 190 545 320">
+<line x1="66" y1="199" x2="606" y2="199" stroke="#006C61" stroke-width="2" />
+<text x="66" y="247" font-size="30" fill="#132C32" font-weight="700">A   输入实测力与轨迹</text>
+<text x="66" y="310" font-size="18" fill="#006C61" font-weight="700">输入</text>
+<text x="66" y="345" font-size="23" fill="#132C32">同一次划线的力及轨迹</text>
+<text x="66" y="383" font-size="18" fill="#006C61" font-weight="700">预测</text>
+<text x="66" y="418" font-size="23" fill="#132C32">亮度曲线、峰位、痕长及强度积分</text>
+<text x="66" y="456" font-size="18" fill="#006C61" font-weight="700">偏差优先查</text>
+<text x="66" y="491" font-size="23" fill="#132C32">沉积规律、足迹和相机响应</text>
+</g>
+<g id="condition-input" data-pptx-bounds="654 190 545 320">
+<line x1="654" y1="199" x2="1194" y2="199" stroke="#006C61" stroke-width="2" />
+<text x="654" y="247" font-size="30" fill="#132C32" font-weight="700">B   输入驱动与边界</text>
+<text x="654" y="310" font-size="18" fill="#006C61" font-weight="700">输入</text>
+<text x="654" y="345" font-size="23" fill="#132C32">速度、夹持、初始状态等条件</text>
+<text x="654" y="383" font-size="18" fill="#006C61" font-weight="700">预测</text>
+<text x="654" y="418" font-size="23" fill="#132C32">力、运动、痕端及整条单痕曲线</text>
+<text x="654" y="456" font-size="18" fill="#006C61" font-weight="700">偏差优先查</text>
+<text x="654" y="491" font-size="23" fill="#132C32">力与运动失配时回查摩擦和柔度</text>
+</g>
+<g id="holdout-criteria" data-pptx-bounds="64 538 1152 96">
+<rect x="64" y="538" width="1152" height="87" fill="#E8F4EF" />
+<rect x="64" y="538" width="5" height="87" fill="#006C61" />
+<text font-size="23" fill="#132C32" x="84" y="572">正式留出检验前，用预试验确定重复性、测量误差和容许偏差。</text><text font-size="23" fill="#132C32" x="84" y="603">参数冻结后再预测新笔画，并对齐图像痕端、停滑与离面时刻。</text></g>
+<g id="footer" data-pptx-bounds="60 669 1160 38">
+<line x1="64" y1="674" x2="1216" y2="674" stroke="#C9D8D3" stroke-width="1" />
+<text x="64" y="699" font-size="15" fill="#40585A">验证依据  /  2026-11-05 研究计划 §3、§6</text>
+<text x="1216" y="699" font-size="15" fill="#40585A" text-anchor="end">13 / 16</text>
+</g>
+</svg>

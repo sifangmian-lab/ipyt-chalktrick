@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Microsoft YaHei" data-pptx-page-role="content">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background"/>
+<g id="heading" data-pptx-bounds="60 18 1160 138">
+<text x="64" y="43" font-size="18" fill="#006C61" font-weight="700">模型  /  粉末转移与观测</text>
+<text x="64" y="105" font-size="45" fill="#132C32" font-weight="700">两种粉末转移假设可以用扫速区分</text>
+<text x="66" y="148" font-size="22" fill="#40585A">在载荷相同且稳态摩擦系数可测的条件下，比较单位长度沉积量。</text>
+</g>
+<g id="m1-label" data-pptx-bounds="65 181 550 62">
+<text x="66" y="220" font-size="27" fill="#006C61" font-weight="700">M1  载荷 × 滑移速率</text>
+</g>
+<g id="m2-label" data-pptx-bounds="651 181 550 62">
+<text x="652" y="220" font-size="27" fill="#006C61" font-weight="700">M2  不可逆摩擦耗散</text>
+</g>
+<g id="m1-equation" data-pptx-replace-with="formula" data-pptx-x="65" data-pptx-y="246" data-pptx-width="550" data-pptx-height="77" data-pptx-bounds="65 246 550 77">
+<metadata type="application/json"><![CDATA[{"latex": "q_m=\\kappa N\\lvert v_{\\mathrm{rel}}\\rvert", "display": "block", "font_size": 34, "color": "#132C32", "align": "center"}]]></metadata>
+<text x="340.0" y="295.55" font-size="34" fill="#132C32" text-anchor="middle">qₘ = κ N |vᵣₑₗ|</text>
+</g>
+<g id="m2-equation" data-pptx-replace-with="formula" data-pptx-x="651" data-pptx-y="246" data-pptx-width="550" data-pptx-height="77" data-pptx-bounds="651 246 550 77">
+<metadata type="application/json"><![CDATA[{"latex": "q_m=\\beta P_{\\mathrm{diss}}", "display": "block", "font_size": 34, "color": "#132C32", "align": "center"}]]></metadata>
+<text x="926.0" y="295.55" font-size="34" fill="#132C32" text-anchor="middle">qₘ = β P diss</text>
+</g>
+<g id="m1-steady" data-pptx-bounds="65 334 550 67">
+<text x="66" y="369" font-size="22" fill="#132C32">稳态单位长度沉积量随载荷变化。</text>
+</g>
+<g id="m2-steady" data-pptx-bounds="651 334 550 67">
+<text x="652" y="369" font-size="22" fill="#132C32">稳态单位长度沉积量还随摩擦系数变化。</text>
+</g>
+<g id="observation-label" data-pptx-bounds="64 413 1151 57">
+<line x1="65" y1="420" x2="1214" y2="420" stroke="#C9D8D3" stroke-width="1"/>
+<text x="66" y="459" font-size="24" fill="#006C61" font-weight="700">沉积经足迹和相机映射为亮度</text>
+</g>
+<g id="observation-equation" data-pptx-replace-with="formula" data-pptx-x="65" data-pptx-y="477" data-pptx-width="1150" data-pptx-height="84" data-pptx-bounds="65 477 1150 84">
+<metadata type="application/json"><![CDATA[{"latex": "\\Sigma(\\mathbf r)=\\int q_m(t)K\\bigl(\\mathbf r-\\mathbf r_c(t)\\bigr)\\,\\mathrm{d}t,\\qquad B_{\\mathrm{pred}}=C[H*R(\\Sigma)]", "display": "block", "font_size": 31, "color": "#132C32", "align": "center"}]]></metadata>
+<text x="640.0" y="529.075" font-size="31" fill="#132C32" text-anchor="middle">Σ(r) = ∫ qₘ(t) K(r − r꜀(t)) dt，   Bpred = C[H ∗ R(Σ)]</text>
+</g>
+<g id="observation-legend" data-pptx-bounds="65 575 1145 73">
+<text x="66" y="611" font-size="23" fill="#40585A">K 为有效足迹，R 为表面光学响应，H 为光学模糊，C 为相机响应。</text>
+</g>
+<g id="footer" data-pptx-bounds="60 669 1160 38">
+<line x1="64" y1="674" x2="1216" y2="674" stroke="#C9D8D3" stroke-width="1"/>
+<text x="64" y="699" font-size="15" fill="#40585A">模型依据  /  2026-11-05 研究计划 §2.2–2.3</text>
+<text x="1216" y="699" font-size="15" fill="#40585A" text-anchor="end">10 / 16</text>
+</g>
+</svg>

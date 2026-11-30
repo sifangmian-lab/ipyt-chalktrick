@@ -1,0 +1,9 @@
+No,Filename,Width,Height,AspectRatio,PixelAspectRatio,SourceDisplayRatio,RatioSource,Format,HasTransparentPixels,UsageCount,DisplayRatioVariants,AssetKind,SvgRenderable,PptxNativeSupported,SizeKB,Category
+1,audio_marks.png,2560,1280,2.00,2.00,,native,PNG,False,1,,bitmap,True,True,352.8,Wide landscape
+2,e1_lugre.png,2090,1406,1.49,1.49,,native,PNG,False,1,,bitmap,True,True,369.2,Standard landscape
+3,endpoint_comparison.png,1920,1088,1.76,1.76,,native,PNG,False,1,,bitmap,True,True,177.1,Wide landscape
+4,s6b_contact.png,1950,1500,1.30,1.30,,native,PNG,False,1,,bitmap,True,True,162.2,Standard landscape
+5,s7_constitutive.png,1800,1200,1.50,1.50,,native,PNG,False,1,,bitmap,True,True,226.0,Standard landscape
+6,s8_forward.png,2100,1200,1.75,1.75,,native,PNG,False,1,,bitmap,True,True,299.9,Wide landscape
+7,stroke_profiles.png,1920,1280,1.50,1.50,,native,PNG,False,1,,bitmap,True,True,1337.3,Standard landscape
+8,v1_kc.png,2000,1328,1.51,1.51,,native,PNG,False,1,,bitmap,True,True,327.0,Wide landscape

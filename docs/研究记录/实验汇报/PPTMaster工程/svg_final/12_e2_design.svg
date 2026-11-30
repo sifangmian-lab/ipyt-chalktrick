@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Microsoft YaHei" data-pptx-page-role="content">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background"/>
+<g id="heading" data-pptx-bounds="60 18 1160 138">
+<text x="64" y="43" font-size="18" fill="#006C61" font-weight="700">下一步  /  E2 扫速与 E6-B 沉积</text>
+<text x="64" y="105" font-size="45" fill="#132C32" font-weight="700">一次稳态扫速同时标定摩擦并检验沉积</text>
+<text x="66" y="148" font-size="22" fill="#40585A">固定粉笔、板面、角度与载荷，测切向力、法向力和笔痕。</text>
+</g>
+<g id="sweep-design" data-pptx-bounds="65 186 1150 120">
+<text x="66" y="238" font-size="51" fill="#006C61" font-weight="700">5     10     20     50</text>
+<text x="516" y="237" font-size="25" fill="#132C32">mm/s  ·  每档独立重复 3 次</text>
+<text x="67" y="286" font-size="22" fill="#40585A">必要时补 100、200 mm/s，检验高速摩擦平台。</text>
+</g>
+<g id="ratio-heading" data-pptx-bounds="65 323 1145 62">
+<line x1="65" y1="328" x2="1214" y2="328" stroke="#C9D8D3" stroke-width="1"/>
+<text x="66" y="368" font-size="27" fill="#132C32" font-weight="700">单位长度沉积量之比（5 mm/s ÷ 50 mm/s）</text>
+</g>
+<g id="m1-ratio" data-pptx-replace-with="formula" data-pptx-x="64" data-pptx-y="402" data-pptx-width="421" data-pptx-height="79" data-pptx-bounds="64 402 421 79">
+<metadata type="application/json"><![CDATA[{"latex": "R_{\\mathrm{M1}}=1.00", "display": "block", "font_size": 35, "color": "#132C32", "align": "center"}]]></metadata>
+<text x="274.5" y="452.875" font-size="35" fill="#132C32" text-anchor="middle">R M1 = 1.00</text>
+</g>
+<g id="m2-ratio" data-pptx-replace-with="formula" data-pptx-x="512" data-pptx-y="402" data-pptx-width="690" data-pptx-height="79" data-pptx-bounds="512 402 690 79">
+<metadata type="application/json"><![CDATA[{"latex": "R_{\\mathrm{M2}}=\\frac{\\mu_{\\mathrm{ss}}(5)}{\\mu_{\\mathrm{ss}}(50)}", "display": "block", "font_size": 33, "color": "#132C32", "align": "center"}]]></metadata>
+<text x="857.0" y="452.225" font-size="33" fill="#132C32" text-anchor="middle">R M2 = μss(5) / μss(50)</text>
+</g>
+<g id="ratio-model-conditions" data-pptx-bounds="66 495 1145 49">
+<text x="67" y="528" font-size="22" fill="#40585A">M2 当前情景给出 1.13–1.32，正式对照用实测的稳态摩擦系数。</text>
+</g>
+<g id="e2-next" data-pptx-bounds="64 571 1152 65">
+<rect x="64" y="571" width="1152" height="56" fill="#E8F4EF"/>
+<rect x="64" y="571" width="5" height="56" fill="#006C61"/>
+<text x="84" y="605" font-size="23" fill="#132C32">若稳态比值在测量误差内无法区分两种模型，再测速度阶跃的瞬态响应。</text>
+</g>
+<g id="footer" data-pptx-bounds="60 669 1160 38">
+<line x1="64" y1="674" x2="1216" y2="674" stroke="#C9D8D3" stroke-width="1"/>
+<text x="64" y="699" font-size="15" fill="#40585A">试验设计  /  e2_speed_design.py · e2_steady_ratios.csv</text>
+<text x="1216" y="699" font-size="15" fill="#40585A" text-anchor="end">12 / 16</text>
+</g>
+</svg>

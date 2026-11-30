@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Microsoft YaHei" data-pptx-page-role="content">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<g id="heading" data-pptx-bounds="60 18 1160 138">
+<text x="64" y="43" font-size="18" fill="#006C61" font-weight="700">模型  /  动力学</text>
+<text x="64" y="105" font-size="45" fill="#132C32" font-weight="700">LuGre 动力学给出接触力和相对滑移</text>
+<text x="66" y="148" font-size="22" fill="#40585A">用接触内态描述预滑移，以 E1–E3 的独立测量约束参数。</text>
+</g>
+<g id="state-explanation" data-pptx-bounds="65 195 370 136">
+<text x="66" y="222" font-size="26" fill="#006C61" font-weight="700">接触内态</text>
+<text font-size="23" fill="#132C32" x="66" y="265">z 表示等效弹性变形。</text><text font-size="23" fill="#132C32" x="66" y="298">相对滑速决定内态演化。</text></g>
+<g id="force-explanation" data-pptx-bounds="65 343 370 136">
+<text x="66" y="370" font-size="26" fill="#006C61" font-weight="700">速度相关的摩擦力标度</text>
+<text font-size="23" fill="#132C32" x="66" y="413">滑速增加时，稳态系数</text><text font-size="23" fill="#132C32" x="66" y="446">由静摩擦值向动摩擦值过渡。</text></g>
+<g id="lugre-state" data-pptx-replace-with="formula" data-pptx-x="448" data-pptx-y="183" data-pptx-width="750" data-pptx-height="79" data-pptx-bounds="448 183 750 79">
+<metadata type="application/json">{"latex": "\\dot{z}=v_{\\mathrm{rel}}-\\frac{\\sigma_0\\lvert v_{\\mathrm{rel}}\\rvert}{G(v_{\\mathrm{rel}},N)}z", "display": "block", "font_size": 33, "color": "#132C32", "align": "center"}</metadata>
+<text x="823.0" y="233.225" font-size="33" fill="#132C32" text-anchor="middle">ż = vᵣₑₗ − σ₀ |vᵣₑₗ| z / G(vᵣₑₗ, N)</text>
+</g>
+<g id="lugre-force" data-pptx-replace-with="formula" data-pptx-x="448" data-pptx-y="267" data-pptx-width="750" data-pptx-height="73" data-pptx-bounds="448 267 750 73">
+<metadata type="application/json">{"latex": "F_r=\\sigma_0z+\\sigma_1\\dot{z}+\\sigma_2v_{\\mathrm{rel}}", "display": "block", "font_size": 33, "color": "#132C32", "align": "center"}</metadata>
+<text x="823.0" y="314.225" font-size="33" fill="#132C32" text-anchor="middle">Fᵣ = σ₀z + σ₁ż + σ₂vᵣₑₗ</text>
+</g>
+<g id="lugre-scale" data-pptx-replace-with="formula" data-pptx-x="448" data-pptx-y="383" data-pptx-width="750" data-pptx-height="90" data-pptx-bounds="448 383 750 90">
+<metadata type="application/json">{"latex": "G(v,N)=N\\left[\\mu_k+(\\mu_s-\\mu_k)e^{-(v/v_s)^2}\\right]", "display": "block", "font_size": 32, "color": "#132C32", "align": "center"}</metadata>
+<text x="823.0" y="438.4" font-size="32" fill="#132C32" text-anchor="middle">G(v, N) = N[μₖ + (μₛ − μₖ) exp(−(v/vₛ)²)]</text>
+</g>
+<g id="lugre-contact-limit" data-pptx-bounds="64 546 1152 65">
+<rect x="64" y="546" width="1152" height="56" fill="#E8F4EF" />
+<rect x="64" y="546" width="5" height="56" fill="#006C61" />
+<text x="84" y="580" font-size="23" fill="#132C32">这些关系用于接触状态。离面和再接触由接触条件处理。</text>
+</g>
+<g id="footer" data-pptx-bounds="60 669 1160 38">
+<line x1="64" y1="674" x2="1216" y2="674" stroke="#C9D8D3" stroke-width="1" />
+<text x="64" y="699" font-size="15" fill="#40585A">模型依据  /  v2_model.py · 2026-11-05 研究计划 §2.1</text>
+<text x="1216" y="699" font-size="15" fill="#40585A" text-anchor="end">09 / 16</text>
+</g>
+</svg>

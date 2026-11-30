@@ -1,0 +1,1 @@
+归档覆盖早期 v1 单次法向力下降段，可作刚度、正则化和初值敏感性参考。原图左列为模型代理幅值、右列按各曲线最大值归一。168 条有效曲线是完整 S1/S2 扫描的总覆盖量，原图是其中的刚度总览。数据：simulations/V1_kc_epsilon_intensity_2026-11-03/{结果说明.md,condition_summary.csv,verification.json}。

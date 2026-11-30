@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Microsoft YaHei" data-pptx-page-role="content">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<g id="heading" data-pptx-bounds="60 18 1160 138">
+<text x="64" y="43" font-size="18" fill="#006C61" font-weight="700">实验  /  E1 静摩擦</text>
+<text x="64" y="105" font-size="45" fill="#132C32" font-weight="700">斜面初测将静摩擦系数夹逼在约 0.686</text>
+<text x="66" y="148" font-size="22" fill="#40585A">同一粉笔–板面条件下，用不滑与起滑的高度读数夹逼阈值。</text>
+</g>
+<g id="height-inputs" data-pptx-bounds="65 200 337 170">
+<text x="66" y="227" font-size="26" fill="#006C61" font-weight="700">斜面几何</text>
+<text font-size="23" fill="#132C32" x="66" y="270">板长 60.0 cm</text><text font-size="23" fill="#132C32" x="66" y="303">下界最大值 33.9 cm</text><text font-size="23" fill="#132C32" x="66" y="336">上界最小值 34.0 cm</text></g>
+<g id="coefficient-result" data-pptx-bounds="562 207 633 124">
+<text x="563" y="253" font-size="51" fill="#006C61" font-weight="700">0.68477–0.68775</text>
+<text x="565" y="305" font-size="26" fill="#132C32">静摩擦系数的换算区间</text>
+</g>
+<g id="incline-equations" data-pptx-replace-with="formula" data-pptx-x="432" data-pptx-y="357" data-pptx-width="760" data-pptx-height="106" data-pptx-bounds="432 357 760 106">
+<metadata type="application/json">{"latex": "\\theta_c=\\arcsin\\!\\left(\\frac{h}{L}\\right),\\qquad \\mu_s=\\tan\\theta_c=\\frac{h}{\\sqrt{L^2-h^2}}", "display": "block", "font_size": 32, "color": "#132C32", "align": "center"}</metadata>
+<text x="812.0" y="420.4" font-size="32" fill="#132C32" text-anchor="middle">θc = arcsin(h/L)， μs = tan θc = h/√(L²−h²)</text>
+</g>
+<g id="e1-condition" data-pptx-bounds="64 533 1152 96">
+<rect x="64" y="533" width="1152" height="87" fill="#E8F4EF" />
+<rect x="64" y="533" width="5" height="87" fill="#006C61" />
+<text font-size="23" fill="#132C32" x="84" y="567">该区间来自所报界限，成立条件是这些读数夹逼同一个临界点。</text><text font-size="23" fill="#132C32" x="84" y="598">测高、板长与重复放置的不确定度仍待评估。</text></g>
+<g id="footer" data-pptx-bounds="60 669 1160 38">
+<line x1="64" y1="674" x2="1216" y2="674" stroke="#C9D8D3" stroke-width="1" />
+<text x="64" y="699" font-size="15" fill="#40585A">原始记录  /  E1_斜面静摩擦原始数据_2026-10-29.md</text>
+<text x="1216" y="699" font-size="15" fill="#40585A" text-anchor="end">06 / 16</text>
+</g>
+</svg>

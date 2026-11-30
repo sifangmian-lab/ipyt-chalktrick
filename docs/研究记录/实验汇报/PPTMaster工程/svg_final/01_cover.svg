@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Microsoft YaHei" data-pptx-page-role="cover">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#102C31" data-pptx-role="background"/>
+<g id="cover-title" data-pptx-bounds="70 122 1140 390">
+<text x="77" y="187" font-size="23" fill="#BCEDE0" font-weight="700">阶段汇报  /  2026 年 11 月 16 日</text>
+<line x1="79" y1="217" x2="231" y2="217" stroke="#BCEDE0" stroke-width="3"/>
+<text x="76" y="333" font-size="75" fill="#FFFFFF" font-weight="700">粉笔虚线如何形成</text>
+<text x="80" y="413" font-size="31" fill="#BCEDE0">单痕的强度、痕端与虚线的重复节奏</text>
+</g>
+<g id="footer" data-pptx-bounds="60 669 1160 38">
+<line x1="64" y1="674" x2="1216" y2="674" stroke="#39615C" stroke-width="1"/>
+<text x="64" y="699" font-size="15" fill="#BCEDE0">粉笔虚线项目组  /  实验与建模进展</text>
+<text x="1216" y="699" font-size="15" fill="#BCEDE0" text-anchor="end">01 / 16</text>
+</g>
+</svg>

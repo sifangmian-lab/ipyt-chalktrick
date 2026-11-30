@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Microsoft YaHei" data-pptx-page-role="ending">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#102C31" data-pptx-role="background" />
+<g id="heading" data-pptx-bounds="60 18 1160 138">
+<text x="64" y="43" font-size="18" fill="#BCEDE0" font-weight="700">研究路线</text>
+<text x="64" y="105" font-size="45" fill="#FFFFFF" font-weight="700">单痕验证之后，再检验虚线的重复周期</text>
+<text x="66" y="148" font-size="22" fill="#BCEDE0">把每一阶段的预测量与同一次实验对应起来。</text>
+</g>
+<g id="next-stage-1" data-pptx-bounds="65 180 1150 118">
+<line x1="65" y1="193" x2="1216" y2="193" stroke="#39615C" stroke-width="1" />
+<text x="65" y="245" font-size="30" fill="#FFFFFF" font-weight="700">标定摩擦、柔度和成像</text>
+<text x="66" y="283" font-size="20" fill="#BCEDE0">E1–E3 / E6</text>
+<text font-size="23" fill="#FFFFFF" x="610" y="242">完成 E2 四档扫速和 E3 柔度标定。</text><text font-size="23" fill="#FFFFFF" x="610" y="278">测足迹、相机响应和检测限。</text></g>
+<g id="next-stage-2" data-pptx-bounds="65 325 1150 118">
+<line x1="65" y1="338" x2="1216" y2="338" stroke="#39615C" stroke-width="1" />
+<text x="65" y="390" font-size="30" fill="#FFFFFF" font-weight="700">预测新工况下的一段短痕</text>
+<text x="66" y="428" font-size="20" fill="#BCEDE0">E4–E6 / S10</text>
+<text font-size="23" fill="#FFFFFF" x="610" y="387">同步获取力、运动和照片。</text><text font-size="23" fill="#FFFFFF" x="610" y="423">冻结参数后做单痕留出检验。</text></g>
+<g id="next-stage-3" data-pptx-bounds="65 470 1150 118">
+<line x1="65" y1="483" x2="1216" y2="483" stroke="#39615C" stroke-width="1" />
+<text x="65" y="535" font-size="30" fill="#FFFFFF" font-weight="700">检验整条虚线的重复节奏</text>
+<text x="66" y="573" font-size="20" fill="#BCEDE0">S9 / S10</text>
+<text font-size="23" fill="#FFFFFF" x="610" y="532">将加载、再滑移与接触状态跨周期传递。</text><text font-size="23" fill="#FFFFFF" x="610" y="568">对照点距、空白间隙和同步事件间隔。</text></g>
+<g id="footer" data-pptx-bounds="60 669 1160 38">
+<line x1="64" y1="674" x2="1216" y2="674" stroke="#39615C" stroke-width="1" />
+<text x="64" y="699" font-size="15" fill="#BCEDE0">阶段任务  /  E1–E6、S9–S10</text>
+<text x="1216" y="699" font-size="15" fill="#BCEDE0" text-anchor="end">14 / 16</text>
+</g>
+</svg>

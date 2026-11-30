@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" font-family="Microsoft YaHei" data-pptx-page-role="content">
+<rect id="page-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<g id="heading" data-pptx-bounds="60 18 1160 138">
+<text x="64" y="43" font-size="18" fill="#006C61" font-weight="700">研究问题</text>
+<text x="64" y="105" font-size="45" fill="#132C32" font-weight="700">单痕强度的正向预测链</text>
+<text x="66" y="148" font-size="22" fill="#40585A">给定速度、夹持与载荷，能否预测笔痕的亮度曲线和结束位置？</text>
+</g>
+<g id="prediction-step-1" data-pptx-bounds="64 250 264 222">
+<line x1="64" y1="268" x2="311" y2="268" stroke="#006C61" stroke-width="2" />
+<text x="64" y="318" font-size="29" fill="#132C32" font-weight="700">接触动力学</text>
+<text font-size="23" fill="#132C32" x="64" y="364">板速、夹持与载荷</text><text font-size="23" fill="#132C32" x="64" y="398">决定力和相对滑移</text><text x="64" y="457" font-size="18" fill="#006C61">E1–E3  摩擦与柔度</text>
+</g>
+<g id="link-1" data-pptx-bounds="329 250 30 42">
+<text x="334" y="277" font-size="24" fill="#006C61">→</text>
+</g>
+<g id="prediction-step-2" data-pptx-bounds="360 250 264 222">
+<line x1="360" y1="268" x2="607" y2="268" stroke="#006C61" stroke-width="2" />
+<text x="360" y="318" font-size="29" fill="#132C32" font-weight="700">粉末转移</text>
+<text font-size="23" fill="#132C32" x="360" y="364">用力与滑移估算</text><text font-size="23" fill="#132C32" x="360" y="398">每秒留在板上的粉末</text><text x="360" y="457" font-size="18" fill="#006C61">E2 / E6-B  判别 M1、M2</text>
+</g>
+<g id="link-2" data-pptx-bounds="625 250 30 42">
+<text x="630" y="277" font-size="24" fill="#006C61">→</text>
+</g>
+<g id="prediction-step-3" data-pptx-bounds="656 250 264 222">
+<line x1="656" y1="268" x2="903" y2="268" stroke="#006C61" stroke-width="2" />
+<text x="656" y="318" font-size="29" fill="#132C32" font-weight="700">足迹与成像</text>
+<text font-size="23" fill="#132C32" x="656" y="364">将沉积投影为</text><text font-size="23" fill="#132C32" x="656" y="398">照片上的亮度剖面</text><text x="656" y="457" font-size="18" fill="#006C61">E6 / S8  几何与光学</text>
+</g>
+<g id="link-3" data-pptx-bounds="921 250 30 42">
+<text x="926" y="277" font-size="24" fill="#006C61">→</text>
+</g>
+<g id="prediction-step-4" data-pptx-bounds="952 250 264 222">
+<line x1="952" y1="268" x2="1199" y2="268" stroke="#006C61" stroke-width="2" />
+<text x="952" y="318" font-size="29" fill="#132C32" font-weight="700">同步验证</text>
+<text font-size="23" fill="#132C32" x="952" y="364">预报峰位、痕长</text><text font-size="23" fill="#132C32" x="952" y="398">以及结束位置</text><text x="952" y="457" font-size="18" fill="#006C61">E4 / E5  力、运动、照片</text>
+</g>
+<g id="period-question" data-pptx-bounds="64 564 1152 65">
+<rect x="64" y="564" width="1152" height="56" fill="#E8F4EF" />
+<rect x="64" y="564" width="5" height="56" fill="#006C61" />
+<text x="84" y="598" font-size="23" fill="#132C32">完成单痕留出检验后，继续模拟加载、再滑移与接触变化，预测整条虚线的点距和空白。</text>
+</g>
+<g id="footer" data-pptx-bounds="60 669 1160 38">
+<line x1="64" y1="674" x2="1216" y2="674" stroke="#C9D8D3" stroke-width="1" />
+<text x="64" y="699" font-size="15" fill="#40585A">研究计划  /  2026-11-05 修订</text>
+<text x="1216" y="699" font-size="15" fill="#40585A" text-anchor="end">02 / 16</text>
+</g>
+</svg>

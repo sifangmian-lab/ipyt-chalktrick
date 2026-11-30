@@ -1,0 +1,466 @@
+{
+  "tests": [
+    {
+      "label": "incline 30deg",
+      "actual": 0.5773502691896257,
+      "expected": 0.5773502691896257
+    },
+    {
+      "label": "incline actual time",
+      "actual": 155,
+      "expected": 155
+    },
+    {
+      "label": "incline summary valid count",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "label": "geometry L400 h200",
+      "actual": 0.5773502691896258,
+      "expected": 0.5773502691896258
+    },
+    {
+      "label": "horizontal normal load",
+      "actual": 0.9810000000000001,
+      "expected": 0.981
+    },
+    {
+      "label": "horizontal mu",
+      "actual": 0.6197757390417941,
+      "expected": 0.6197757390417941
+    },
+    {
+      "label": "actual time",
+      "actual": 10.249999999999998,
+      "expected": 10.25
+    },
+    {
+      "label": "loading time",
+      "actual": 0.6999999999999993,
+      "expected": 0.7
+    },
+    {
+      "label": "out-of-window count",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "label": "in-window count",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "label": "two-trial mean",
+      "actual": 0.6666666666666665,
+      "expected": 0.6666666666666666
+    },
+    {
+      "label": "two-trial sample sd",
+      "actual": 0.0663137857993514,
+      "expected": 0.06631378579934999
+    },
+    {
+      "label": "upward pulling correction",
+      "actual": 0.6396752189670438,
+      "expected": 0.6396752189670439
+    },
+    {
+      "label": "uphill correction",
+      "actual": 0.5852327503183272,
+      "expected": 0.5852327503183273
+    }
+  ],
+  "schedule": [
+    {
+      "round": 1,
+      "sample": "S01",
+      "batch": 1,
+      "times": [
+        30,
+        10,
+        120,
+        60,
+        5,
+        2
+      ]
+    },
+    {
+      "round": 2,
+      "sample": "S02",
+      "batch": 1,
+      "times": [
+        10,
+        30,
+        120,
+        2,
+        5,
+        60
+      ]
+    },
+    {
+      "round": 3,
+      "sample": "S03",
+      "batch": 1,
+      "times": [
+        60,
+        5,
+        2,
+        30,
+        120,
+        10
+      ]
+    },
+    {
+      "round": 4,
+      "sample": "S01",
+      "batch": 1,
+      "times": [
+        5,
+        120,
+        2,
+        60,
+        10,
+        30
+      ]
+    },
+    {
+      "round": 5,
+      "sample": "S02",
+      "batch": 1,
+      "times": [
+        5,
+        2,
+        30,
+        60,
+        10,
+        120
+      ]
+    },
+    {
+      "round": 6,
+      "sample": "S03",
+      "batch": 1,
+      "times": [
+        120,
+        5,
+        60,
+        30,
+        10,
+        2
+      ]
+    },
+    {
+      "round": 7,
+      "sample": "S01",
+      "batch": 1,
+      "times": [
+        30,
+        60,
+        10,
+        2,
+        120,
+        5
+      ]
+    },
+    {
+      "round": 8,
+      "sample": "S02",
+      "batch": 1,
+      "times": [
+        10,
+        60,
+        5,
+        120,
+        2,
+        30
+      ]
+    },
+    {
+      "round": 9,
+      "sample": "S03",
+      "batch": 1,
+      "times": [
+        120,
+        5,
+        60,
+        30,
+        2,
+        10
+      ]
+    },
+    {
+      "round": 10,
+      "sample": "S01",
+      "batch": 1,
+      "times": [
+        10,
+        2,
+        60,
+        30,
+        5,
+        120
+      ]
+    },
+    {
+      "round": 11,
+      "sample": "S02",
+      "batch": 2,
+      "times": [
+        5,
+        30,
+        120,
+        60,
+        2,
+        10
+      ]
+    },
+    {
+      "round": 12,
+      "sample": "S03",
+      "batch": 2,
+      "times": [
+        120,
+        10,
+        30,
+        5,
+        2,
+        60
+      ]
+    },
+    {
+      "round": 13,
+      "sample": "S01",
+      "batch": 2,
+      "times": [
+        5,
+        30,
+        120,
+        2,
+        10,
+        60
+      ]
+    },
+    {
+      "round": 14,
+      "sample": "S02",
+      "batch": 2,
+      "times": [
+        120,
+        10,
+        30,
+        5,
+        2,
+        60
+      ]
+    },
+    {
+      "round": 15,
+      "sample": "S03",
+      "batch": 2,
+      "times": [
+        60,
+        30,
+        2,
+        120,
+        5,
+        10
+      ]
+    },
+    {
+      "round": 16,
+      "sample": "S01",
+      "batch": 2,
+      "times": [
+        5,
+        120,
+        10,
+        30,
+        60,
+        2
+      ]
+    },
+    {
+      "round": 17,
+      "sample": "S02",
+      "batch": 2,
+      "times": [
+        5,
+        30,
+        60,
+        120,
+        2,
+        10
+      ]
+    },
+    {
+      "round": 18,
+      "sample": "S03",
+      "batch": 2,
+      "times": [
+        120,
+        10,
+        5,
+        30,
+        2,
+        60
+      ]
+    },
+    {
+      "round": 19,
+      "sample": "S01",
+      "batch": 2,
+      "times": [
+        60,
+        30,
+        2,
+        5,
+        10,
+        120
+      ]
+    },
+    {
+      "round": 20,
+      "sample": "S02",
+      "batch": 2,
+      "times": [
+        120,
+        10,
+        5,
+        30,
+        60,
+        2
+      ]
+    },
+    {
+      "round": 21,
+      "sample": "S03",
+      "batch": 3,
+      "times": [
+        60,
+        10,
+        120,
+        30,
+        5,
+        2
+      ]
+    },
+    {
+      "round": 22,
+      "sample": "S01",
+      "batch": 3,
+      "times": [
+        120,
+        10,
+        30,
+        60,
+        2,
+        5
+      ]
+    },
+    {
+      "round": 23,
+      "sample": "S02",
+      "batch": 3,
+      "times": [
+        60,
+        5,
+        120,
+        10,
+        30,
+        2
+      ]
+    },
+    {
+      "round": 24,
+      "sample": "S03",
+      "batch": 3,
+      "times": [
+        120,
+        30,
+        60,
+        10,
+        5,
+        2
+      ]
+    },
+    {
+      "round": 25,
+      "sample": "S01",
+      "batch": 3,
+      "times": [
+        2,
+        120,
+        30,
+        60,
+        5,
+        10
+      ]
+    },
+    {
+      "round": 26,
+      "sample": "S02",
+      "batch": 3,
+      "times": [
+        2,
+        30,
+        10,
+        60,
+        5,
+        120
+      ]
+    },
+    {
+      "round": 27,
+      "sample": "S03",
+      "batch": 3,
+      "times": [
+        5,
+        60,
+        30,
+        120,
+        2,
+        10
+      ]
+    },
+    {
+      "round": 28,
+      "sample": "S01",
+      "batch": 3,
+      "times": [
+        2,
+        5,
+        60,
+        10,
+        120,
+        30
+      ]
+    },
+    {
+      "round": 29,
+      "sample": "S02",
+      "batch": 3,
+      "times": [
+        5,
+        30,
+        2,
+        10,
+        120,
+        60
+      ]
+    },
+    {
+      "round": 30,
+      "sample": "S03",
+      "batch": 3,
+      "times": [
+        60,
+        30,
+        10,
+        2,
+        120,
+        5
+      ]
+    }
+  ]
+}

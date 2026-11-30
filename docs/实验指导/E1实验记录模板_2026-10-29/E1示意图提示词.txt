@@ -1,0 +1,35 @@
+生成方式：内置 image_gen 工具。
+
+首次生成提示词
+
+Create a precise Chinese educational physics apparatus diagram for the user's E1 chalk–blackboard static friction experiment. Use case: scientific-educational. One high-resolution landscape infographic, roughly 3:2 aspect ratio, white background, clear crisp engineering linework, restrained dark navy text, green-black chalkboard surfaces, cream chalk contact pads, amber moving components, thin gray dimension lines. Large legible simplified Chinese labels; no watermark. This is a schematic, not a photographic product image.
+
+Main title: “E1 静摩擦实验装置示意”
+Two equally sized main panels at top, plus a compact timing strip spanning the bottom. A simple side view is essential so the contact geometry is unambiguous.
+
+LEFT PANEL title: “A 斜面法：测起滑基线”
+Draw a rigid chalkboard ramp rising from a fixed left hinge to an adjustable right support. Show the horizontal baseline underneath. A circular arc at the hinge marks θc between board and horizontal. Label left hinge “铰链”, right adjustable screw or lifting stage “缓慢升高”, sloping surface “黑板”. An arrow parallel to the board pointing down the ramp marks “起滑方向”.
+On the ramp sits a low center-of-gravity test assembly: small thin cream chalk pad underneath a thin rigid carrier and centered flat ballast. The pad alone touches the board; carrier, adhesive and ballast never touch board. Clearly label “粉笔接触片” and “低重心载片＋配重”. Draw a small magnified side-view contact detail if needed, highlighting that only the chalk pad touches the surface, with short caption “只有粉笔接触黑板”. Include a fixed camera on a separate tripod beside the apparatus, label “视频确定起滑时刻”, without confusing it with force sensor.
+Under this main drawing put the formula “μs = tan θc” and the instruction “放稳 → 等待 5 s → 匀速升角 → 记录起滑角”.
+Do not suggest a pull string or external pulling force for the incline experiment.
+
+RIGHT PANEL title: “B 水平牵引法：测时间依赖”
+Draw a level fixed blackboard with the same low center-of-gravity chalk-pad specimen resting on the board, on the left. To its right, a short nearly horizontal low-height pull line connects the specimen in series to a labeled small inline force sensor “力传感器”, then to a motorized linear stage OR a hand screw stage labeled “直线驱动／手动丝杆”. Show drive motion arrow to the right “缓慢增加拉力”. The pulling connection must be near the contact plane, not attached high on top of the ballast. The force sensor and drive are supported independently, not resting on the chalkboard rubbing surface. All sample contact with the board is through the chalk pad only.
+Draw free-body force arrows directly on the specimen: “mg” vertically down; “N” vertically up; “F” horizontally right; “摩擦力” horizontally left. Keep arrows and callouts separated and legible.
+Show sensor cable toward a small logger/laptop “采集器”, plus a camera on separate stand “视频”, with a subtle label “力与视频同步”.
+Under this drawing put “N = mg，μs = Fcrit / N” and the qualification “板面水平、牵引线平行板面时”.
+Add a short practical note “取起滑前阈值，保留原始力曲线”.
+
+BOTTOM TIMING STRIP title: “实际静止时间怎么记”
+Use one left-to-right timeline, three marked events in this exact chronological order:
+1. “t_stop” with Chinese label “试样最后停止”
+2. “t_restart” with label “驱动重启”
+3. “t_break” with label “试样再次起滑”
+The span from stop to restart is “等待阶段”; the span from restart to break is “加载阶段”. A clear bracket spanning stop ALL THE WAY to break labels “实际静止时间 t_actual = t_break − t_stop”. This bracket must include both waiting and loading phases. A separate shorter bracket restart-to-break labels “t_load”.
+Small final note: “加载时间也计入静止时间；不是只看设定等待值。”
+Do not invent numerical experimental results. Keep schematic clean, with generous whitespace and no decorative lab objects.
+
+局部校正提示词
+
+Edit this scientific E1 infographic with ONE precise correction. In the upper-left panel A, the short RED arrow labeled “起滑方向” currently points uphill to the upper right. REVERSE this single red arrow so it points DOWNHILL, to the LOWER LEFT, parallel to the inclined chalkboard, toward the left hinge. The triangular arrowhead must be on the lower-left end, and the tail must be on the upper-right end. Keep the “起滑方向” text legible. Keep all other drawings, Chinese labels, formulas, colors, white background, panel arrangement, timing diagram, and all other arrows unchanged. In particular, do not reverse the right-panel horizontal pulling arrow. This is a small localized physics correction only.
+
