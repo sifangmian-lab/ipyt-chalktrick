@@ -1,0 +1,28 @@
+{
+  "total_conditions": 171,
+  "valid_conditions": 168,
+  "invalid_conditions": [
+    "S1_fixed_N0_010",
+    "S1_fixed_N0_011",
+    "S1_fixed_N0_012"
+  ],
+  "valid_by_series": {
+    "S1_fixed_N0": 105,
+    "S1_fixed_delta0": 27,
+    "S2_epsilon": 36
+  },
+  "nbins": 400,
+  "sigma_bins": 2.0,
+  "rtol": 1e-11,
+  "atol": 1e-12,
+  "max_raw_conservation_error": 2.1538326677728037e-14,
+  "max_smoothed_conservation_error": 4.440892098500626e-16,
+  "max_archived_t_relative_difference": 2.137413037894831e-06,
+  "max_archived_I_relative_difference": 3.520881485985505e-05,
+  "max_archived_4001_I_relative_difference": 2.8492130210722166e-08,
+  "sources_sha256": {
+    "simulations\\S1_kc刚性极限收敛扫描\\fixed_N0\\S1_kc扫描_结果表.csv": "72383427f4bfd0ff645b5a631a7e082bd5b34a38ffe3c3bac94809b102946487",
+    "simulations\\S1_kc刚性极限收敛扫描\\fixed_delta0\\S1_kc扫描_结果表.csv": "ac1aaa01863d87d7688323ee95b818ec45aee6e44cdc396eb958fb6f29ee7b6c",
+    "simulations\\S2_ε灵敏度扫描\\S2_ε扫描_结果表.csv": "134d7a9e7adb3cd8d51404021c9b32e0ebf3d89c82535abaded10af94c1bda0a"
+  }
+}

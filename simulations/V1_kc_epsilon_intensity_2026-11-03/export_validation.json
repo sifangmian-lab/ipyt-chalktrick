@@ -1,0 +1,41 @@
+{
+  "conditions": 171,
+  "valid": 168,
+  "geometry_invalid": 3,
+  "individual_pngs": 168,
+  "family_pngs": 19,
+  "max_csv_conservation_error": 2.2537527399890678e-14,
+  "max_exported_trajectory_integral_relative_difference": 2.4544992967001633e-06,
+  "spatial_resolution_checks": [
+    {
+      "case_id": "S1_fixed_N0_007",
+      "relative_L1": 0.00031976393039605966,
+      "relative_peak_change": 0.002040227115085669
+    },
+    {
+      "case_id": "S1_fixed_N0_103",
+      "relative_L1": 6.020726805392603e-06,
+      "relative_peak_change": 3.7092723095266678e-06
+    },
+    {
+      "case_id": "S1_fixed_delta0_025",
+      "relative_L1": 0.001945514917143776,
+      "relative_peak_change": 0.08365624226190693
+    },
+    {
+      "case_id": "S2_epsilon_001",
+      "relative_L1": 0.00014885200103227395,
+      "relative_peak_change": 0.007221267855596736
+    },
+    {
+      "case_id": "S2_epsilon_019",
+      "relative_L1": 0.00038126257486052284,
+      "relative_peak_change": 0.011504905397923482
+    },
+    {
+      "case_id": "S2_epsilon_036",
+      "relative_L1": 2.415444286887373e-05,
+      "relative_peak_change": 1.2253839936970934e-05
+    }
+  ]
+}
