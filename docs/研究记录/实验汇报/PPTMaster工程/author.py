@@ -10,7 +10,7 @@ from pathlib import Path
 from PIL import Image
 
 PROJECT = Path(__file__).resolve().parent
-REPO = PROJECT.parents[2] / 'ipyt-chalktrick'
+REPO = PROJECT.parents[3]
 SVG = PROJECT / 'svg_output'
 INK = '#132C32'
 MUTED = '#40585A'

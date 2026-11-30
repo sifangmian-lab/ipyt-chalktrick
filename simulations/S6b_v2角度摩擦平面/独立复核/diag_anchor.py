@@ -6,10 +6,11 @@ B) initial acceleration / dN-dt at t=0 and a 0.1 ms transient for both anchors
 C) penalty cross-check at kn=2e6
 """
 import sys
+from pathlib import Path
 import time
 
 sys.dont_write_bytecode = True
-REPO = r"D:\vibelab\iypt\ipyt-chalktrick\code"
+REPO = str(Path(__file__).resolve().parents[3] / "code")
 sys.path.insert(0, REPO)
 import numpy as np  # noqa: E402
 from scipy.integrate import solve_ivp  # noqa: E402

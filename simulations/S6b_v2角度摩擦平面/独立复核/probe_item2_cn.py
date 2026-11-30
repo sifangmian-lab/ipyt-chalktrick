@@ -2,9 +2,10 @@
 """Item-2 robustness: is the 'contact separation before stop' sensitive to
 penalty contact damping cn / stiffness kn?  (claim is stated at kn=2e6, cn=1)"""
 import sys
+from pathlib import Path
 
 sys.dont_write_bytecode = True
-REPO = r"D:\vibelab\iypt\ipyt-chalktrick\code"
+REPO = str(Path(__file__).resolve().parents[3] / "code")
 sys.path.insert(0, REPO)
 import numpy as np  # noqa: E402
 import v2_model as vm  # noqa: E402

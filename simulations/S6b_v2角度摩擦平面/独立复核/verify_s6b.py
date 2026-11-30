@@ -19,11 +19,12 @@ import hashlib
 import json
 import os
 import sys
+from pathlib import Path
 import time
 
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = r"D:\vibelab\iypt\ipyt-chalktrick\code"
+REPO = str(Path(__file__).resolve().parents[3] / "code")
 VM_PATH = os.path.join(REPO, "v2_model.py")
 sys.path.insert(0, REPO)
 

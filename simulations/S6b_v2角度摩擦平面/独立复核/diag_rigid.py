@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """Diagnose rigid-contact early N spike / release for theta0 = 34/36/40 deg."""
 import sys
+from pathlib import Path
 
 sys.dont_write_bytecode = True
-REPO = r"D:\vibelab\iypt\ipyt-chalktrick\code"
+REPO = str(Path(__file__).resolve().parents[3] / "code")
 sys.path.insert(0, REPO)
 import numpy as np  # noqa: E402
 from scipy.integrate import solve_ivp  # noqa: E402

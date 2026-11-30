@@ -8,7 +8,7 @@ import sys
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1] / "ipyt-chalktrick"
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "simulations/V1_kc_epsilon_intensity_2026-11-03"
 sys.path.insert(0, str(ROOT / "code"))
 spec = importlib.util.spec_from_file_location("export_v1", ROOT / "code/export_v1_scan_intensity.py")

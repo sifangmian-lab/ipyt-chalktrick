@@ -3,7 +3,7 @@
 复核人：s6b-verifier（独立实现，仅读 `ipyt-chalktrick/code/v2_model.py` 接口/公式，
 未读 lead 脚本，未修改仓库任何文件；`v2_model.py` sha256 = `41a4d297b5c7a9ba…` 前后一致）。
 
-脚本目录：`D:\vibelab\iypt\_verify_s6b\`
+本报告的复核脚本和输出位于同一目录。
 - `verify_s6b.py`：第 1–4 项主复核（可 `python -X utf8 verify_s6b.py 1 2 3 4` 复跑，18.2 s）
 - `diag_rigid.py`、`diag_anchor.py`、`diag_anchor2.py`：刚性接触初始瞬态诊断
 - `probe_conv.py`：mu 口径判定；`probe_item2_cn.py`：罚接触 cn/kn 稳健性

@@ -11,9 +11,10 @@ For both, identical copied rhs and added terminal events N>25 / |v_rel|>2.5 /
 N<0 (release).  Also prints the affine-solve slope dN/dy_anchor vs theta.
 """
 import sys
+from pathlib import Path
 
 sys.dont_write_bytecode = True
-REPO = r"D:\vibelab\iypt\ipyt-chalktrick\code"
+REPO = str(Path(__file__).resolve().parents[3] / "code")
 sys.path.insert(0, REPO)
 import numpy as np  # noqa: E402
 from scipy.integrate import solve_ivp  # noqa: E402

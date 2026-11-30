@@ -2,3 +2,8 @@ __pycache__/
 *.pyc
 eq_tex/
 .DS_Store
+
+# Local credentials, third-party installations and historical upload receipts
+/docs/研究记录/仅本机/
+/code/tools/Mixly/
+/docs/研究记录/本地归档/发布记录/

@@ -1,9 +1,9 @@
 import fs from 'node:fs/promises';
 import { createRequire } from 'node:module';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 const runtimeRequire = createRequire('C:/Users/29125/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/.resolver.cjs');
 const { Workbook, SpreadsheetFile } = await import(pathToFileURL(runtimeRequire.resolve('@oai/artifact-tool')).href);
-const dir = 'D:/vibelab/iypt/outputs/e1_20261029';
+const dir = fileURLToPath(new URL('.', import.meta.url));
 const wb = Workbook.create();
 const names = ['结果与流程','斜面记录','水平记录','装置与标定'];
 const [summary,incline,horizontal,cal] = names.map(n=>wb.worksheets.add(n));

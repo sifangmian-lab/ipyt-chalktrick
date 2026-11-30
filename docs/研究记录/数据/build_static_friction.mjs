@@ -1,13 +1,13 @@
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const runtimeRequire = createRequire('C:/Users/29125/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/.resolver.cjs');
 const { Workbook, SpreadsheetFile } = await import(pathToFileURL(runtimeRequire.resolve('@oai/artifact-tool')).href);
-const out = 'D:/vibelab/iypt/outputs/01a18781-24cd-73d1-96d2-4f0ee4d0088a';
-const recordPath = 'D:/vibelab/iypt/ipyt-chalktrick/docs/研究记录/E1_斜面静摩擦原始数据_2026-10-29.md';
-const workbookPath = `${out}/黑板与粉笔_静摩擦原始数据与计算.xlsx`;
+const out = fileURLToPath(new URL('.', import.meta.url));
+const recordPath = fileURLToPath(new URL('../E1_斜面静摩擦原始数据_2026-10-29.md', import.meta.url));
+const workbookPath = fileURLToPath(new URL('E1_斜面静摩擦_2026-10-29.xlsx', import.meta.url));
 const upper = [37.4, 35.5, 35.0, 34.5, 34.0];
 const lower = [33.6, 33.8, 33.9];
 const boardLength = 60.0;

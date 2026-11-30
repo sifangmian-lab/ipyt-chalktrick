@@ -7,10 +7,11 @@ Conventions probed:
   C_equal   : mu_k = mu_s
 """
 import sys
+from pathlib import Path
 import time
 
 sys.dont_write_bytecode = True
-REPO = r"D:\vibelab\iypt\ipyt-chalktrick\code"
+REPO = str(Path(__file__).resolve().parents[3] / "code")
 sys.path.insert(0, REPO)
 import numpy as np  # noqa: E402
 import v2_model as vm  # noqa: E402
