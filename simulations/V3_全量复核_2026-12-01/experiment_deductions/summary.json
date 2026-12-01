@@ -1,0 +1,152 @@
+{
+  "max_analytical_vs_numerical_jacobian_rel_err": 1.0057505285096247e-09,
+  "eq7_rows": 36,
+  "eq6_rows": 30,
+  "eq10_rows": 30,
+  "eq14_speed_rows": 36,
+  "eq14_param_rows": 82,
+  "nominal_mu062_speed_scan": [
+    {
+      "speed_mm_s": 5.0,
+      "theta0_eq_deg": 31.000831367938584,
+      "max_real_s_inv": 1042.6818854992691,
+      "osc_freq_hz": 2529.995906490555,
+      "pred_wavelength_mm": 0.0019762877825900017,
+      "unstable": true,
+      "loop_area_norm": -0.009553133921471295,
+      "regime": "MechA_Stribeck"
+    },
+    {
+      "speed_mm_s": 10.0,
+      "theta0_eq_deg": 29.04269117309689,
+      "max_real_s_inv": 1598.1056761721125,
+      "osc_freq_hz": 2462.0325388574347,
+      "pred_wavelength_mm": 0.004061684743062226,
+      "unstable": true,
+      "loop_area_norm": -0.015824106388924928,
+      "regime": "MechA_Stribeck"
+    },
+    {
+      "speed_mm_s": 20.0,
+      "theta0_eq_deg": 27.31612778164848,
+      "max_real_s_inv": 458.69656602759676,
+      "osc_freq_hz": 2415.272136685917,
+      "pred_wavelength_mm": 0.008280640386736184,
+      "unstable": true,
+      "loop_area_norm": -0.018635209118658264,
+      "regime": "MechA_Stribeck"
+    },
+    {
+      "speed_mm_s": 50.0,
+      "theta0_eq_deg": 27.224128603105996,
+      "max_real_s_inv": 9.459326474520534,
+      "osc_freq_hz": 2414.6904329425806,
+      "pred_wavelength_mm": 0.02070658802381935,
+      "unstable": true,
+      "loop_area_norm": -0.01876826756825003,
+      "regime": "MechB_HighSpeedPlateau"
+    },
+    {
+      "speed_mm_s": 200.0,
+      "theta0_eq_deg": 27.224128603036174,
+      "max_real_s_inv": 16.335855851687295,
+      "osc_freq_hz": 2415.742984362945,
+      "pred_wavelength_mm": 0.0827902642353081,
+      "unstable": true,
+      "loop_area_norm": -0.01971667348271878,
+      "regime": "MechB_HighSpeedPlateau"
+    },
+    {
+      "speed_mm_s": 500.0,
+      "theta0_eq_deg": 27.224128603036174,
+      "max_real_s_inv": 18.47045706829035,
+      "osc_freq_hz": 2416.621854931273,
+      "pred_wavelength_mm": 0.20690038823397947,
+      "unstable": true,
+      "loop_area_norm": -0.015316534395259452,
+      "regime": "MechB_HighSpeedPlateau"
+    },
+    {
+      "speed_mm_s": 1000.0,
+      "theta0_eq_deg": 27.224128603036174,
+      "max_real_s_inv": 19.251254903001943,
+      "osc_freq_hz": 2416.753076315227,
+      "pred_wavelength_mm": 0.4137783085083227,
+      "unstable": true,
+      "loop_area_norm": -0.011419714808297376,
+      "regime": "MechB_HighSpeedPlateau"
+    }
+  ],
+  "e1_mu0686_speed_scan": [
+    {
+      "speed_mm_s": 5.0,
+      "theta0_eq_deg": 33.14192662609267,
+      "max_real_s_inv": 1312.5376673152593,
+      "osc_freq_hz": 2597.6684546979313,
+      "pred_wavelength_mm": 0.0019248029866773058,
+      "unstable": true,
+      "loop_area_norm": -0.005121707754908931,
+      "regime": "MechA_Stribeck"
+    },
+    {
+      "speed_mm_s": 10.0,
+      "theta0_eq_deg": 30.10826106295909,
+      "max_real_s_inv": 2105.7703067672,
+      "osc_freq_hz": 2491.004554764928,
+      "pred_wavelength_mm": 0.00401444468693221,
+      "unstable": true,
+      "loop_area_norm": -0.014421600089821135,
+      "regime": "MechA_Stribeck"
+    },
+    {
+      "speed_mm_s": 20.0,
+      "theta0_eq_deg": 27.371470983078257,
+      "max_real_s_inv": 656.7117406287946,
+      "osc_freq_hz": 2415.7553105863876,
+      "pred_wavelength_mm": 0.008278984180374338,
+      "unstable": true,
+      "loop_area_norm": -0.019114442901750694,
+      "regime": "MechA_Stribeck"
+    },
+    {
+      "speed_mm_s": 50.0,
+      "theta0_eq_deg": 27.22412860314805,
+      "max_real_s_inv": 9.4593266651688,
+      "osc_freq_hz": 2414.690432938003,
+      "pred_wavelength_mm": 0.020706588023858604,
+      "unstable": true,
+      "loop_area_norm": -0.01876826757454763,
+      "regime": "MechB_HighSpeedPlateau"
+    },
+    {
+      "speed_mm_s": 200.0,
+      "theta0_eq_deg": 27.224128603036174,
+      "max_real_s_inv": 16.335855851687295,
+      "osc_freq_hz": 2415.742984362945,
+      "pred_wavelength_mm": 0.0827902642353081,
+      "unstable": true,
+      "loop_area_norm": -0.01971667348271878,
+      "regime": "MechB_HighSpeedPlateau"
+    },
+    {
+      "speed_mm_s": 500.0,
+      "theta0_eq_deg": 27.224128603036174,
+      "max_real_s_inv": 18.47045706829035,
+      "osc_freq_hz": 2416.621854931273,
+      "pred_wavelength_mm": 0.20690038823397947,
+      "unstable": true,
+      "loop_area_norm": -0.015316534395259452,
+      "regime": "MechB_HighSpeedPlateau"
+    },
+    {
+      "speed_mm_s": 1000.0,
+      "theta0_eq_deg": 27.224128603036174,
+      "max_real_s_inv": 19.251254903001943,
+      "osc_freq_hz": 2416.753076315227,
+      "pred_wavelength_mm": 0.4137783085083227,
+      "unstable": true,
+      "loop_area_norm": -0.011419714808297376,
+      "regime": "MechB_HighSpeedPlateau"
+    }
+  ]
+}

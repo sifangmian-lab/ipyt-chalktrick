@@ -187,15 +187,63 @@ def test_v2_s6b():
           f"post|v|={post:.3f} m/s")
 
 
+# ---------------- 6. v3 偏心双正交弹簧模型回归（2026-12-01 新增） ----------------
+def test_v3_benchmark():
+    import v3_single_mark as v3
+    import v3_experiment_deductions as v3exp
+
+    # 6.1 静平衡与名义单痕（DOP853）
+    p = v3.Parameters()
+    model = v3.Benchmark(p)
+    f0, tau0, zdot0 = model.loads(model.initial, 0.0)
+    check("v3 初态静平衡（合力/合力矩/ż）",
+          np.max(np.abs(f0)) < 1e-10 and abs(tau0) < 1e-11 and zdot0 == 0.0,
+          f"|F|={np.max(np.abs(f0)):.2e}, |τ|={abs(tau0):.2e}")
+
+    sol, end, events = v3.integrate(model, max_step=10e-6)
+    summary, _, _ = v3.analyze(model, sol, end, events)
+    check("v3 名义单痕首停 2.364 ms / 0.553 mm / 7.652 N",
+          end == "first_velocity_zero"
+          and abs(summary["end_time_s"] * 1e3 - 2.363553) < 1e-3
+          and abs(summary["span_m"] * 1e3 - 0.552922) < 1e-3
+          and abs(summary["normal_at_end_n"] - 7.651790) < 1e-3,
+          f"t={summary['end_time_s']*1e3:.4f} ms, span={summary['span_m']*1e3:.4f} mm, N={summary['normal_at_end_n']:.3f} N")
+    check("v3 名义单痕能量与空间分箱守恒",
+          summary["energy_balance_relative_error"] < 1e-5
+          and summary["spatial_mapping_relative_error"] < 1e-10
+          and summary["coordinate_error_m"] < 1e-9,
+          f"E_err={summary['energy_balance_relative_error']:.2e}, map_err={summary['spatial_mapping_relative_error']:.2e}")
+
+    # 6.2 v3 刚性接触基准
+    p_rig = v3.Parameters(rigid=True)
+    m_rig = v3.Benchmark(p_rig)
+    sol_r, end_r, ev_r = v3.integrate(m_rig, max_step=10e-6)
+    sum_r, _, _ = v3.analyze(m_rig, sol_r, end_r, ev_r)
+    check("v3 刚性接触首停 1.976 ms / 0.533 mm / 7.129 N",
+          end_r == "first_velocity_zero"
+          and abs(sum_r["end_time_s"] * 1e3 - 1.976) < 0.002
+          and abs(sum_r["span_m"] * 1e3 - 0.533) < 0.002
+          and abs(sum_r["normal_at_end_n"] - 7.129) < 0.005,
+          f"t={sum_r['end_time_s']*1e3:.4f} ms, span={sum_r['span_m']*1e3:.4f} mm, N={sum_r['normal_at_end_n']:.3f} N")
+
+    # 6.3 v3 稳滑平衡与式（14）7x7 线性化雅可比自洽
+    _, m_eq, th0, mu0, dmu = v3exp.steady_equilibrium_params(p)
+    A = v3exp.analytical_jacobian_eq14(m_eq, th0, mu0, dmu)
+    J = v3exp.numerical_jacobian(m_eq)
+    j_err = float(np.max(np.abs(A - J)) / max(np.max(np.abs(A)), 1.0))
+    check("v3 式(14)解析与数值 7x7 雅可比一致", j_err < 1e-7, f"rel_err={j_err:.2e}")
+
+
 if __name__ == "__main__":
     print("=" * 68)
-    print("回归测试：v1 基准 / v2 基线 / v2 刚性接触 / v2 S6b 角度—摩擦 / I(ξ) 后处理")
+    print("回归测试：v1 / v2 / v3 基准与 I(ξ) 后处理")
     print("=" * 68)
     test_deposit_profile()
     test_v1_nominal()
     test_v2_baseline()
     test_v2_rigid()
     test_v2_s6b()
+    test_v3_benchmark()
     print("-" * 68)
     if FAIL:
         print(f"结果：{len(FAIL)} 项失败 -> {FAIL}")
