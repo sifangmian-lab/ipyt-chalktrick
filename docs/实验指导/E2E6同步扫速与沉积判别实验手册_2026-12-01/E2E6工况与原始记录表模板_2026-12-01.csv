@@ -1,0 +1,36 @@
+﻿RunID,Date,Block,ChalkID,ClampType,Temp_C,RH_pct,L_mm,a_mm,b_mm,Mass_g,Target_N,Target_U_mm_s,Stroke_mm,Wait_s,Force_SampleRate_Hz,ZeroDrift_N,Steady_N0_N,Steady_R0_N,Mu_Force,R_CV_pct,Meas_U_mm_s,U_Fluct_pct,Theta0_deg,Mu_Lock,SlideMode,Cam_ISO,Shutter_0EV,Scale_px_per_mm,RegResid_px,MaxPixel,I_line_0EV,ExposureDiff_pct,ForceFile,VideoFile,EmptyImg,MarkImg_0EV,Valid,Notes
+A2_OPT_YYYYMMDD_N4_V50_C01_R1,YYYY-MM-DD,A2-Opt,C01,coincident_spring/rigid,,,,,,,4.0,50,180,5,1000,,,,,,,,,,,,,,,,,,,,,,1,光学重复性门槛测试1/5（目标CV<=5%）
+A2_OPT_YYYYMMDD_N4_V50_C01_R2,YYYY-MM-DD,A2-Opt,C01,coincident_spring/rigid,,,,,,,4.0,50,180,5,1000,,,,,,,,,,,,,,,,,,,,,,1,光学重复性门槛测试2/5
+A2_OPT_YYYYMMDD_N4_V50_C01_R3,YYYY-MM-DD,A2-Opt,C01,coincident_spring/rigid,,,,,,,4.0,50,180,5,1000,,,,,,,,,,,,,,,,,,,,,,1,光学重复性门槛测试3/5
+A2_OPT_YYYYMMDD_N4_V50_C01_R4,YYYY-MM-DD,A2-Opt,C01,coincident_spring/rigid,,,,,,,4.0,50,180,5,1000,,,,,,,,,,,,,,,,,,,,,,1,光学重复性门槛测试4/5
+A2_OPT_YYYYMMDD_N4_V50_C01_R5,YYYY-MM-DD,A2-Opt,C01,coincident_spring/rigid,,,,,,,4.0,50,180,5,1000,,,,,,,,,,,,,,,,,,,,,,1,光学重复性门槛测试5/5
+E2B_YYYYMMDD_N4_V20_C01_R1,YYYY-MM-DD,B1-Core,C01,coincident_spring/rigid,,,,,,,4.0,20,100,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次1随机顺序：20->5->50->10
+E2B_YYYYMMDD_N4_V05_C01_R1,YYYY-MM-DD,B1-Core,C01,coincident_spring/rigid,,,,,,,4.0,5,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次1（M1/M2核心低速档）
+E2B_YYYYMMDD_N4_V50_C01_R1,YYYY-MM-DD,B1-Core,C01,coincident_spring/rigid,,,,,,,4.0,50,180,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次1（M1/M2核心高速对照档）
+E2B_YYYYMMDD_N4_V10_C01_R1,YYYY-MM-DD,B1-Core,C01,coincident_spring/rigid,,,,,,,4.0,10,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次1
+E2B_YYYYMMDD_N4_V50_C02_R2,YYYY-MM-DD,B1-Core,C02,coincident_spring/rigid,,,,,,,4.0,50,180,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次2随机顺序：50->10->5->20
+E2B_YYYYMMDD_N4_V10_C02_R2,YYYY-MM-DD,B1-Core,C02,coincident_spring/rigid,,,,,,,4.0,10,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次2
+E2B_YYYYMMDD_N4_V05_C02_R2,YYYY-MM-DD,B1-Core,C02,coincident_spring/rigid,,,,,,,4.0,5,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次2
+E2B_YYYYMMDD_N4_V20_C02_R2,YYYY-MM-DD,B1-Core,C02,coincident_spring/rigid,,,,,,,4.0,20,100,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次2
+E2B_YYYYMMDD_N4_V10_C03_R3,YYYY-MM-DD,B1-Core,C03,coincident_spring/rigid,,,,,,,4.0,10,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次3随机顺序：10->50->20->5
+E2B_YYYYMMDD_N4_V50_C03_R3,YYYY-MM-DD,B1-Core,C03,coincident_spring/rigid,,,,,,,4.0,50,180,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次3
+E2B_YYYYMMDD_N4_V20_C03_R3,YYYY-MM-DD,B1-Core,C03,coincident_spring/rigid,,,,,,,4.0,20,100,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次3
+E2B_YYYYMMDD_N4_V05_C03_R3,YYYY-MM-DD,B1-Core,C03,coincident_spring/rigid,,,,,,,4.0,5,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次3
+E2B_YYYYMMDD_N2_V05_C01_R1,YYYY-MM-DD,B1-Core,C01,coincident_spring/rigid,,,,,,,2.0,5,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次4随机顺序：5->20->10->50
+E2B_YYYYMMDD_N2_V20_C01_R1,YYYY-MM-DD,B1-Core,C01,coincident_spring/rigid,,,,,,,2.0,20,100,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次4
+E2B_YYYYMMDD_N2_V10_C01_R1,YYYY-MM-DD,B1-Core,C01,coincident_spring/rigid,,,,,,,2.0,10,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次4
+E2B_YYYYMMDD_N2_V50_C01_R1,YYYY-MM-DD,B1-Core,C01,coincident_spring/rigid,,,,,,,2.0,50,180,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次4
+E2B_YYYYMMDD_N2_V10_C02_R2,YYYY-MM-DD,B1-Core,C02,coincident_spring/rigid,,,,,,,2.0,10,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次5随机顺序：10->5->50->20
+E2B_YYYYMMDD_N2_V05_C02_R2,YYYY-MM-DD,B1-Core,C02,coincident_spring/rigid,,,,,,,2.0,5,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次5
+E2B_YYYYMMDD_N2_V50_C02_R2,YYYY-MM-DD,B1-Core,C02,coincident_spring/rigid,,,,,,,2.0,50,180,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次5
+E2B_YYYYMMDD_N2_V20_C02_R2,YYYY-MM-DD,B1-Core,C02,coincident_spring/rigid,,,,,,,2.0,20,100,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次5
+E2B_YYYYMMDD_N2_V50_C03_R3,YYYY-MM-DD,B1-Core,C03,coincident_spring/rigid,,,,,,,2.0,50,180,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次6随机顺序：50->20->5->10
+E2B_YYYYMMDD_N2_V20_C03_R3,YYYY-MM-DD,B1-Core,C03,coincident_spring/rigid,,,,,,,2.0,20,100,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次6
+E2B_YYYYMMDD_N2_V05_C03_R3,YYYY-MM-DD,B1-Core,C03,coincident_spring/rigid,,,,,,,2.0,5,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次6
+E2B_YYYYMMDD_N2_V10_C03_R3,YYYY-MM-DD,B1-Core,C03,coincident_spring/rigid,,,,,,,2.0,10,70,5,1000,,,,,,,,,,,,,,,,,,,,,,1,轮次6
+B2S_YYYYMMDD_N4_V05_C01_R1,YYYY-MM-DD,B2-Start,C01,coincident_spring/rigid,,,,,,,4.0,5,30,5,2000,,,,,,,,,,,,,,,,,,,,,,1,零初载起笔s^2爬坡1/3（确认|Ri|<0.05G）
+B2S_YYYYMMDD_N4_V05_C02_R2,YYYY-MM-DD,B2-Start,C02,coincident_spring/rigid,,,,,,,4.0,5,30,5,2000,,,,,,,,,,,,,,,,,,,,,,1,零初载起笔s^2爬坡2/3
+B2S_YYYYMMDD_N4_V05_C03_R3,YYYY-MM-DD,B2-Start,C03,coincident_spring/rigid,,,,,,,4.0,5,30,5,2000,,,,,,,,,,,,,,,,,,,,,,1,零初载起笔s^2爬坡3/3
+B2S_YYYYMMDD_N4_V20_C01_R1,YYYY-MM-DD,B2-Start,C01,coincident_spring/rigid,,,,,,,4.0,20,40,5,2000,,,,,,,,,,,,,,,,,,,,,,1,零初载起笔s^2爬坡20mm/s 1/3
+B2S_YYYYMMDD_N4_V20_C02_R2,YYYY-MM-DD,B2-Start,C02,coincident_spring/rigid,,,,,,,4.0,20,40,5,2000,,,,,,,,,,,,,,,,,,,,,,1,零初载起笔s^2爬坡20mm/s 2/3
+B2S_YYYYMMDD_N4_V20_C03_R3,YYYY-MM-DD,B2-Start,C03,coincident_spring/rigid,,,,,,,4.0,20,40,5,2000,,,,,,,,,,,,,,,,,,,,,,1,零初载起笔s^2爬坡20mm/s 3/3
