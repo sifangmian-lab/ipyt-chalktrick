@@ -1,0 +1,69 @@
+{
+  "comsol_cases": {
+    "apparatus_nominal": {
+      "length_m": 0.08,
+      "speed_m_s": 0.5,
+      "complete_flights": 27,
+      "period_ms": 4.736789633025956,
+      "period_cv": 7.626115532120496e-06,
+      "flight_ms": 4.089258838657184,
+      "duty_flight": 0.8632975402044366,
+      "peak_gap_mm": 0.25089686503390607,
+      "peak_force_n": 4.68776947610307,
+      "contact_pulse_ms": 0.6475307943687725,
+      "optical_pitch_mm": 2.3699999999999832,
+      "optical_blank_5pct_mm": 1.9400000000000002,
+      "energy_relative_residual": 2.0444954731779236e-06,
+      "powder_balance": {
+        "transfer_fraction": 0.8328661805559309,
+        "escaped_fraction": 0.16491144507882516
+      }
+    },
+    "apparatus_short_L60": {
+      "length_m": 0.06,
+      "speed_m_s": 0.48,
+      "complete_flights": 34,
+      "period_ms": 3.7990927629256155,
+      "period_cv": 8.263842662481243e-06,
+      "flight_ms": 3.287286489173508,
+      "duty_flight": 0.8652819750160629,
+      "peak_gap_mm": 0.21402941193825187,
+      "peak_force_n": 4.7028531196398875,
+      "contact_pulse_ms": 0.5118062737521079,
+      "optical_pitch_mm": 1.820000000000016,
+      "optical_blank_5pct_mm": 1.4400000000000002,
+      "energy_relative_residual": 3.8387978660402765e-06,
+      "powder_balance": {
+        "transfer_fraction": 0.7805195011844809,
+        "escaped_fraction": 0.2183444084356918
+      }
+    },
+    "apparatus_low_speed": {
+      "length_m": 0.08,
+      "speed_m_s": 0.14,
+      "complete_flights": 29,
+      "period_ms": 4.406657820472281,
+      "period_cv": 2.676191919815933e-06,
+      "flight_ms": 3.818737113365722,
+      "duty_flight": 0.866583535400634,
+      "peak_gap_mm": 0.10546122748426867,
+      "peak_force_n": 4.076545837521561,
+      "contact_pulse_ms": 0.5879207071065595,
+      "optical_pitch_mm": 0.6199999999999956,
+      "optical_blank_5pct_mm": 0.32,
+      "energy_relative_residual": 1.80261604599463e-05,
+      "powder_balance": {
+        "transfer_fraction": 0.8745645699062906,
+        "escaped_fraction": 0.12369967505007433
+      }
+    },
+    "apparatus_locked_E2": {
+      "speed_m_s": 0.05,
+      "normal_mean_n": 1.8784717127080006,
+      "normal_min_n": 1.790830887116161,
+      "normal_max_n": 1.9370349419690147,
+      "max_gap_um": -13.775520989980915,
+      "liftoff_count": 20
+    }
+  }
+}
