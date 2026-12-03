@@ -1,0 +1,80 @@
+{
+  "freecad_version": "1.1.4",
+  "design_baseline": "v4_COMSOL_apparatus_upgrade_2026-12-03",
+  "key_coordinates_mm": {
+    "chalk_tip": [
+      0.0,
+      0.0,
+      52.0
+    ],
+    "clamp_pivot_H": [
+      -59.45,
+      0.0,
+      116.88
+    ],
+    "blackboard_top_Z": 52.0,
+    "gantry_X": 29.55
+  },
+  "theoretical_stiffness_route_A": {
+    "kx_N_per_m": 150.8789,
+    "ky_N_per_m": 6180.0,
+    "ktheta_Nm_per_rad": 0.1831
+  },
+  "parts_metrics": {
+    "01_flexure_base_mount": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 36389.51,
+      "est_mass_pla_g": 45.12,
+      "bbox_mm": [
+        88.0,
+        34.0,
+        40.0
+      ]
+    },
+    "02_flexure_mid_bridge": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 51077.84,
+      "est_mass_pla_g": 63.34,
+      "bbox_mm": [
+        50.0,
+        34.0,
+        92.0
+      ]
+    },
+    "03_flexure_floating_stage": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 23701.95,
+      "est_mass_pla_g": 29.39,
+      "bbox_mm": [
+        50.0,
+        28.0,
+        28.0
+      ]
+    },
+    "04_chalk_clamp_v2_body": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 4396.68,
+      "est_mass_pla_g": 5.45,
+      "bbox_mm": [
+        38.0,
+        15.9,
+        28.75
+      ]
+    },
+    "05_spring_clamp_plate": {
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 953.52,
+      "est_mass_pla_g": 1.18,
+      "bbox_mm": [
+        12.0,
+        28.0,
+        3.0
+      ]
+    }
+  }
+}
