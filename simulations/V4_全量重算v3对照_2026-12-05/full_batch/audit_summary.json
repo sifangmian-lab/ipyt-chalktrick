@@ -1,0 +1,127 @@
+{
+  "cases_checked": 13,
+  "end_reason_matches": 13,
+  "max_time_rel_diff": 7.25657007381632e-08,
+  "max_span_rel_diff": 4.419937199339978e-07,
+  "max_normal_end_abs_diff_n": 2.3293941708857346e-07,
+  "max_mech_energy_rel_err": 8.176971315269823e-08,
+  "details": [
+    {
+      "tag": "S0_nominal",
+      "same_end_reason": true,
+      "end_reason": "first_velocity_zero",
+      "time_rel_diff": 1.3402572551266696e-09,
+      "span_rel_diff": 1.9705185740691103e-09,
+      "normal_end_abs_diff_n": 1.7664488538571277e-08,
+      "mech_energy_rel_err_dop": 4.154291059228229e-09
+    },
+    {
+      "tag": "S1_unload_kn1e5_N1_w6",
+      "same_end_reason": true,
+      "end_reason": "geometric_gap_opening",
+      "time_rel_diff": 3.24347512366503e-11,
+      "span_rel_diff": 1.8895115835193852e-11,
+      "normal_end_abs_diff_n": 0.0,
+      "mech_energy_rel_err_dop": 4.38829961690877e-09
+    },
+    {
+      "tag": "S1_fixed_pen_kn1e6_w3",
+      "same_end_reason": true,
+      "end_reason": "first_velocity_zero",
+      "time_rel_diff": 1.2122504520371272e-09,
+      "span_rel_diff": 2.576601901129646e-09,
+      "normal_end_abs_diff_n": 1.0403852002127678e-08,
+      "mech_energy_rel_err_dop": 5.3511953848059566e-09
+    },
+    {
+      "tag": "S2_tanh_unload_eps1",
+      "same_end_reason": true,
+      "end_reason": "geometric_gap_opening",
+      "time_rel_diff": 8.837517777269372e-10,
+      "span_rel_diff": 9.99758459341749e-10,
+      "normal_end_abs_diff_n": 1.3877787807814457e-13,
+      "mech_energy_rel_err_dop": 1.5558333916315405e-08
+    },
+    {
+      "tag": "S4_B",
+      "same_end_reason": true,
+      "end_reason": "first_velocity_zero",
+      "time_rel_diff": 5.319041211089442e-10,
+      "span_rel_diff": 4.519034025460187e-09,
+      "normal_end_abs_diff_n": 4.198489556017648e-09,
+      "mech_energy_rel_err_dop": 8.095730910488958e-09
+    },
+    {
+      "tag": "S4_C_slow",
+      "same_end_reason": true,
+      "end_reason": "first_velocity_zero",
+      "time_rel_diff": 7.25657007381632e-08,
+      "span_rel_diff": 1.0563680758330582e-08,
+      "normal_end_abs_diff_n": 2.1765823809971607e-08,
+      "mech_energy_rel_err_dop": 1.5962622741032563e-09
+    },
+    {
+      "tag": "S5b_stiff_2e6",
+      "same_end_reason": true,
+      "end_reason": "first_velocity_zero",
+      "time_rel_diff": 1.326069741937091e-10,
+      "span_rel_diff": 7.1538950839233e-12,
+      "normal_end_abs_diff_n": 2.436150836615525e-09,
+      "mech_energy_rel_err_dop": 8.587987203780169e-09
+    },
+    {
+      "tag": "S5b_rigid_surface",
+      "same_end_reason": true,
+      "end_reason": "first_velocity_zero",
+      "time_rel_diff": 3.806165206426264e-09,
+      "span_rel_diff": 2.1503412179937545e-10,
+      "normal_end_abs_diff_n": 4.585159985026621e-08,
+      "mech_energy_rel_err_dop": 5.089070178299564e-09
+    },
+    {
+      "tag": "S6b_stiff_35_080",
+      "same_end_reason": true,
+      "end_reason": "geometric_gap_opening",
+      "time_rel_diff": 8.870837185132962e-09,
+      "span_rel_diff": 6.6131010850793965e-09,
+      "normal_end_abs_diff_n": 0.0,
+      "mech_energy_rel_err_dop": 4.7603172220408595e-08
+    },
+    {
+      "tag": "S6b_soft_20_040",
+      "same_end_reason": true,
+      "end_reason": "time_limit",
+      "time_rel_diff": 0.0,
+      "span_rel_diff": 8.349201947874568e-11,
+      "normal_end_abs_diff_n": 6.111427808264125e-09,
+      "mech_energy_rel_err_dop": 1.476546360384853e-09
+    },
+    {
+      "tag": "S7_viscous",
+      "same_end_reason": true,
+      "end_reason": "first_velocity_zero",
+      "time_rel_diff": 1.9430340100633793e-08,
+      "span_rel_diff": 7.753093016325802e-09,
+      "normal_end_abs_diff_n": 6.542081454341542e-08,
+      "mech_energy_rel_err_dop": 8.176971315269823e-08
+    },
+    {
+      "tag": "E1_center_10mms",
+      "same_end_reason": true,
+      "end_reason": "first_velocity_zero",
+      "time_rel_diff": 3.2448454056861864e-08,
+      "span_rel_diff": 1.8411460786028526e-08,
+      "normal_end_abs_diff_n": 5.356017851454453e-10,
+      "mech_energy_rel_err_dop": 2.9770532319643843e-09
+    },
+    {
+      "tag": "S9_050_50ms",
+      "same_end_reason": true,
+      "end_reason": "time_limit",
+      "time_rel_diff": 0.0,
+      "span_rel_diff": 4.419937199339978e-07,
+      "normal_end_abs_diff_n": 2.3293941708857346e-07,
+      "mech_energy_rel_err_dop": 1.7499642582143206e-10
+    }
+  ]
+}

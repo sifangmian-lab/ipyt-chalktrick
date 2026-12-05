@@ -234,9 +234,50 @@ def test_v3_benchmark():
     check("v3 式(14)解析与数值 7x7 雅可比一致", j_err < 1e-7, f"rel_err={j_err:.2e}")
 
 
+# ---------------- 7. v4 4-DOF 柔性八点接触模型回归（2026-12-05 新增） ----------------
+def test_v4_benchmark():
+    import v4_model as v4
+    import v4_single_mark as v4sm
+
+    # 7.1 四维静平衡与名义单痕（DOP853）
+    p = v4.V4Parameters()
+    model = v4.V4Model(p)
+    f0, tau0, modal0, sdot0 = model.loads(model.initial, 0.0)
+    check("v4 初态四维静平衡（合力/合力矩/模态力/ṡ）",
+          np.max(np.abs(f0)) < 1e-10 and abs(tau0) < 1e-11
+          and abs(modal0) < 1e-11 and np.max(np.abs(sdot0)) < 1e-12,
+          f"|F|={np.max(np.abs(f0)):.2e}, |τ|={abs(tau0):.2e}, |Q|={abs(modal0):.2e}")
+
+    sol, end, events = v4.integrate_v4(model, max_step=10e-6, rtol=1e-10, method="DOP853")
+    summary, _, _ = v4sm.analyze_v4_trace(model, sol, end, events)
+    check("v4 名义单痕首停 1.231 ms / 0.336 mm / 6.033 N",
+          end == "first_velocity_zero"
+          and abs(summary["end_time_s"] * 1e3 - 1.2315) < 0.002
+          and abs(summary["span_m"] * 1e3 - 0.3361) < 0.002
+          and abs(summary["normal_at_end_n"] - 6.0329) < 0.01,
+          f"t={summary['end_time_s']*1e3:.4f} ms, span={summary['span_m']*1e3:.4f} mm, N={summary['normal_at_end_n']:.3f} N")
+    check("v4 4-DOF 机械能闭合与空间分箱守恒",
+          summary["mech_energy_balance_relative_error"] < 1e-6
+          and summary["spatial_mapping_relative_error"] < 1e-10
+          and summary["coordinate_error_m"] < 1e-9,
+          f"E_err={summary['mech_energy_balance_relative_error']:.2e}, map_err={summary['spatial_mapping_relative_error']:.2e}")
+
+    # 7.2 v4 刚性面柔性梁基准（k_n -> ∞）
+    p_rig = v4.V4Parameters(rigid=True)
+    m_rig = v4.V4Model(p_rig)
+    sol_r, end_r, ev_r = v4.integrate_v4(m_rig, max_step=10e-6, rtol=1e-10, method="DOP853")
+    sum_r, _, _ = v4sm.analyze_v4_trace(m_rig, sol_r, end_r, ev_r)
+    check("v4 刚性面柔性梁极限首停 0.709 ms / 0.152 mm / 16.18 N",
+          end_r == "first_velocity_zero"
+          and abs(sum_r["end_time_s"] * 1e3 - 0.7094) < 0.002
+          and abs(sum_r["span_m"] * 1e3 - 0.1518) < 0.002
+          and abs(sum_r["normal_at_end_n"] - 16.178) < 0.02,
+          f"t={sum_r['end_time_s']*1e3:.4f} ms, span={sum_r['span_m']*1e3:.4f} mm, N={sum_r['normal_at_end_n']:.3f} N")
+
+
 if __name__ == "__main__":
     print("=" * 68)
-    print("回归测试：v1 / v2 / v3 基准与 I(ξ) 后处理")
+    print("回归测试：v1 / v2 / v3 / v4 基准与 I(ξ) 后处理")
     print("=" * 68)
     test_deposit_profile()
     test_v1_nominal()
@@ -244,6 +285,7 @@ if __name__ == "__main__":
     test_v2_rigid()
     test_v2_s6b()
     test_v3_benchmark()
+    test_v4_benchmark()
     print("-" * 68)
     if FAIL:
         print(f"结果：{len(FAIL)} 项失败 -> {FAIL}")

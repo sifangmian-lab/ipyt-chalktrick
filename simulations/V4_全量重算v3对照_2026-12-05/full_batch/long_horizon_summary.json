@@ -1,0 +1,90 @@
+{
+  "legacy_v4": {
+    "legacy_0p10_50ms": {
+      "speed_m_s": 0.1,
+      "horizon_s": 0.05,
+      "normal_min_n": 3.6911597192223096,
+      "normal_max_n": 8.325284613336795,
+      "side_normal_max_n": 0.0,
+      "gap_max_mm": -0.18455617305332406,
+      "theta_min_deg": 19.46234774548264,
+      "theta_max_deg": 20.036813797964548,
+      "bend_q_range_mm": 0.10119774668427114,
+      "first_unload_ms": null,
+      "first_opening_ms": null,
+      "first_sidewall_contact_ms": null,
+      "velocity_downcrossings": 48,
+      "mech_energy_rel_err": 3.614032807742179e-08
+    },
+    "legacy_0p50_200ms": {
+      "speed_m_s": 0.5,
+      "horizon_s": 0.2,
+      "normal_min_n": 0.0,
+      "normal_max_n": 195.91360643217544,
+      "side_normal_max_n": 49.95424486009842,
+      "gap_max_mm": 102.89547920895944,
+      "theta_min_deg": -360.6632949547506,
+      "theta_max_deg": 20.169599151615838,
+      "bend_q_range_mm": 7.401543169177423,
+      "first_unload_ms": 157.78,
+      "first_opening_ms": 157.78,
+      "first_sidewall_contact_ms": 99.26000000000002,
+      "velocity_downcrossings": 162,
+      "mech_energy_rel_err": 0.00037026865725891666
+    },
+    "legacy_1p00_50ms": {
+      "speed_m_s": 1.0,
+      "horizon_s": 0.05,
+      "normal_min_n": 2.0519940958636793,
+      "normal_max_n": 66.63688468279348,
+      "side_normal_max_n": 1.6508177788470642,
+      "gap_max_mm": -0.10256336007869599,
+      "theta_min_deg": 13.273547230677295,
+      "theta_max_deg": 20.245105706303324,
+      "bend_q_range_mm": 0.6969325756789647,
+      "first_unload_ms": null,
+      "first_opening_ms": null,
+      "first_sidewall_contact_ms": 48.38000000000001,
+      "velocity_downcrossings": 108,
+      "mech_energy_rel_err": 4.597416379114689e-07
+    }
+  },
+  "apparatus_v4": {
+    "apparatus_nominal": {
+      "speed_m_s": 0.5,
+      "complete_flights": 27,
+      "period_ms": 4.736790050835355,
+      "period_cv": 7.621009781015823e-06,
+      "flight_ms": 4.089258918419992,
+      "contact_pulse_ms": 0.6475311324153632,
+      "peak_gap_mm": 0.2508968751805604,
+      "peak_force_n": 4.687768550691028,
+      "optical_pitch_mm": 2.3699999999999832,
+      "optical_blank_5pct_mm": 1.9400000000000002,
+      "mech_energy_rel_err": 2.0546228647502947e-06,
+      "powder_transfer_fraction": 0.832866242706597
+    },
+    "apparatus_low_speed": {
+      "speed_m_s": 0.14,
+      "complete_flights": 29,
+      "period_ms": 4.406658923267748,
+      "period_cv": 2.6810865154758444e-06,
+      "flight_ms": 3.8187377050477034,
+      "contact_pulse_ms": 0.5879212182200444,
+      "peak_gap_mm": 0.10546131817906756,
+      "peak_force_n": 4.07654773293679,
+      "optical_pitch_mm": 0.6199999999999956,
+      "optical_blank_5pct_mm": 0.32,
+      "mech_energy_rel_err": 1.8151329784237864e-05,
+      "powder_transfer_fraction": 0.8745642892212981
+    },
+    "apparatus_locked_E2": {
+      "speed_m_s": 0.05,
+      "normal_mean_n": 1.8784716998388533,
+      "normal_min_n": 1.7908310072441957,
+      "normal_max_n": 1.9370346040930055,
+      "max_gap_um": -13.775521914088928,
+      "complete_flights": 0
+    }
+  }
+}

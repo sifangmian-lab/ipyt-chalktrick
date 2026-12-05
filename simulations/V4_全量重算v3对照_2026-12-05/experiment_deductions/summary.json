@@ -1,0 +1,129 @@
+{
+  "max_jacobian_step_rel_diff": 4.846865776968482e-09,
+  "eq7_rows": 36,
+  "eq6_rows": 30,
+  "eq10_rows": 30,
+  "eq14_speed_rows": 51,
+  "eq14_param_rows": 65,
+  "s6b_v4_counts": {
+    "steady_contact": 53,
+    "irregular_bounce": 17,
+    "periodic_dash": 30
+  },
+  "v4_legacy_E1_speed_highlights": [
+    {
+      "speed_mm_s": 5.0,
+      "theta0_eq_deg": 35.66030193830593,
+      "max_real_s_inv": 1818.6328545721728,
+      "osc_freq_hz": 247.44777807790865,
+      "unstable": true,
+      "regime": "MechA_Stribeck"
+    },
+    {
+      "speed_mm_s": 10.0,
+      "theta0_eq_deg": 32.62774500501298,
+      "max_real_s_inv": 2834.672274283664,
+      "osc_freq_hz": 226.93273030653657,
+      "unstable": true,
+      "regime": "MechA_Stribeck"
+    },
+    {
+      "speed_mm_s": 20.0,
+      "theta0_eq_deg": 29.8919000202289,
+      "max_real_s_inv": 874.0002777197748,
+      "osc_freq_hz": 219.74197360030223,
+      "unstable": true,
+      "regime": "MechA_Stribeck"
+    },
+    {
+      "speed_mm_s": 50.0,
+      "theta0_eq_deg": 29.744606884455308,
+      "max_real_s_inv": 18.856769683064446,
+      "osc_freq_hz": 229.01213240908913,
+      "unstable": true,
+      "regime": "MechB_HighSpeedPlateau"
+    },
+    {
+      "speed_mm_s": 200.0,
+      "theta0_eq_deg": 29.74460688434348,
+      "max_real_s_inv": 18.856768060493774,
+      "osc_freq_hz": 229.0121323671916,
+      "unstable": true,
+      "regime": "MechB_HighSpeedPlateau"
+    },
+    {
+      "speed_mm_s": 500.0,
+      "theta0_eq_deg": 29.74460688434348,
+      "max_real_s_inv": 18.856768048632293,
+      "osc_freq_hz": 229.01213236892508,
+      "unstable": true,
+      "regime": "MechB_HighSpeedPlateau"
+    },
+    {
+      "speed_mm_s": 1000.0,
+      "theta0_eq_deg": 29.74460688434348,
+      "max_real_s_inv": 18.856768060493774,
+      "osc_freq_hz": 229.0121323671916,
+      "unstable": true,
+      "regime": "MechB_HighSpeedPlateau"
+    }
+  ],
+  "v4_apparatus_speed_highlights": [
+    {
+      "speed_mm_s": 5.0,
+      "max_real_s_inv": -35.09162115991559,
+      "osc_freq_hz": 242.32248082144335,
+      "low_freq_mode_hz": 242.32248082144335,
+      "low_freq_mode_real_s_inv": -95.0690955538474,
+      "unstable": false
+    },
+    {
+      "speed_mm_s": 10.0,
+      "max_real_s_inv": -39.538099802493065,
+      "osc_freq_hz": 240.53257453056506,
+      "low_freq_mode_hz": 240.53257453056506,
+      "low_freq_mode_real_s_inv": -90.0589523005331,
+      "unstable": false
+    },
+    {
+      "speed_mm_s": 20.0,
+      "max_real_s_inv": -48.84925533571189,
+      "osc_freq_hz": 238.46486153237862,
+      "low_freq_mode_hz": 238.46486153237862,
+      "low_freq_mode_real_s_inv": -85.88215293965638,
+      "unstable": false
+    },
+    {
+      "speed_mm_s": 50.0,
+      "max_real_s_inv": -73.43050508404373,
+      "osc_freq_hz": 234.76707973540078,
+      "low_freq_mode_hz": 234.76707973540078,
+      "low_freq_mode_real_s_inv": -73.43050508404373,
+      "unstable": false
+    },
+    {
+      "speed_mm_s": 200.0,
+      "max_real_s_inv": -21.3331637660294,
+      "osc_freq_hz": 17.713542250251145,
+      "low_freq_mode_hz": 17.713542250251145,
+      "low_freq_mode_real_s_inv": -21.3331637660294,
+      "unstable": false
+    },
+    {
+      "speed_mm_s": 500.0,
+      "max_real_s_inv": -5.452247292803129,
+      "osc_freq_hz": 17.595275926059614,
+      "low_freq_mode_hz": 17.595275926059614,
+      "low_freq_mode_real_s_inv": -5.452247292803129,
+      "unstable": false
+    },
+    {
+      "speed_mm_s": 1000.0,
+      "max_real_s_inv": -2.383105390828012,
+      "osc_freq_hz": 17.542075118930637,
+      "low_freq_mode_hz": 17.542075118930637,
+      "low_freq_mode_real_s_inv": -2.383105390828012,
+      "unstable": false
+    }
+  ]
+}
