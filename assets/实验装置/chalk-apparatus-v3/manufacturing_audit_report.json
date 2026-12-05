@@ -1,0 +1,316 @@
+{
+  "parts_3d_checks": [
+    {
+      "part": "P00_gantry_z_adapter",
+      "valid": true,
+      "solids": 1,
+      "zmin": -0.0,
+      "bbox": [
+        60.0,
+        96.0,
+        16.0
+      ],
+      "stl_facets": 5208,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P01_flexure_base_mount",
+      "valid": true,
+      "solids": 1,
+      "zmin": 0.0,
+      "bbox": [
+        137.0,
+        35.5,
+        38.0
+      ],
+      "stl_facets": 6244,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P02_flexure_mid_bridge",
+      "valid": true,
+      "solids": 1,
+      "zmin": 0.0,
+      "bbox": [
+        53.0,
+        41.0,
+        103.5
+      ],
+      "stl_facets": 5544,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P03_flexure_floating_stage",
+      "valid": true,
+      "solids": 1,
+      "zmin": 0.0,
+      "bbox": [
+        42.0,
+        61.0,
+        32.63
+      ],
+      "stl_facets": 6788,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P04A_theta_hinge_rotor",
+      "valid": true,
+      "solids": 1,
+      "zmin": 0.0,
+      "bbox": [
+        45.5,
+        61.0,
+        30.6
+      ],
+      "stl_facets": 6718,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P04B_swivel_chalk_holder",
+      "valid": true,
+      "solids": 1,
+      "zmin": -0.0,
+      "bbox": [
+        34.3,
+        21.2,
+        29.63
+      ],
+      "stl_facets": 6174,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P04C_collet_taper_8to11mm",
+      "valid": true,
+      "solids": 1,
+      "zmin": 0.0,
+      "bbox": [
+        14.16,
+        14.2,
+        19.1
+      ],
+      "stl_facets": 2658,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P04D_collet_cyl_7mm",
+      "valid": true,
+      "solids": 1,
+      "zmin": 0.0,
+      "bbox": [
+        14.16,
+        14.2,
+        19.1
+      ],
+      "stl_facets": 1490,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P04E_collet_cyl_10mm",
+      "valid": true,
+      "solids": 1,
+      "zmin": 0.0,
+      "bbox": [
+        14.16,
+        14.2,
+        19.1
+      ],
+      "stl_facets": 1494,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P05_clamp_plate_XY",
+      "valid": true,
+      "solids": 1,
+      "zmin": 0.0,
+      "bbox": [
+        24.0,
+        10.0,
+        2.0
+      ],
+      "stl_facets": 1540,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P06_clamp_plate_theta",
+      "valid": true,
+      "solids": 1,
+      "zmin": 0.0,
+      "bbox": [
+        9.0,
+        9.0,
+        2.0
+      ],
+      "stl_facets": 1032,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P07_lock_u_shim_2mm",
+      "valid": true,
+      "solids": 1,
+      "zmin": 0.0,
+      "bbox": [
+        14.0,
+        17.0,
+        2.0
+      ],
+      "stl_facets": 1296,
+      "stl_manifold_solid": true
+    },
+    {
+      "part": "P08_blackboard_corner_clamp",
+      "valid": true,
+      "solids": 1,
+      "zmin": 0.0,
+      "bbox": [
+        21.0,
+        18.0,
+        8.2
+      ],
+      "stl_facets": 528,
+      "stl_manifold_solid": true
+    }
+  ],
+  "laser_dxf_checks": [
+    {
+      "dxf": "H01_clamp_plate_XY_304SS_2p0mm_qty8.dxf",
+      "outer_edges": 8,
+      "circles": 2,
+      "closed": true,
+      "area_2d_mm2": 221.477,
+      "vol_step_mm3": 442.9541,
+      "vol_rel_err": 1.28e-16
+    },
+    {
+      "dxf": "H02_clamp_plate_theta_304SS_2p0mm_qty8.dxf",
+      "outer_edges": 8,
+      "circles": 1,
+      "closed": true,
+      "area_2d_mm2": 71.4681,
+      "vol_step_mm3": 142.9363,
+      "vol_rel_err": 1.99e-16
+    },
+    {
+      "dxf": "H03_lock_u_shim_304SS_2p0mm_qty4.dxf",
+      "outer_edges": 12,
+      "circles": 1,
+      "closed": true,
+      "area_2d_mm2": 191.2364,
+      "vol_step_mm3": 382.4729,
+      "vol_rel_err": 2.97e-16
+    },
+    {
+      "dxf": "S01_blade_X_routeA_65Mn_0p15mm_qty2.dxf",
+      "outer_edges": 16,
+      "circles": 4,
+      "closed": true,
+      "area_2d_mm2": 1024.7483,
+      "vol_step_mm3": 153.7123,
+      "vol_rel_err": 1.85e-16
+    },
+    {
+      "dxf": "S02_blade_Y_routeA_65Mn_0p50mm_qty2.dxf",
+      "outer_edges": 16,
+      "circles": 4,
+      "closed": true,
+      "area_2d_mm2": 1198.7483,
+      "vol_step_mm3": 599.3742,
+      "vol_rel_err": 1.9e-16
+    },
+    {
+      "dxf": "S03_blade_theta_routeA_65Mn_0p20mm_qty4.dxf",
+      "outer_edges": 16,
+      "circles": 2,
+      "closed": true,
+      "area_2d_mm2": 221.2669,
+      "vol_step_mm3": 44.2534,
+      "vol_rel_err": 3.21e-16
+    },
+    {
+      "dxf": "S04_blade_X_routeB_65Mn_0p15mm_qty2.dxf",
+      "outer_edges": 16,
+      "circles": 4,
+      "closed": true,
+      "area_2d_mm2": 1288.7483,
+      "vol_step_mm3": 193.3123,
+      "vol_rel_err": 0.0
+    },
+    {
+      "dxf": "S05_blade_Y_routeB_65Mn_0p30mm_qty2.dxf",
+      "outer_edges": 16,
+      "circles": 4,
+      "closed": true,
+      "area_2d_mm2": 1123.7483,
+      "vol_step_mm3": 337.1245,
+      "vol_rel_err": 1.69e-16
+    },
+    {
+      "dxf": "S06_blade_theta_routeB_65Mn_0p15mm_qty4.dxf",
+      "outer_edges": 16,
+      "circles": 2,
+      "closed": true,
+      "area_2d_mm2": 200.2669,
+      "vol_step_mm3": 30.04,
+      "vol_rel_err": 5.91e-16
+    }
+  ],
+  "assembly_interferences_unlocked": [],
+  "assembly_interferences_locked": [],
+  "air_gaps_unlocked_mm": {
+    "P01_vs_P02_Y_gap": 2.0,
+    "P02_vs_P03_X_gap": 2.0,
+    "P03_vs_P04A_theta_gap": 1.5
+  },
+  "angle_sweep_checks": [
+    {
+      "theta_deg": -15.0,
+      "arc_screw_in_slot_clear": true,
+      "max_interference_mm3": 0.0
+    },
+    {
+      "theta_deg": -10.0,
+      "arc_screw_in_slot_clear": true,
+      "max_interference_mm3": 0.0
+    },
+    {
+      "theta_deg": 0.0,
+      "arc_screw_in_slot_clear": true,
+      "max_interference_mm3": 0.0
+    },
+    {
+      "theta_deg": 30.0,
+      "arc_screw_in_slot_clear": true,
+      "max_interference_mm3": 0.0
+    },
+    {
+      "theta_deg": 42.5,
+      "arc_screw_in_slot_clear": true,
+      "max_interference_mm3": 0.0
+    },
+    {
+      "theta_deg": 55.0,
+      "arc_screw_in_slot_clear": true,
+      "max_interference_mm3": 0.0
+    }
+  ],
+  "mass_and_inertia": {
+    "P04A_mass_PA12_g": 7.7,
+    "P04B_mass_PA12_g": 6.23,
+    "P04D_mass_PA12_g": 1.6,
+    "total_clamp_PA12_g": 15.53,
+    "Iyy_about_PIVOT_H_kg_m2": 3.295e-06,
+    "note": "含标准M3×30/M3×10螺钉与2颗Ø4×6定位销时总转动端质量约增加 ~3.0 g"
+  },
+  "stiffness": {
+    "route_A": {
+      "kx_N_per_m": 150.879,
+      "ky_N_per_m": 6180.0,
+      "ktheta_Nm_per_rad": 0.1831
+    },
+    "route_B": {
+      "kx_N_per_m": 220.032,
+      "ky_N_per_m": 1201.392,
+      "ktheta_Nm_per_rad": 0.0556
+    }
+  },
+  "passed": true
+}

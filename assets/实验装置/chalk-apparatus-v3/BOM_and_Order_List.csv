@@ -1,0 +1,30 @@
+﻿代号,文件名/物料名称,类别,加工/采购方式,推荐材料,数量,外形尺寸,发厂文件路径,工程说明与接口备注
+P00,P00_gantry_z_adapter,3D打印/CNC定制件,3D打印 PETG/PLA+ 或 6061CNC,PETG/PLA+,1,60.0×96.0×16.0 mm,manufacturing_3d_parts/P00_gantry_z_adapter.step (.stl),龙门横梁至LZ40/LZ60标准转接角座
+P01,P01_flexure_base_mount,3D打印/CNC定制件,3D打印 PETG/PLA+ 或 6061CNC,PETG/PLA+,1,137.0×35.5×38.0 mm,manufacturing_3d_parts/P01_flexure_base_mount.step (.stl),固定基座(集成传感器凸台/M6/M4孔与Y锁止臂)
+P02,P02_flexure_mid_bridge,3D打印/CNC定制件,3D打印 PETG/PLA+ 或 6061CNC,PETG/PLA+,1,53.0×41.0×103.5 mm,manufacturing_3d_parts/P02_flexure_mid_bridge.step (.stl),两阶梯Y-X正交过渡块(配X锁止臂与防过载爪)
+P03,P03_flexure_floating_stage,3D打印/CNC定制件,3D打印 PLA+/SLS PA12,PLA+/PA12,1,42.0×61.0×32.6 mm,manufacturing_3d_parts/P03_flexure_floating_stage.step (.stl),跨骑式X-θ浮动载台(含4处45°安装座与锁止耳)
+P04A,P04A_theta_hinge_rotor,3D打印/CNC定制件,3D打印 SLA树脂/SLS PA12/PLA,PA12/PLA,1,45.5×61.0×30.6 mm,manufacturing_3d_parts/P04A_theta_hinge_rotor.step (.stl),交叉片簧动座U型摇篮(恒0°基准，轻量化)
+P04B,P04B_swivel_chalk_holder,3D打印/CNC定制件,3D打印 SLA树脂/SLS PA12/PLA(25%填充),PA12/PLA,2,34.3×21.2×29.6 mm,manufacturing_3d_parts/P04B_swivel_chalk_holder.step (.stl),分体式调角粉笔夹持体(-15°~+55°无干涉调角)
+P04C,P04C_collet_taper_8to11mm,3D打印/CNC定制件,3D打印 PLA/PETG/PA12,PLA/PA12,2,14.2×14.2×19.1 mm,manufacturing_3d_parts/P04C_collet_taper_8to11mm.step (.stl),四瓣弹性内锥衬套(适配实测圆锥粉笔Ø8.185~10.845)
+P04D,P04D_collet_cyl_7mm,3D打印/CNC定制件,3D打印 PLA/PETG/PA12,PLA/PA12,2,14.2×14.2×19.1 mm,manufacturing_3d_parts/P04D_collet_cyl_7mm.step (.stl),四瓣弹性衬套(适配Ø7.0 mm无尘圆柱粉笔)
+P04E,P04E_collet_cyl_10mm,3D打印/CNC定制件,3D打印 PLA/PETG/PA12,PLA/PA12,2,14.2×14.2×19.1 mm,manufacturing_3d_parts/P04E_collet_cyl_10mm.step (.stl),四瓣弹性衬套(适配Ø10.0 mm普通圆柱粉笔)
+P05,P05_clamp_plate_XY,3D打印/CNC定制件,激光切割304SS(H01)或硬质PETG打印备用,304SS/PETG,8,24.0×10.0×2.0 mm,manufacturing_3d_parts/P05_clamp_plate_XY.step (.stl),X/Y向通用片簧压板(24×10×2 mm)
+P06,P06_clamp_plate_theta,3D打印/CNC定制件,激光切割304SS(H02)或硬质PETG打印备用,304SS/PETG,8,9.0×9.0×2.0 mm,manufacturing_3d_parts/P06_clamp_plate_theta.step (.stl),θ交叉片簧压板(9×9×2 mm)
+P07,P07_lock_u_shim_2mm,3D打印/CNC定制件,激光切割304SS(H03)或硬质PETG打印备用,304SS/PETG,4,14.0×17.0×2.0 mm,manufacturing_3d_parts/P07_lock_u_shim_2mm.step (.stl),2.00 mm厚快插U型锁止垫片(兼作免调平工装)
+P08,P08_blackboard_corner_clamp,3D打印/CNC定制件,3D打印 PETG/PLA+,PETG/PLA+,4,21.0×18.0×8.2 mm,manufacturing_3d_parts/P08_blackboard_corner_clamp.step (.stl),黑板四角零干涉侧压夹码
+S01,S01_blade_X_routeA_65Mn_0p15mm_qty2,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.15mm,2,68.0×24.0×0.15 mm,manufacturing_laser_dxf/S01_blade_X_routeA_65Mn_0p15mm_qty2.dxf (.step),路线A X向片簧 (kx=150.9 N/m)
+S02,S02_blade_Y_routeA_65Mn_0p50mm_qty2,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.50mm,2,70.0×24.0×0.50 mm,manufacturing_laser_dxf/S02_blade_Y_routeA_65Mn_0p50mm_qty2.dxf (.step),路线A Y向片簧 (ky=6180.0 N/m)
+S03,S03_blade_theta_routeA_65Mn_0p20mm_qty4,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.20mm,4,33.0×9.0×0.20 mm,manufacturing_laser_dxf/S03_blade_theta_routeA_65Mn_0p20mm_qty4.dxf (.step),路线A θ交叉片簧 (kθ=0.1831 N·m/rad)
+S04,S04_blade_X_routeB_65Mn_0p15mm_qty2,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.15mm,2,68.0×24.0×0.15 mm,manufacturing_laser_dxf/S04_blade_X_routeB_65Mn_0p15mm_qty2.dxf (.step),路线B X向片簧 (kx=220.0 N/m)
+S05,S05_blade_Y_routeB_65Mn_0p30mm_qty2,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.30mm,2,70.0×24.0×0.30 mm,manufacturing_laser_dxf/S05_blade_Y_routeB_65Mn_0p30mm_qty2.dxf (.step),路线B Y向片簧 (ky=1201.4 N/m)
+S06,S06_blade_theta_routeB_65Mn_0p15mm_qty4,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.15mm,4,33.0×9.0×0.15 mm,manufacturing_laser_dxf/S06_blade_theta_routeB_65Mn_0p15mm_qty4.dxf (.step),路线B θ交叉片簧 (kθ=0.0556 N·m/rad)
+H01,H01_clamp_plate_XY_304SS_2p0mm_qty8,激光切割平面件,精密光纤激光切割(1:1 DXF),304不锈钢 2.0mm,8,24.0×10.0×2.00 mm,manufacturing_laser_dxf/H01_clamp_plate_XY_304SS_2p0mm_qty8.dxf (.step),X/Y通用片簧压板 (对应 P05)
+H02,H02_clamp_plate_theta_304SS_2p0mm_qty8,激光切割平面件,精密光纤激光切割(1:1 DXF),304不锈钢 2.0mm,8,9.0×9.0×2.00 mm,manufacturing_laser_dxf/H02_clamp_plate_theta_304SS_2p0mm_qty8.dxf (.step),θ交叉片簧压板 (对应 P06)
+H03,H03_lock_u_shim_304SS_2p0mm_qty4,激光切割平面件,精密光纤激光切割(1:1 DXF),304不锈钢 2.0mm,4,14.0×17.0×2.00 mm,manufacturing_laser_dxf/H03_lock_u_shim_304SS_2p0mm_qty4.dxf (.step),三轴零回差快插锁止垫片 (对应 P07)
+STD-01,2020欧标铝型材,标准件,型材切割发货,6063-T5铝,1批,"600×2, 390×2, 220×1, 180×4 mm",—,"含L型角码×12, M5船型螺母×30, M5×10螺栓×30"
+STD-02,直线光轴滑台+GT2同步带驱动,标准件,淘宝采购,光轴/NEMA17,1套,"Ø10×520×2, 42步进+GT2带",—,有效匀速行程≥300 mm，支持0.005~0.60 m/s
+STD-03,LZ40(或LZ60) Z向手动微调台,标准件,淘宝采购,铝合金,1台,40×40 mm(带微分头),—,精度0.01 mm，用于精确调定0.20~0.75 N轻预载
+STD-04,1 kg (10 N) 平行梁称重传感器,标准件,淘宝采购,铝合金,1支,80×12.7×12.7 mm(双M4/M5孔),—,配HX711高速/ADS1256采集，5点砝码校准
+STD-05,M3内六角圆柱头螺钉(DIN912),标准紧固件,标准盒装,304不锈钢,1盒,"M3×10(×20), M3×12(×16), M3×30(×4)",—,含配套M3六角螺母×50(直接装入零件六角沉孔)
+STD-06,M4内六角圆柱头螺钉(DIN912),标准紧固件,标准盒装,304不锈钢,1盒,"M4×18(×8), M4×12(×4)",—,含配套M4六角螺母×15，用于P07锁止垫片与传感器
+STD-07,Ø4×6 mm 圆柱定位销(GB/T119),标准紧固件,淘宝采购,304不锈钢,4颗,Ø4.0×6.0 mm,—,装于P04A/P04B左右枢轴孔(2用2备)
