@@ -275,9 +275,118 @@ def test_v4_benchmark():
           f"t={sum_r['end_time_s']*1e3:.4f} ms, span={sum_r['span_m']*1e3:.4f} mm, N={sum_r['normal_at_end_n']:.3f} N")
 
 
+# ---------------- 8. P0 严谨性整改专项回归（2026-12-15 新增） ----------------
+def test_v4_p0_audits():
+    import peak_detection as pd_mod
+    import v4_model as v4
+    from v4_p0_bifurcation_audit import poincare_return, project_to_sigma
+    from v4_p0_energy_friction_audit import (
+        analytical_mu_eff,
+        app_nominal_params,
+        extract_periodic_stats,
+        locked_e2_params,
+    )
+    from validate_e6_peak_detection import generate_synthetic_profile
+
+    # 8.1 有效摩擦本构反转（rational）vs 保持平台（hermite / step）
+    ratios_rat = {}
+    for u_mm in (5.0, 50.0):
+        vp = locked_e2_params(board_speed_m_s=u_mm * 1e-3, activity_mode="rational", theta_kick_rad=0.0)
+        m = v4.V4Model(vp)
+        sol, _, _ = v4.integrate_v4(
+            m, max_step=10e-6, rtol=1e-7, horizon=0.12,
+            stop_at_velocity_zero=False, stop_at_force_zero=False, stop_at_gap_opening=False,
+        )
+        t = np.linspace(0.08, 0.12, 401)
+        obs = m.sample_all(t, sol.sol(t))
+        r_over_n = float(obs["resistance_tot"].mean() / obs["normal_tot"].mean())
+        _, _, mu_ana = analytical_mu_eff(u_mm * 1e-3, vp.preload_n, vp.kn_n_m, vp.slip_len_m, vp.air_relax_s, "rational")
+        ratios_rat[u_mm] = (r_over_n, mu_ana)
+
+    inv_ratio = ratios_rat[5.0][0] / ratios_rat[50.0][0]
+    check("P0-2 锁止 E2 rational 有效摩擦吻合解析且 5/50 反转为 ~0.390",
+          abs(ratios_rat[5.0][0] - ratios_rat[5.0][1]) < 1e-6
+          and abs(ratios_rat[50.0][0] - ratios_rat[50.0][1]) < 1e-6
+          and abs(inv_ratio - 0.3901) < 0.002,
+          f"mu5={ratios_rat[5.0][0]:.4f}, mu50={ratios_rat[50.0][0]:.4f}, ratio={inv_ratio:.4f}")
+
+    vp_st = locked_e2_params(board_speed_m_s=0.05, activity_mode="step", theta_kick_rad=0.0)
+    m_st = v4.V4Model(vp_st)
+    sol_st, _, _ = v4.integrate_v4(
+        m_st, max_step=10e-6, rtol=1e-7, horizon=0.12,
+        stop_at_velocity_zero=False, stop_at_force_zero=False, stop_at_gap_opening=False,
+    )
+    t_st = np.linspace(0.08, 0.12, 401)
+    obs_st = m_st.sample_all(t_st, sol_st.sol(t_st))
+    mu_step_50 = float(obs_st["resistance_tot"].mean() / obs_st["normal_tot"].mean())
+    check("P0-2 step(A=1) 50 mm/s 精确恢复输入 μ=0.510",
+          abs(mu_step_50 - 0.51) < 1e-6, f"R/N={mu_step_50:.6f}")
+
+    # 8.2 四项接口能量闭合（变载 S0 与名义周期单循环）
+    m_s0 = v4.V4Model(v4.V4Parameters())
+    sol_s0, _, _ = v4.integrate_v4(m_s0, max_step=8e-6, rtol=1e-9, method="DOP853")
+    t_s0 = np.linspace(0.0, sol_s0.t[-1], 2001)
+    b_s0 = m_s0.interface_energy_budget(t_s0, sol_s0.sol(t_s0))
+    check("P0-2 S0 变载四项接口与机械能闭合 (<1e-5)",
+          b_s0["iface_closure_rel_err"] < 1e-5 and b_s0["mech_closure_rel_err"] < 1e-5,
+          f"iface={b_s0['iface_closure_rel_err']:.2e}, mech={b_s0['mech_closure_rel_err']:.2e}")
+
+    vp_app = app_nominal_params(activity_mode="rational", theta_kick_rad=0.005)
+    m_app = v4.V4Model(vp_app)
+    sol_app, _, _ = v4.integrate_v4(
+        m_app, max_step=8e-6, rtol=1e-8, horizon=0.42,
+        stop_at_velocity_zero=False, stop_at_force_zero=False, stop_at_gap_opening=False,
+    )
+    t_app = np.arange(0.0, 0.42 + 1e-12, 1e-5)
+    obs_app = m_app.sample_all(t_app, sol_app.sol(t_app))
+    st_app = extract_periodic_stats(t_app, obs_app, settled_from=0.35)
+    lo = st_app["liftoff_times"]
+    t_cyc = np.linspace(float(lo[1]), float(lo[2]), 3001)
+    b_cyc = m_app.interface_energy_budget(t_cyc, sol_app.sol(t_cyc))
+    check("P0-2 装置名义单周期四项接口能量闭合 (<1e-4)",
+          b_cyc["iface_closure_rel_err"] < 1e-4 and b_cyc["mech_closure_rel_err"] < 1e-4,
+          f"iface={b_cyc['iface_closure_rel_err']:.2e}, mech={b_cyc['mech_closure_rel_err']:.2e}")
+
+    # 8.3 名义周期轨道庞加莱返回与 Floquet 稳定性
+    x_star = project_to_sigma(m_app, sol_app.sol(float(lo[-1])))
+    t_guess = float(st_app["period_ms"]) * 1e-3
+    for _ in range(2):
+        x_next, t_hit, _ = poincare_return(m_app, x_star, t_guess)
+        x_star = project_to_sigma(m_app, x_next)
+        t_guess = t_hit
+    x_chk, t_chk, _ = poincare_return(m_app, x_star, t_guess)
+    reduced_idx = [0] + list(range(2, 16))
+    ret_err = float(np.linalg.norm(x_chk[reduced_idx] - x_star[reduced_idx]))
+    eps_vec = np.array([1e-6, 1e-6, 1e-8, 1e-5, 1e-5, 1e-4, 1e-5] + [1e-6] * 8)
+    dp = np.zeros((15, 15))
+    for col, idx in enumerate(reduced_idx):
+        h = eps_vec[col]
+        xp = x_star.copy(); xp[idx] += h; xp = project_to_sigma(m_app, xp)
+        xm = x_star.copy(); xm[idx] -= h; xm = project_to_sigma(m_app, xm)
+        rp, _, _ = poincare_return(m_app, xp, t_guess)
+        rm, _, _ = poincare_return(m_app, xm, t_guess)
+        dp[:, col] = (rp[reduced_idx] - rm[reduced_idx]) / (2.0 * h)
+    rho_max = float(np.max(np.abs(np.linalg.eigvals(dp))))
+    check("P0-3 名义周期轨道稳定 (T≈4.737 ms, 返回误差<1e-4, |ρ_max|<1)",
+          abs(t_chk * 1e3 - 4.7368) < 0.002 and ret_err < 1e-4 and rho_max < 1.0,
+          f"T={t_chk*1e3:.4f} ms, ret_err={ret_err:.2e}, |ρ_max|={rho_max:.4f}")
+
+    # 8.4 E6 盲测检峰模块恢复已知点距 (<2% 误差且无倍频)
+    errs = []
+    dbls = []
+    for pitch in (1.92, 2.37):
+        x_m, y_m, _ = generate_synthetic_profile(pitch, 14.479, "clean", seed=7)
+        res = pd_mod.blind_pitch_analysis(x_m, y_m)
+        errs.append(abs(res["pitch_median_mm"] - pitch) / pitch)
+        dbls.append(res["period_doubling_flag"])
+    check("P0-4 盲测检峰精确恢复 1.92 / 2.37 mm (<2% 误差, 无倍频)",
+          all(e < 0.02 for e in errs) and not any(dbls),
+          f"rel_errs={[round(e, 4) for e in errs]}, doubling={dbls}")
+
+
 if __name__ == "__main__":
     print("=" * 68)
-    print("回归测试：v1 / v2 / v3 / v4 基准与 I(ξ) 后处理")
+    print("回归测试：v1 / v2 / v3 / v4 基准、P0 专项审计与 I(ξ) 后处理")
     print("=" * 68)
     test_deposit_profile()
     test_v1_nominal()
@@ -286,6 +395,7 @@ if __name__ == "__main__":
     test_v2_s6b()
     test_v3_benchmark()
     test_v4_benchmark()
+    test_v4_p0_audits()
     print("-" * 68)
     if FAIL:
         print(f"结果：{len(FAIL)} 项失败 -> {FAIL}")

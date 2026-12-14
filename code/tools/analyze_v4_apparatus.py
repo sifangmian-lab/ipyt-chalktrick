@@ -16,6 +16,7 @@ from scipy.signal import find_peaks
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code"))
 from observation_model import camera_response, footprint_kernel, render_mass
+from peak_detection import blind_pitch_analysis
 
 DEFAULT_OUT = ROOT / "simulations" / "V4_COMSOL_apparatus_upgrade_2026-12-03"
 SETTLED_FROM = 0.35
@@ -124,7 +125,7 @@ def analyze_periodic_case(data, rod_l):
     reflected = camera_response(field, gain=0.8 / field.max(), mode="saturating")
     x_m, y_m = x_px * BIN_M, y_px * BIN_M
 
-    # Restrict optical metrics to settled window
+    # Restrict optical metrics to settled window; measure pitch blindly (no U*T prior)
     x_lo = float(np.interp(liftoff[1], t, data["s0_board_m"]))
     x_hi = float(np.interp(touchdown[-2], t, data["s0_board_m"]))
     sel = (x_m >= x_lo) & (x_m <= x_hi)
@@ -132,8 +133,11 @@ def analyze_periodic_case(data, rod_l):
     xs = x_m[sel]
     u = float(data["board_speed_m_s"][0])
     p_med = float(np.median(periods))
-    peaks, _ = find_peaks(prof, distance=max(5, int(round(0.55 * u * p_med / BIN_M))), prominence=0.15 * prof.max())
-    pitch_opt = float(np.median(np.diff(xs[peaks])))
+    blind = blind_pitch_analysis(xs * 1e3, prof, prominence_frac=0.15)
+    peaks = blind["peak_indices"]
+    pitch_opt = float(blind["pitch_median_mm"]) * 1e-3
+    peaks_ut, _ = find_peaks(prof, distance=max(5, int(round(0.55 * u * p_med / BIN_M))), prominence=0.15 * prof.max())
+    pitch_ut_guided = float(np.median(np.diff(xs[peaks_ut]))) if peaks_ut.size >= 2 else float("nan")
     below = prof < 0.05 * np.median(prof[peaks])
     gaps_opt = []
     for a, b in zip(peaks[:-1], peaks[1:]):
@@ -151,6 +155,11 @@ def analyze_periodic_case(data, rod_l):
         "peak_force_n": float(n[keep].max()),
         "contact_pulse_ms": float((p_med - np.median(flights)) * 1e3),
         "optical_pitch_mm": pitch_opt * 1e3,
+        "optical_pitch_blind_mm": blind["pitch_median_mm"],
+        "optical_pitch_acf_mm": blind["pitch_acf_mm"],
+        "optical_pitch_fft_mm": blind["pitch_fft_mm"],
+        "blind_period_doubling_flag": blind["period_doubling_flag"],
+        "optical_pitch_ut_guided_mm": pitch_ut_guided * 1e3,
         "optical_blank_5pct_mm": float(np.median(gaps_opt)) * 1e3,
         "energy_relative_residual": rel_err,
         "powder_balance": pstats,

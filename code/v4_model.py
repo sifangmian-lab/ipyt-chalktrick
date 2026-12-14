@@ -13,6 +13,7 @@ from __future__ import annotations
 
 from dataclasses import asdict, dataclass, replace
 from math import cos, exp, sin, sqrt, tanh
+from typing import Callable
 import numpy as np
 from scipy.integrate import solve_ivp
 
@@ -61,7 +62,7 @@ class V4Parameters:
     normalized_bristle: bool = True
     slip_len_m: float | None = None
     air_relax_s: float = 5.0e-4
-    activity_mode: str = "hermite"  # "hermite" (scale-invariant) or "rational" (COMSOL 2um)
+    activity_mode: str = "hermite"  # "hermite", "rational" (COMSOL 2um), or "step" (A=1 if pen>0)
     f_smooth_n: float = 1.0e-3
     p_smooth_m: float = 2.0e-6
     steady_init: bool = False
@@ -145,6 +146,8 @@ class V4Model:
     def _activity_scalar(self, pen: float) -> float:
         if pen <= 0.0:
             return 0.0
+        if self.p.activity_mode == "step":
+            return 1.0
         if self.p.activity_mode == "rational":
             return pen / (pen + self.p.p_smooth_m)
         d_s = self.p.f_smooth_n / max(self.p.kn_n_m, 1.0)
@@ -154,6 +157,8 @@ class V4Model:
         return u * u * (3.0 - 2.0 * u)
 
     def _activity_array(self, pen: np.ndarray) -> np.ndarray:
+        if self.p.activity_mode == "step":
+            return np.where(pen > 0.0, 1.0, 0.0)
         if self.p.activity_mode == "rational":
             return np.where(pen > 0.0, pen / (pen + self.p.p_smooth_m), 0.0)
         d_s = self.p.f_smooth_n / max(self.p.kn_n_m, 1.0)
@@ -620,6 +625,88 @@ class V4Model:
             "board_power": board_power,
             "fric_power": fric_power,
             "damp_power": damp_power,
+            "grip_damp_power": grip_damp_power,
+            "bend_damp_power": bend_damp_power,
+            "contact_damp_power": damping_contact_power,
+        }
+
+    def interface_energy_budget(self, t: np.ndarray, state: np.ndarray) -> dict:
+        """Compute 4-DOF mechanical and 4-term normalized-bristle interface energy budget."""
+        p = self.p
+        if p.rigid or (not p.normalized_bristle) or (p.tanh_speed_m_s is not None) or (p.sigma1_ns_m != 0.0) or (p.sigma2_ns_m != 0.0):
+            raise ValueError("interface_energy_budget requires compliant dry normalized-bristle v4 model.")
+        obs = self.sample_all(t, state)
+        nc = self.n_contacts
+        normals = obs["normals"]
+        acts = obs["activities"]
+        v_slips = obs["v_slips"]
+        s_states = state[8 : 8 + nc]
+
+        mu_mat = self._mu_array(v_slips)
+        e_s_mat = 0.5 * normals * self.slip_len * (s_states ** 2)
+        p_irr_slip_mat = acts * normals * (s_states ** 2) * np.abs(v_slips) / np.maximum(mu_mat, 1e-12)
+        p_act_leak_mat = (1.0 - acts) * normals * s_states * v_slips
+        if p.board_speed_m_s > 0.0:
+            p_air_relax_mat = (1.0 - acts) * normals * self.slip_len * (s_states ** 2) / p.air_relax_s
+        else:
+            p_air_relax_mat = np.zeros_like(normals)
+
+        n_dot_mat = np.gradient(normals, t, axis=1)
+        p_load_coupling_mat = -0.5 * self.slip_len * (s_states ** 2) * n_dot_mat
+
+        e_s = e_s_mat.sum(axis=0)
+        p_irr_slip = p_irr_slip_mat.sum(axis=0)
+        p_act_leak = p_act_leak_mat.sum(axis=0)
+        p_air_relax = p_air_relax_mat.sum(axis=0)
+        p_load_coupling = p_load_coupling_mat.sum(axis=0)
+
+        w_board = float(np.trapezoid(obs["board_power"], t))
+        w_fric = float(np.trapezoid(obs["fric_power"], t))
+        w_damp = float(np.trapezoid(obs["damp_power"], t))
+        w_damp_grip = float(np.trapezoid(obs["grip_damp_power"], t))
+        w_damp_bend = float(np.trapezoid(obs["bend_damp_power"], t))
+        w_damp_contact = float(np.trapezoid(obs["contact_damp_power"], t))
+        de_mech = float(obs["mech_e"][-1] - obs["mech_e"][0])
+        mech_scale = max(abs(w_board) + abs(w_fric) + abs(w_damp) + abs(de_mech), 1e-12)
+        mech_closure_rel_err = abs(de_mech - (w_board - w_fric - w_damp)) / mech_scale
+
+        de_s = float(e_s[-1] - e_s[0])
+        w_irr_slip = float(np.trapezoid(p_irr_slip, t))
+        w_act_leak = float(np.trapezoid(p_act_leak, t))
+        w_air_relax = float(np.trapezoid(p_air_relax, t))
+        # Midpoint Stieltjes quadrature captures piecewise-smooth kinks in N_i(t) accurately
+        s2_mid = 0.5 * (s_states[:, :-1] ** 2 + s_states[:, 1:] ** 2)
+        dn = np.diff(normals, axis=1)
+        w_load_coupling = float(-0.5 * self.slip_len * np.sum(s2_mid * dn))
+
+        iface_lhs = w_fric - de_s
+        iface_rhs = w_irr_slip + w_act_leak + w_air_relax + w_load_coupling
+        iface_scale = max(abs(w_fric) + abs(de_s) + abs(w_irr_slip) + abs(w_load_coupling), 1e-12)
+        iface_closure_rel_err = abs(iface_lhs - iface_rhs) / iface_scale
+
+        return {
+            "obs": obs,
+            "bristle_storage_j": e_s,
+            "p_irr_slip": p_irr_slip,
+            "p_act_leak": p_act_leak,
+            "p_air_relax": p_air_relax,
+            "p_load_coupling": p_load_coupling,
+            "w_board_j": w_board,
+            "w_fric_j": w_fric,
+            "w_damp_j": w_damp,
+            "w_damp_grip_j": w_damp_grip,
+            "w_damp_bend_j": w_damp_bend,
+            "w_damp_contact_j": w_damp_contact,
+            "de_mech_j": de_mech,
+            "mech_closure_rel_err": float(mech_closure_rel_err),
+            "de_s_j": de_s,
+            "w_irr_slip_j": w_irr_slip,
+            "w_act_leak_j": w_act_leak,
+            "w_air_relax_j": w_air_relax,
+            "w_load_coupling_j": w_load_coupling,
+            "w_iface_lhs_j": float(iface_lhs),
+            "w_iface_rhs_j": float(iface_rhs),
+            "iface_closure_rel_err": float(iface_closure_rel_err),
         }
 
 
@@ -635,18 +722,22 @@ def integrate_v4(
     stop_at_gap_opening: bool = True,
     method: str = "LSODA",
     initial_omega: float = 0.0,
+    initial_state: np.ndarray | None = None,
+    board_speed_fn: Callable[[float], float] | None = None,
 ):
     """Integrate the v4 model with clean event detection for velocity zero, unload, and gap opening."""
     p = model.p
     lead = model.lead_idx
     z_l, r_l, phi_l, b_l = model.zetas[lead], model.offsets[lead], model.phis[lead], model.slopes[lead]
 
-    def first_stop(_, state):
+    def first_stop(t_cur, state):
         _, ry, xq, _, _ = model._point_scalar(z_l, r_l, phi_l, b_l, sin(state[2]), cos(state[2]), state[3])
-        return state[4] - ry * state[6] + xq * state[7] + p.board_speed_m_s
+        u_cur = p.board_speed_m_s if board_speed_fn is None else float(board_speed_fn(t_cur))
+        return state[4] - ry * state[6] + xq * state[7] + u_cur
 
-    def force_loss(_, state):
-        rhs_vec = model.rhs(0.0, state)
+    def force_loss(t_cur, state):
+        u_cur = None if board_speed_fn is None else float(board_speed_fn(t_cur))
+        rhs_vec = model.rhs(0.0, state, board_speed_override=u_cur)
         if p.rigid:
             s_i = state[8 + lead]
             ft_lead = -rhs_vec[4] * model.mass
@@ -702,9 +793,14 @@ def integrate_v4(
         events.append(gap_opening)
         names.append("geometric_gap_opening")
 
-    initial = model.initial.copy()
-    initial[2] += p.theta_kick_rad
-    initial[6] = initial_omega
+    if initial_state is not None:
+        initial = np.asarray(initial_state, dtype=float).copy()
+        if initial.shape != model.initial.shape:
+            raise ValueError(f"Expected initial_state shape {model.initial.shape}, got {initial.shape}")
+    else:
+        initial = model.initial.copy()
+        initial[2] += p.theta_kick_rad
+        initial[6] = initial_omega
     n_state = len(initial)
     if atol is None:
         atol_vec = np.full(n_state, rtol * 0.01)
@@ -713,8 +809,14 @@ def integrate_v4(
     else:
         atol_vec = atol
 
+    rhs_fn = (
+        model.rhs
+        if board_speed_fn is None
+        else (lambda t_cur, st: model.rhs(t_cur, st, board_speed_override=float(board_speed_fn(t_cur))))
+    )
+
     sol = solve_ivp(
-        model.rhs,
+        rhs_fn,
         (0.0, horizon),
         initial,
         method=method,
@@ -727,7 +829,7 @@ def integrate_v4(
     if not sol.success:
         # Automatic stiff fallback (Radau) for extreme stiff contact cases (e.g. kn=1e7)
         sol = solve_ivp(
-            model.rhs,
+            rhs_fn,
             (0.0, horizon),
             initial,
             method="Radau",

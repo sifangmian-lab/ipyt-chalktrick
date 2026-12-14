@@ -205,9 +205,10 @@ def measure_mark(window, x0, scale):
     return result
 
 
-def analyze_stroke(stroke, data, scale):
+def analyze_stroke(stroke, data, scale, *, min_distance_px=35, min_prominence=300.0, prominence_frac=None):
     normal = data["normal"][3]
-    peaks, _ = signal.find_peaks(normal, distance=35, prominence=300)
+    prom = float(prominence_frac * np.max(normal)) if prominence_frac is not None else float(min_prominence)
+    peaks, _ = signal.find_peaks(normal, distance=int(min_distance_px), prominence=prom)
     boundaries = np.r_[0, (peaks[1:] + peaks[:-1]) // 2, len(normal)]
     candidates, metrics, profiles = [], [], []
     mark_at = np.repeat(np.arange(len(peaks)), np.diff(boundaries))
@@ -369,6 +370,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--photos", type=Path, default=REPO / "docs/研究记录/E6pictures")
     parser.add_argument("--out", type=Path, default=REPO / "experiments/E6_20261113_profiles")
+    parser.add_argument("--min-peak-distance-mm", type=float, default=None,
+                        help="Minimum inter-peak distance in physical mm (overrides --min-peak-distance-px)")
+    parser.add_argument("--min-peak-distance-px", type=int, default=35,
+                        help="Minimum inter-peak distance in pixels (default: 35)")
+    parser.add_argument("--min-prominence", type=float, default=300.0,
+                        help="Minimum peak prominence in encoded gray*px (default: 300.0)")
+    parser.add_argument("--prominence-frac", type=float, default=None,
+                        help="Optional relative prominence fraction of stroke peak maximum (overrides --min-prominence)")
+    parser.add_argument("--blind-acf-audit", action="store_true",
+                        help="Run blind ACF/FFT consensus audit from peak_detection.py")
     args = parser.parse_args()
     cv2.setRNGSeed(0)
     sift = cv2.SIFT_create(nfeatures=12000)
@@ -397,11 +408,33 @@ def main():
 
     ruler = ruler_scale(normal)
     scale = ruler["px_per_mm"]
+    min_distance_px = (
+        max(1, int(round(args.min_peak_distance_mm * scale)))
+        if args.min_peak_distance_mm is not None
+        else int(args.min_peak_distance_px)
+    )
+    min_distance_mm = float(min_distance_px / scale)
     candidates, metrics, profiles = [], [], []
+    blind_audits = {}
+    if args.blind_acf_audit:
+        from peak_detection import blind_pitch_analysis  # noqa: E402
     for stroke in range(1, len(BANDS) + 1):
-        results = analyze_stroke(stroke, {name: rows[stroke - 1] for name, rows in data.items()}, scale)
+        results = analyze_stroke(
+            stroke,
+            {name: rows[stroke - 1] for name, rows in data.items()},
+            scale,
+            min_distance_px=min_distance_px,
+            min_prominence=args.min_prominence,
+            prominence_frac=args.prominence_frac,
+        )
         for destination, rows in zip((candidates, metrics, profiles), results):
             destination.extend(rows)
+        if args.blind_acf_audit:
+            x_mm = (X - START) / scale
+            blind_audits[stroke] = blind_pitch_analysis(
+                x_mm, data["normal"][stroke - 1][3],
+                prominence_frac=args.prominence_frac if args.prominence_frac is not None else 0.15,
+            )
     included = [row for row in candidates if row["included"]]
     exposure = [row["end_30_exposure_range_px"] for row in included]
     thresholds = [row["normal_end_20_to_40_range_px"] for row in included]
@@ -415,8 +448,10 @@ def main():
             "longitudinal_gaussian_sigma_px": 2,
             "transverse_gaussian_sigma_px_for_fwhm": 1,
             "rolling_median_px": 101,
-            "minimum_peak_distance_px": 35,
-            "minimum_peak_prominence_gray_px": 300,
+            "minimum_peak_distance_px": min_distance_px,
+            "minimum_peak_distance_mm": min_distance_mm,
+            "minimum_peak_prominence_gray_px": None if args.prominence_frac is not None else args.min_prominence,
+            "minimum_peak_prominence_frac": args.prominence_frac,
             "maximum_window_half_length_px": 62,
             "maximum_peak_offset_px": 10,
             "thresholds_percent_of_peak": THRESHOLDS,
@@ -441,6 +476,17 @@ def main():
         ]),
         "strokes": {},
     }
+    if blind_audits:
+        summary["blind_acf_audit"] = {
+            s: {
+                "pitch_acf_mm": res["pitch_acf_mm"],
+                "pitch_fft_mm": res["pitch_fft_mm"],
+                "lambda_blind_mm": res["lambda_blind_mm"],
+                "blind_pitch_median_mm": res["pitch_median_mm"],
+                "period_doubling_flag": res["period_doubling_flag"],
+            }
+            for s, res in blind_audits.items()
+        }
     for stroke in range(1, len(BANDS) + 1):
         rows = [row for row in candidates if row["stroke_id"] == stroke]
         normal_rows = [row for row in metrics
