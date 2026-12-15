@@ -67,6 +67,14 @@ class V4Parameters:
     p_smooth_m: float = 2.0e-6
     steady_init: bool = False
     theta_kick_rad: float = 0.0
+    # Apparatus moving-stage generalized inertia & empirical chalk geometry overrides
+    stage_mass_x_kg: float = 0.0
+    stage_mass_y_kg: float = 0.0
+    clamp_inertia_kg_m2: float = 0.0
+    mass_override_kg: float | None = None
+    inertia_override_kg_m2: float | None = None
+    kb_override_n_m: float | None = None
+    mode_mass_override_kg: float | None = None
 
 
 def _shape(zeta: float) -> float:
@@ -92,12 +100,33 @@ class V4Model:
         self.p = p
         self.L = p.length_m
         self.R = p.radius_m
-        self.mass = p.density_kg_m3 * np.pi * p.radius_m**2 * p.length_m
-        self.inertia = self.mass * p.length_m**2 / 12.0
+        self.mass = (
+            float(p.mass_override_kg)
+            if p.mass_override_kg is not None
+            else p.density_kg_m3 * np.pi * p.radius_m**2 * p.length_m
+        )
+        self.inertia = (
+            float(p.inertia_override_kg_m2)
+            if p.inertia_override_kg_m2 is not None
+            else self.mass * p.length_m**2 / 12.0
+        )
         self.weight = self.mass * p.gravity_m_s2
-        self.mode_mass = self.mass * 9.0 / 2800.0
-        self.kb = 3.0 * p.young_pa * np.pi * p.radius_m**4 / (4.0 * p.length_m**3)
+        self.mode_mass = (
+            float(p.mode_mass_override_kg)
+            if p.mode_mass_override_kg is not None
+            else self.mass * 9.0 / 2800.0
+        )
+        self.kb = (
+            float(p.kb_override_n_m)
+            if p.kb_override_n_m is not None
+            else 3.0 * p.young_pa * np.pi * p.radius_m**4 / (4.0 * p.length_m**3)
+        )
         self.cb = 2.0 * p.bend_zeta * sqrt(self.kb * self.mode_mass)
+        self.has_stage_inertia = (
+            p.stage_mass_x_kg > 0.0 or p.stage_mass_y_kg > 0.0 or p.clamp_inertia_kg_m2 > 0.0
+        )
+        if p.rigid and self.has_stage_inertia:
+            raise NotImplementedError("Rigid-surface limit with moving stage inertia is not implemented.")
         self.slip_len = (
             p.slip_len_m if p.slip_len_m is not None else N_REF_FOR_SLIP_LEN / p.sigma0_n_m
         )
@@ -410,10 +439,47 @@ class V4Model:
                 torque += -ry * ft + rx * normal
                 modal += xq * ft + yq * normal
 
-        ax = fx / self.mass
-        ay = fy / self.mass - p.gravity_m_s2
-        alpha = (torque - 2.0 * self.mode_mass * q * wq * omega) / i_eff
-        aq = (modal / self.mode_mass + q * omega * omega) if p.flexible else 0.0
+        if self.has_stage_inertia:
+            j_h = np.array(
+                [
+                    [1.0, 0.0, -hy, hxq],
+                    [0.0, 1.0, hx, hyq],
+                    [0.0, 0.0, 1.0, self.slope_h],
+                ],
+                dtype=float,
+            )
+            c_h = np.array(
+                [
+                    -hx * omega * omega - 2.0 * hyq * omega * wq,
+                    -hy * omega * omega + 2.0 * hxq * omega * wq,
+                    0.0,
+                ],
+                dtype=float,
+            )
+            d_st = np.array([p.stage_mass_x_kg, p.stage_mass_y_kg, p.clamp_inertia_kg_m2], dtype=float)
+            q_vec = np.array(
+                [
+                    fx,
+                    fy - self.mass * p.gravity_m_s2,
+                    torque - 2.0 * self.mode_mass * q * wq * omega,
+                    modal + self.mode_mass * q * omega * omega,
+                ],
+                dtype=float,
+            )
+            m_base = np.diag([self.mass, self.mass, i_eff, self.mode_mass])
+            m_tot = m_base + (j_h.T * d_st) @ j_h
+            q_eff = q_vec - j_h.T @ (d_st * c_h)
+            if p.flexible:
+                acc = np.linalg.solve(m_tot, q_eff)
+                ax, ay, alpha, aq = float(acc[0]), float(acc[1]), float(acc[2]), float(acc[3])
+            else:
+                acc3 = np.linalg.solve(m_tot[:3, :3], q_eff[:3])
+                ax, ay, alpha, aq = float(acc3[0]), float(acc3[1]), float(acc3[2]), 0.0
+        else:
+            ax = fx / self.mass
+            ay = fy / self.mass - p.gravity_m_s2
+            alpha = (torque - 2.0 * self.mode_mass * q * wq * omega) / i_eff
+            aq = (modal / self.mode_mass + q * omega * omega) if p.flexible else 0.0
         return (vx, vy, omega, wq, ax, ay, alpha, aq, *s_dots)
 
     def _point_arrays(self, zeta: float, offset: float, phi: float, b: float, state: np.ndarray):
@@ -565,12 +631,18 @@ class V4Model:
                     m2_rates[i] = np.where(active_b, r_i * v_i - bristle * z_dot, 0.0)
                     bristle_energies += 0.5 * p.sigma0_n_m * z_i**2
 
-        # Mechanical energy (exact 4-DOF + grip springs + contact springs)
+        # Mechanical energy (exact 4-DOF + optional moving stage inertia + grip springs + contact springs)
         t_kin = (
             0.5 * self.mass * (vx**2 + vy**2)
             + 0.5 * (self.inertia + self.mode_mass * q**2) * omega**2
             + (0.5 * self.mode_mass * wq**2 if p.flexible else 0.0)
         )
+        if self.has_stage_inertia:
+            t_kin += (
+                0.5 * p.stage_mass_x_kg * hvx**2
+                + 0.5 * p.stage_mass_y_kg * hvy**2
+                + 0.5 * p.clamp_inertia_kg_m2 * omega_g**2
+            )
         v_grav = self.weight * yc
         v_bend = 0.5 * self.kb * q**2 if p.flexible else 0.0
         v_grip = (
@@ -597,7 +669,7 @@ class V4Model:
         board_power = r_tot * u_board
         fric_power = (resistances * v_slips).sum(axis=0)
         grip_damp_power = p.cx_ns_m * hvx**2 + p.cy_ns_m * hvy**2 + p.ct_nms_rad * omega_g**2
-        bend_damp_power = (self.cb * wq**2) if p.flexible else 0.0
+        bend_damp_power = (self.cb * wq**2) if p.flexible else np.zeros(nt)
         damp_power = grip_damp_power + bend_damp_power + damping_contact_power
 
         return {

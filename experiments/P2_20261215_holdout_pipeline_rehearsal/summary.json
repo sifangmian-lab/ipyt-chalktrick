@@ -1,0 +1,246 @@
+{
+  "mode": "SYNTHETIC_END_TO_END_REHEARSAL_NO_NEW_LAB_DATA",
+  "scenarios": [
+    {
+      "scenario": "M2_truth",
+      "true_params": {
+        "mu_k": 0.51,
+        "v_s": 0.018,
+        "law": "M2"
+      },
+      "fit": {
+        "mu_s_fixed": 0.68626,
+        "mu_k_hat": 0.504,
+        "mu_k_ci95": [
+          0.49848,
+          0.50955
+        ],
+        "v_s_hat_m_s": 0.01897,
+        "v_s_ci95_m_s": [
+          0.01828,
+          0.0197
+        ]
+      },
+      "m1_m2_discrimination": {
+        "R_5_50_obs": 1.343,
+        "R_5_50_obs_2sigma": 0.0519,
+        "R_5_50_M2": 1.3425,
+        "R_5_50_M2_2sigma": 0.0183,
+        "verdict": "support_M2",
+        "reason": "观测沉积比在 2σ 内吻合 M2 摩擦比且与 M1(=1.00) 显著分离。"
+      },
+      "stage_d_identifiability": {
+        "param_names": [
+          "mu_k",
+          "v_s",
+          "beta",
+          "G_cam",
+          "slip_len_um",
+          "sigma_opt_um"
+        ],
+        "singular_values": [
+          2.20864,
+          1.22157,
+          0.97536,
+          0.2177,
+          0.0,
+          0.0
+        ],
+        "jacobian_cond": "inf (>1e12)",
+        "nullspace_weights": {
+          "mu_k": 0.0,
+          "v_s": 0.0,
+          "beta": 0.0,
+          "G_cam": 0.0,
+          "slip_len_um": -0.9997,
+          "sigma_opt_um": 0.0256
+        },
+        "identifiable_separately": [
+          "mu_k",
+          "v_s"
+        ],
+        "identifiable_only_as_product": [
+          "beta * G_cam (collinear in steady intensity; sub-SV ratio = 8.74e-13)"
+        ],
+        "coupled_in_width": [
+          "slip_len_um & sigma_opt_um (sub-SV ratio = 0.00e+00; requires independent optical PSF calibration)"
+        ]
+      },
+      "holdout_steady_force_mape_pct": 0.733,
+      "holdout_steady_intensity_mape_pct": 2.413,
+      "holdout_dash_trials": [
+        {
+          "trial": "holdout_dash_0p14_m10",
+          "obs_period_ms": 12.732,
+          "pred_period_ms": 12.746,
+          "period_rel_err": 0.0011,
+          "obs_blind_pitch_mm": 1.8,
+          "pred_blind_pitch_mm": 1.825,
+          "pitch_rel_err": 0.0139,
+          "profile_nrmse": 0.3346,
+          "status_note": "predicted_oscillation"
+        },
+        {
+          "trial": "holdout_dash_0p16_m5",
+          "obs_period_ms": 11.329,
+          "pred_period_ms": 11.814,
+          "period_rel_err": 0.0428,
+          "obs_blind_pitch_mm": 1.825,
+          "pred_blind_pitch_mm": 1.913,
+          "pitch_rel_err": 0.0479,
+          "profile_nrmse": 0.3541,
+          "status_note": "predicted_oscillation"
+        },
+        {
+          "trial": "holdout_highload_control_2p0N",
+          "obs_period_ms": 0.0,
+          "pred_period_ms": 0.0,
+          "period_rel_err": null,
+          "obs_blind_pitch_mm": null,
+          "pred_blind_pitch_mm": null,
+          "pitch_rel_err": null,
+          "profile_nrmse": 0.0,
+          "status_note": "non_oscillating_control_recorded"
+        }
+      ]
+    },
+    {
+      "scenario": "M1_truth",
+      "true_params": {
+        "mu_k": 0.51,
+        "v_s": 0.018,
+        "law": "M1"
+      },
+      "fit": {
+        "mu_s_fixed": 0.68626,
+        "mu_k_hat": 0.509,
+        "mu_k_ci95": [
+          0.50186,
+          0.51691
+        ],
+        "v_s_hat_m_s": 0.01788,
+        "v_s_ci95_m_s": [
+          0.01713,
+          0.01872
+        ]
+      },
+      "m1_m2_discrimination": {
+        "R_5_50_obs": 0.9867,
+        "R_5_50_obs_2sigma": 0.0402,
+        "R_5_50_M2": 1.3203,
+        "R_5_50_M2_2sigma": 0.0226,
+        "verdict": "support_M1",
+        "reason": "观测沉积比在 2σ 内吻合 M1(=1.00) 且与 M2 摩擦比显著分离。"
+      },
+      "stage_d_identifiability": {
+        "param_names": [
+          "mu_k",
+          "v_s",
+          "beta",
+          "G_cam",
+          "slip_len_um",
+          "sigma_opt_um"
+        ],
+        "singular_values": [
+          2.2147,
+          1.23756,
+          0.97536,
+          0.20877,
+          0.0,
+          0.0
+        ],
+        "jacobian_cond": "inf (>1e12)",
+        "nullspace_weights": {
+          "mu_k": 0.0,
+          "v_s": 0.0,
+          "beta": 0.0,
+          "G_cam": 0.0,
+          "slip_len_um": -0.9997,
+          "sigma_opt_um": 0.0256
+        },
+        "identifiable_separately": [
+          "mu_k",
+          "v_s"
+        ],
+        "identifiable_only_as_product": [
+          "beta * G_cam (collinear in steady intensity; sub-SV ratio = 8.95e-13)"
+        ],
+        "coupled_in_width": [
+          "slip_len_um & sigma_opt_um (sub-SV ratio = 0.00e+00; requires independent optical PSF calibration)"
+        ]
+      },
+      "holdout_steady_force_mape_pct": 0.568,
+      "holdout_steady_intensity_mape_pct": 2.868,
+      "holdout_dash_trials": []
+    },
+    {
+      "scenario": "flat_stribeck_indistinguishable",
+      "true_params": {
+        "mu_k": 0.51,
+        "v_s": 0.0012,
+        "law": "M2"
+      },
+      "fit": {
+        "mu_s_fixed": 0.68626,
+        "mu_k_hat": 0.51069,
+        "mu_k_ci95": [
+          0.50836,
+          0.51277
+        ],
+        "v_s_hat_m_s": 0.00084,
+        "v_s_ci95_m_s": [
+          0.00084,
+          0.00084
+        ]
+      },
+      "m1_m2_discrimination": {
+        "R_5_50_obs": 1.0225,
+        "R_5_50_obs_2sigma": 0.0369,
+        "R_5_50_M2": 0.9862,
+        "R_5_50_M2_2sigma": 0.0129,
+        "verdict": "indistinguishable",
+        "reason": "5 vs 50 mm/s 实测摩擦比接近 1（Stribeck 平坦区），当前速度窗无法区分 M1 与 M2。"
+      },
+      "stage_d_identifiability": {
+        "param_names": [
+          "mu_k",
+          "v_s",
+          "beta",
+          "G_cam",
+          "slip_len_um",
+          "sigma_opt_um"
+        ],
+        "singular_values": [
+          2.71519,
+          1.27582,
+          0.97536,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jacobian_cond": "inf (>1e12)",
+        "nullspace_weights": {
+          "mu_k": 0.0,
+          "v_s": 0.0,
+          "beta": 0.0,
+          "G_cam": 0.0,
+          "slip_len_um": -0.9997,
+          "sigma_opt_um": 0.0256
+        },
+        "identifiable_separately": [
+          "mu_k",
+          "v_s"
+        ],
+        "identifiable_only_as_product": [
+          "beta * G_cam (collinear in steady intensity; sub-SV ratio = 7.41e-17)"
+        ],
+        "coupled_in_width": [
+          "slip_len_um & sigma_opt_um (sub-SV ratio = 0.00e+00; requires independent optical PSF calibration)"
+        ]
+      },
+      "holdout_steady_force_mape_pct": 0.884,
+      "holdout_steady_intensity_mape_pct": 1.98,
+      "holdout_dash_trials": []
+    }
+  ]
+}

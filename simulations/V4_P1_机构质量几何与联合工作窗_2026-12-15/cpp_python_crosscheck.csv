@@ -1,0 +1,7 @@
+﻿case_id,cpp_status,py_status,cpp_cycles,py_cycles,cpp_period_ms,py_period_ms,period_rel_diff,cpp_max_gap_um,py_max_gap_um,gap_rel_diff,mech_closure_rel_err,iface_closure_rel_err
+bare_routeA_nominal,2,2,53,53,4.67091,4.67091,5.459e-10,243.02,243.023,1.286e-05,1.198e-06,4.550e-05
+only_my_86p3g_routeA,2,2,78,78,3.16426,3.16426,4.040e-07,79.195,79.199,4.745e-05,3.642e-08,3.744e-05
+pa12_stages_routeA_decayed,1,1,0,0,0.0,0.0,0.000e+00,0.0,-2.856,2.856e+00,1.175e-07,9.237e-07
+routeB_ss_hw_S02_nominal,2,2,100,100,2.50052,2.50052,1.206e-06,57.854,57.856,3.317e-05,1.077e-05,1.885e-05
+G2a_taper_routeB_ss_hw_S02,2,2,14,14,17.59312,17.59212,5.656e-05,189.273,188.988,1.507e-03,4.564e-07,4.819e-06
+routeA_bare_lowU_0p35,2,2,43,43,4.60263,4.60263,1.868e-07,205.159,205.166,3.507e-05,3.980e-06,7.327e-05

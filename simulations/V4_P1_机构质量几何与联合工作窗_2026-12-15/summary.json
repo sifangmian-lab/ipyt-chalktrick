@@ -1,0 +1,91 @@
+{
+  "routeA_mx_redline_g": 0.75,
+  "routeA_ith_redline_1e6_kgm2": 0.15,
+  "routeA_retuned_periodic_hits_of_192": 0,
+  "routeB_retuned_periodic_hits_of_180": 10,
+  "window_3d_routeB_ss_hw_periodic_of_600": 52,
+  "window_3d_routeA_bare_periodic_of_833": 385,
+  "max_cpp_py_period_rel_diff": 5.656e-05,
+  "max_mech_closure_rel_err": 1.077e-05,
+  "max_iface_closure_rel_err": 7.327e-05,
+  "blind_optical_candidates": [
+    {
+      "candidate": "routeA_bare_nom (0.50,42.5,0.45)",
+      "speed_m_s": 0.5,
+      "mech_period_ms": 4.6709,
+      "mech_cv": 0.0001,
+      "expected_ut_mm": 2.3355,
+      "blind_pitch_mm": 2.325,
+      "acf_pitch_mm": 2.3351,
+      "pitch_rel_err": 0.0045,
+      "n_peaks": 37,
+      "blank_fraction_5pct": 0.8362,
+      "visible_blank": true
+    },
+    {
+      "candidate": "routeA_bare_lowU (0.35,42.5,0.45)",
+      "speed_m_s": 0.35,
+      "mech_period_ms": 4.5933,
+      "mech_cv": 0.0153,
+      "expected_ut_mm": 1.6077,
+      "blind_pitch_mm": 1.6,
+      "acf_pitch_mm": 1.609,
+      "pitch_rel_err": 0.0048,
+      "n_peaks": 38,
+      "blank_fraction_5pct": 0.8003,
+      "visible_blank": true
+    },
+    {
+      "candidate": "routeA_bare_highN (0.50,42.5,0.70)",
+      "speed_m_s": 0.5,
+      "mech_period_ms": 4.6538,
+      "mech_cv": 0.0002,
+      "expected_ut_mm": 2.3269,
+      "blind_pitch_mm": 2.325,
+      "acf_pitch_mm": 2.3267,
+      "pitch_rel_err": 0.0008,
+      "n_peaks": 37,
+      "blank_fraction_5pct": 0.839,
+      "visible_blank": true
+    },
+    {
+      "candidate": "routeB_ss_hw_S02 (0.14,-22.5,0.65)",
+      "speed_m_s": 0.14,
+      "mech_period_ms": 2.5005,
+      "mech_cv": 0.0129,
+      "expected_ut_mm": 0.3501,
+      "blind_pitch_mm": 0.35,
+      "acf_pitch_mm": 0.3517,
+      "pitch_rel_err": 0.0002,
+      "n_peaks": 91,
+      "blank_fraction_5pct": 0.2209,
+      "visible_blank": true
+    },
+    {
+      "candidate": "G2a_taper_routeB_m10 (0.14,-10,0.35)",
+      "speed_m_s": 0.14,
+      "mech_period_ms": 17.5921,
+      "mech_cv": 0.0301,
+      "expected_ut_mm": 2.4629,
+      "blind_pitch_mm": 4.75,
+      "acf_pitch_mm": 4.7641,
+      "pitch_rel_err": 0.9286,
+      "n_peaks": 8,
+      "blank_fraction_5pct": 0.8636,
+      "visible_blank": true
+    },
+    {
+      "candidate": "G2a_taper_routeB_m5 (0.14,-5,0.35)",
+      "speed_m_s": 0.14,
+      "mech_period_ms": 14.9155,
+      "mech_cv": 0.0271,
+      "expected_ut_mm": 2.0882,
+      "blind_pitch_mm": 2.075,
+      "acf_pitch_mm": 2.0816,
+      "pitch_rel_err": 0.0063,
+      "n_peaks": 15,
+      "blank_fraction_5pct": 0.8131,
+      "visible_blank": true
+    }
+  ]
+}

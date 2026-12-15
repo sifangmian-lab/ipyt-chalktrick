@@ -1,0 +1,4 @@
+﻿trial,obs_period_ms,pred_period_ms,period_rel_err,obs_blind_pitch_mm,pred_blind_pitch_mm,pitch_rel_err,profile_nrmse,status_note
+holdout_dash_0p14_m10,12.732,12.746,0.0011,1.8,1.825,0.0139,0.3346,predicted_oscillation
+holdout_dash_0p16_m5,11.329,11.814,0.0428,1.825,1.913,0.0479,0.3541,predicted_oscillation
+holdout_highload_control_2p0N,0.0,0.0,,,,,0.0,non_oscillating_control_recorded

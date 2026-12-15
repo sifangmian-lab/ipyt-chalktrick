@@ -1,0 +1,5 @@
+﻿RunID,Date,Block,ChalkID,ClampType,Temp_C,RH_pct,L_mm,a_mm,b_mm,Mass_g,Target_N,Target_U_mm_s,Stroke_mm,Wait_s,Force_SampleRate_Hz,ZeroDrift_N,Steady_N0_N,Steady_R0_N,Mu_Force,R_CV_pct,Meas_U_mm_s,U_Fluct_pct,Theta0_deg,Mu_Lock,SlideMode,Cam_ISO,Shutter_0EV,Scale_px_per_mm,RegResid_px,MaxPixel,I_line_0EV,ExposureDiff_pct,ForceFile,VideoFile,EmptyImg,MarkImg_0EV,Valid,Notes
+SYN_M2_truth_C03_N3_V8_H1,2026-12-16,Holdout-Steady,C03,locked_rigid,,,60.54,,,12.93,3.0,8.0,,,1000,,3.0103,1.9592,0.65083,2.4,8.05,,30.0,,steady,,,,,,202.674,,,,,,1,Synthetic holdout (M2_truth)
+SYN_M2_truth_C03_N3_V15_H1,2026-12-16,Holdout-Steady,C03,locked_rigid,,,60.54,,,12.93,3.0,15.0,,,1000,,2.9835,1.7751,0.59497,2.4,14.74,,30.0,,steady,,,,,,174.421,,,,,,1,Synthetic holdout (M2_truth)
+SYN_M2_truth_C03_N3_V35_H1,2026-12-16,Holdout-Steady,C03,locked_rigid,,,60.54,,,12.93,3.0,35.0,,,1000,,3.0146,1.5314,0.50799,2.4,34.46,,30.0,,steady,,,,,,152.514,,,,,,1,Synthetic holdout (M2_truth)
+SYN_M2_truth_C03_N3_V80_H1,2026-12-16,Holdout-Steady,C03,locked_rigid,,,60.54,,,12.93,3.0,80.0,,,1000,,3.0334,1.5305,0.50456,2.4,79.22,,30.0,,steady,,,,,,157.272,,,,,,1,Synthetic holdout (M2_truth)

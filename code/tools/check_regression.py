@@ -16,12 +16,16 @@
 """
 from __future__ import annotations
 
+import csv
+import json
 import os
+from pathlib import Path
 import sys
 
 import numpy as np
 from scipy.integrate import solve_ivp
 
+ROOT = Path(__file__).resolve().parents[2]
 CODE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, CODE)
 import v2_model as vm                      # noqa: E402
@@ -384,9 +388,110 @@ def test_v4_p0_audits():
           f"rel_errs={[round(e, 4) for e in errs]}, doubling={dbls}")
 
 
+def test_v4_p1_p2_audits():
+    """9. P1 机构质量/几何/采集链/锁止分离 与 P2 留出管线回归断言"""
+    import analyze_e2e6_sync as sync_mod
+    import daq_chain_audit as daq_mod
+    import p2_holdout_pipeline as p2_mod
+    import v4_p1_apparatus_mass_audit as p1_mod
+    import v4_model as v4
+
+    # 9.1 V4Model 含全套随动质量 + 实测锥形粉笔覆盖：机械能与接口能量闭合 + C++/Python 周期一致
+    vp_g2a = p1_mod.make_base_route_b(
+        length_m=0.06054,
+        radius_m=0.0040925,
+        mass_override_kg=0.0129284,
+        inertia_override_kg_m2=6.5848e-6,
+        kb_override_n_m=17474.91,
+        mode_mass_override_kg=2.9941e-5,
+        stage_mass_x_kg=0.067,
+        stage_mass_y_kg=0.142,
+        clamp_inertia_kg_m2=4.5e-6,
+        ky_n_m=6180.0,
+        angle_deg=-10.0,
+        board_speed_m_s=0.14,
+        preload_n=0.35,
+        theta_kick_rad=0.008,
+    )
+    m_g2a = v4.V4Model(vp_g2a)
+    sol_g2a, _, _ = v4.integrate_v4(
+        m_g2a, max_step=8e-6, rtol=1e-7, horizon=0.60,
+        stop_at_velocity_zero=False, stop_at_force_zero=False, stop_at_gap_opening=False,
+    )
+    t_g2a = np.arange(0.0, 0.60 + 1e-12, 1e-5)
+    bud_g2a = m_g2a.interface_energy_budget(t_g2a, sol_g2a.sol(t_g2a))
+    st_g2a = p1_mod.extract_stats(t_g2a, bud_g2a["obs"], settled_from=0.35)
+    cpp_g2a_path = ROOT / "simulations" / "V4_P1_机构质量几何与联合工作窗_2026-12-15" / "cpp_python_crosscheck.csv"
+    with cpp_g2a_path.open(encoding="utf-8-sig", newline="") as f:
+        xrows = list(csv.DictReader(f))
+    cpp_row = next(r for r in xrows if r["case_id"] == "G2a_taper_routeB_ss_hw_S02")
+    rel_cpp_py = abs(st_g2a["period_ms"] - float(cpp_row["cpp_period_ms"])) / float(cpp_row["cpp_period_ms"])
+    check(
+        "P1 含随动质量+锥台粉笔能量闭合(<1e-4)且与C++周期吻合(<1e-3)",
+        bud_g2a["mech_closure_rel_err"] < 1e-4
+        and bud_g2a["iface_closure_rel_err"] < 1e-4
+        and rel_cpp_py < 1e-3
+        and st_g2a["status"] == 2,
+        f"mech={bud_g2a['mech_closure_rel_err']:.2e}, iface={bud_g2a['iface_closure_rel_err']:.2e}, relT={rel_cpp_py:.2e}",
+    )
+
+    # 9.2 采集链共振与环路功相移审计自检
+    res_rows = daq_mod.audit_sensor_resonance()
+    lc150 = next(r for r in res_rows if "LC_1kg_typ" in r["sensor_config"] and r["suspended_mass_g"] == 150.0)
+    trace = daq_mod.load_nominal_settled()
+    _, crit = daq_mod.audit_phase_skew_and_filtering(trace)
+    check(
+        "P1 采集链共振(<211 Hz)与环路功临界相移红线(<0.30 ms)检出",
+        (not lc150["usable_for_211hz_force"])
+        and lc150["fn_hz"] < 120.0
+        and 0.0 < crit["max_tolerable_skew_10pct_ms"] <= 0.05
+        and crit["min_sign_flip_skew_ms"] is not None
+        and crit["min_sign_flip_skew_ms"] < 0.30,
+        f"fn_150g={lc150['fn_hz']} Hz, skew_10pct={crit['max_tolerable_skew_10pct_ms']} ms, flip={crit['min_sign_flip_skew_ms']} ms",
+    )
+
+    # 9.3 锁止扫速分析脚本拦截式(7)并检出法向力缓漂
+    sync_out = sync_mod.run_self_test()
+    lk = sync_out["locked_20_80"]
+    check(
+        "P1 锁止 E2 分析禁用式(7)并检出法向力漂移 (1.828->1.923 N)",
+        (not lk["eq7_applicable"])
+        and (lk["mu_lock"] is None)
+        and lk["drift_warning"]
+        and abs(sync_out["mean_normal_50_100ms_n"] - 1.8279) < 0.01
+        and abs(sync_out["mean_normal_150_200ms_n"] - 1.9227) < 0.01,
+        f"eq7={lk['eq7_applicable']}, N50_100={sync_out['mean_normal_50_100ms_n']}, N150_200={sync_out['mean_normal_150_200ms_n']}",
+    )
+
+    # 9.4 P2 留出管线三场景判定与归档留出预测误差验证
+    verdicts = {}
+    for sc, mk, vs, law, seed in (
+        ("M2_truth", 0.51, 0.018, "M2", 101),
+        ("M1_truth", 0.51, 0.018, "M1", 202),
+        ("flat_stribeck_indistinguishable", 0.51, 0.0012, "M2", 303),
+    ):
+        cal_r, hold_r = p2_mod.generate_synthetic_steady_dataset(
+            scenario=sc, true_mu_k=mk, true_v_s=vs, true_law=law, seed=seed
+        )
+        assert {r["ChalkID"] for r in cal_r}.isdisjoint({r["ChalkID"] for r in hold_r})
+        verdicts[sc] = p2_mod.discriminate_m1_m2(cal_r)["verdict"]
+    p2_sum_path = ROOT / "experiments" / "P2_20261215_holdout_pipeline_rehearsal" / "summary.json"
+    p2_sum = json.loads(p2_sum_path.read_text(encoding="utf-8"))
+    dash_trials = p2_sum["scenarios"][0]["holdout_dash_trials"]
+    check(
+        "P2 管线准确分辨 M2/M1/不可区分 且虚线留出点距误差<6%",
+        verdicts["M2_truth"] == "support_M2"
+        and verdicts["M1_truth"] == "support_M1"
+        and verdicts["flat_stribeck_indistinguishable"] == "indistinguishable"
+        and all(t["pitch_rel_err"] < 0.06 for t in dash_trials[:2])
+        and dash_trials[2]["status_note"] == "non_oscillating_control_recorded",
+        f"verdicts={verdicts}, pitch_errs={[t['pitch_rel_err'] for t in dash_trials[:2]]}",
+    )
+
+
 if __name__ == "__main__":
     print("=" * 68)
-    print("回归测试：v1 / v2 / v3 / v4 基准、P0 专项审计与 I(ξ) 后处理")
+    print("回归测试：v1 / v2 / v3 / v4 基准、P0/P1/P2 专项审计与 I(ξ) 后处理")
     print("=" * 68)
     test_deposit_profile()
     test_v1_nominal()
@@ -396,6 +501,7 @@ if __name__ == "__main__":
     test_v3_benchmark()
     test_v4_benchmark()
     test_v4_p0_audits()
+    test_v4_p1_p2_audits()
     print("-" * 68)
     if FAIL:
         print(f"结果：{len(FAIL)} 项失败 -> {FAIL}")
