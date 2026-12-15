@@ -533,6 +533,57 @@ def test_cad_v4_audit():
     )
 
 
+# ---------------- 11. chalk-apparatus-v4r2 DFM 可加工性定型与五工艺动力学闭环回归 ----------------
+def test_cad_v4r2_dfm_audit():
+    cad_dir = ROOT / "assets" / "实验装置" / "chalk-apparatus-v4r2"
+    base_dfm = json.loads((cad_dir / "v4_pre_dfm_baseline_findings.json").read_text(encoding="utf-8"))
+    audit = json.loads((cad_dir / "dfm_audit_report.json").read_text(encoding="utf-8"))
+    dyn = json.loads((cad_dir / "v4r2_dynamics_crosscheck.json").read_text(encoding="utf-8"))
+
+    vpg = audit["vendor_process_groups"]
+    gm = audit["generalized_mass_and_resonance"]
+    asm_ok = all(v["hits"] == 0 for v in audit["assembly_checks"].values())
+    dfm_ok = len(audit["dfm_12_remediation_checks"]) == 12 and all(d["passed"] for d in audit["dfm_12_remediation_checks"])
+    sweep_ok = (
+        len(audit["angle_sweep_checks"]) == 11
+        and all(s["arc_screw_in_slot_clear"] and s["max_interference_mm3"] < 1e-3 for s in audit["angle_sweep_checks"])
+    )
+    wrench_ok = len(audit["wrench_accessibility_checks"]) == 16 and all(w["clear"] for w in audit["wrench_accessibility_checks"])
+    bom_ok = len(audit["fastener_bom_closure_checks"]) == 13 and all(j["in_bom"] for j in audit["fastener_bom_closure_checks"])
+
+    check(
+        "CAD v4r2 DFM 定型(v4 12缺陷清零/5工艺13+3件/9 DXF/6态零干涉/16扳手/13紧固件闭环)",
+        base_dfm["defect_count"] == 12
+        and audit["passed"]
+        and audit["critical_defects"] == 0
+        and audit["high_defects"] == 0
+        and dfm_ok
+        and len(vpg["01_cnc_6061_al"]) == 5
+        and len(vpg["02_mjf_pa12"]) == 5
+        and len(vpg["03_sla_tough_resin"]) == 3
+        and len(vpg["optional_3d_backup"]) == 3
+        and len(audit["laser_etch_dxf_checks"]) == 9
+        and asm_ok
+        and sweep_ok
+        and wrench_ok
+        and bom_ok
+        and gm["stage_mass_y_kg"] < 0.120
+        and gm["gravity_sag_with_G2a_mm"]["S02_primary"] < 0.22
+        and gm["suspended_resonance_hz"]["with_P10B_bypass_6061Al"] > 1200.0,
+        f"my={gm['stage_mass_y_kg']}kg, sag={gm['gravity_sag_with_G2a_mm']['S02_primary']}mm, fn_bypass={gm['suspended_resonance_hz']['with_P10B_bypass_6061Al']}Hz",
+    )
+
+    c0 = dyn["cases"][0]
+    check(
+        "CAD v4r2 五工艺广义质量×SUS301-EH刚度动力学闭环 (3工况status=2/盲测<2%/闭合<1e-4)",
+        dyn["passed"]
+        and c0["case_id"] == "G2a_routeB_S02_m5deg_primary"
+        and all(c["status"] == 2 and c["visible_blank"] and c["pitch_rel_err"] < 0.02 for c in dyn["cases"])
+        and all(c["mech_closure_rel_err"] < 1e-4 and c["iface_closure_rel_err"] < 1e-4 for c in dyn["cases"]),
+        f"m5_pitch={c0['blind_pitch_mm']}mm (err={c0['pitch_rel_err']}), blank={c0['blank_fraction_5pct']}",
+    )
+
+
 if __name__ == "__main__":
     print("=" * 68)
     print("回归测试：v1 / v2 / v3 / v4 基准、P0/P1/P2/CAD-v4 专项审计与 I(ξ) 后处理")
@@ -547,6 +598,7 @@ if __name__ == "__main__":
     test_v4_p0_audits()
     test_v4_p1_p2_audits()
     test_cad_v4_audit()
+    test_cad_v4r2_dfm_audit()
     print("-" * 68)
     if FAIL:
         print(f"结果：{len(FAIL)} 项失败 -> {FAIL}")

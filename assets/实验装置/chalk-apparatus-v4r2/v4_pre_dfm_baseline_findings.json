@@ -1,0 +1,120 @@
+{
+  "target": "chalk-apparatus-v4 (pre-DFM baseline)",
+  "defect_count": 12,
+  "critical_count": 8,
+  "high_count": 4,
+  "defects": [
+    {
+      "id": "DFM-01",
+      "severity": "CRITICAL",
+      "part": "P04A",
+      "title": "P04A +Y 锁角 M3 六角螺母沉孔击穿 2.60 mm 侧壁",
+      "measured_mm": 0.0,
+      "threshold_mm": 1.8,
+      "passed": false
+    },
+    {
+      "id": "DFM-02",
+      "severity": "CRITICAL",
+      "part": "P04B",
+      "title": "P04B 夹紧耳 M3 螺母沉孔背后余肉仅 0.40 mm 易拉穿",
+      "measured_mm": 0.4,
+      "threshold_mm": 1.8,
+      "passed": false
+    },
+    {
+      "id": "DFM-03",
+      "severity": "CRITICAL",
+      "part": "P04A",
+      "title": "P04A θ 锁止舌片 X 宽 5.50 mm < M4 螺母对边 7.35 mm，两侧穿破",
+      "measured_mm": -0.925,
+      "threshold_mm": 1.2,
+      "passed": false
+    },
+    {
+      "id": "DFM-04",
+      "severity": "CRITICAL",
+      "part": "P03",
+      "title": "P03 θ 锁止耳宽 5.50 mm 钻 Ø4.20 孔，单边孔壁仅 0.65 mm",
+      "measured_mm": 0.65,
+      "threshold_mm": 2.0,
+      "passed": false
+    },
+    {
+      "id": "DFM-05",
+      "severity": "CRITICAL",
+      "part": "P03",
+      "title": "P03 X 锁止耳 M4 螺母沉孔顶部余肉仅 0.26 mm（极易崩裂）",
+      "measured_mm": 0.256,
+      "threshold_mm": 1.8,
+      "passed": false
+    },
+    {
+      "id": "DFM-06",
+      "severity": "CRITICAL",
+      "part": "P04A",
+      "title": "P04A 内侧 -45° 交叉片簧 M3 螺母外侧仅 1.9 mm 即撞 wing_in，无法装入螺母",
+      "measured_mm": 1.8,
+      "threshold_mm": 8.0,
+      "passed": false
+    },
+    {
+      "id": "DFM-07",
+      "severity": "CRITICAL",
+      "part": "P00",
+      "title": "P00 M3 螺钉头/螺母撞 top_bar 与加强筋 (-2.25 mm)，且 M5×10 穿过 8mm 翼板无法咬合 T 螺母",
+      "measured_mm": -2.25,
+      "threshold_mm": 0.5,
+      "m5_protrusion_mm": 2.0,
+      "passed": false
+    },
+    {
+      "id": "DFM-08",
+      "severity": "CRITICAL",
+      "part": "P10A",
+      "title": "P10A (5.0 mm) 固定端 2×M4 孔无沉头，螺钉头/螺母直接顶撞 LZ40 底面",
+      "measured_mm": -4.0,
+      "threshold_mm": 0.3,
+      "passed": false
+    },
+    {
+      "id": "DFM-09",
+      "severity": "HIGH",
+      "part": "P01",
+      "title": "P01 顶板底面 M6 与左右 M4 六角沉孔间距 7.50 mm < 半径和 10.22 mm，相互啃通 2.72 mm",
+      "measured_mm": -2.719,
+      "threshold_mm": 1.2,
+      "passed": false
+    },
+    {
+      "id": "DFM-10",
+      "severity": "HIGH",
+      "part": "P04C",
+      "title": "P04C 衬套 3 条二次释压槽止于 z=19.65（尾环未切通卡死弹性瓣），且最小壁厚仅 1.00 mm",
+      "measured_mm": 1.0,
+      "threshold_mm": 1.3,
+      "all_secondary_slots_through_tail": false,
+      "passed": false
+    },
+    {
+      "id": "DFM-11",
+      "severity": "HIGH",
+      "part": "P04B/P04A",
+      "title": "P04B 止口余肉 0.95 mm、刻槽余肉 0.98 mm，且 Ø4×6.0 mm 定位销长于总孔深 5.50 mm",
+      "measured_pin_seat_mm": 5.5,
+      "pin_len_mm": 6.0,
+      "cb_rim_mm": 0.95,
+      "tick_rim_mm": 0.979,
+      "passed": false
+    },
+    {
+      "id": "DFM-12",
+      "severity": "HIGH",
+      "part": "P08/P01-P03/BOM",
+      "title": "P08 台阶 6.05 mm 大于 6.00 mm 黑板压不紧；XY 槽宽 24.20 最紧余量 0.00 mm；BOM 缺 M5×16/M4×14/M4×25",
+      "p08_clamp_margin_mm": 0.05,
+      "xy_pocket_worst_clearance_mm": 0.0,
+      "passed": false
+    }
+  ]
+}

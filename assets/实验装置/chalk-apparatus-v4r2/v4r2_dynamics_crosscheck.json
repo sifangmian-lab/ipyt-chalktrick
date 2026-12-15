@@ -1,0 +1,68 @@
+{
+  "cad_mass_and_stiffness_inputs": {
+    "stage_mass_x_kg": 0.06115,
+    "stage_mass_y_kg": 0.1125,
+    "clamp_inertia_G2a_kg_m2": 6.4467e-06,
+    "clamp_inertia_7mm_kg_m2": 6.4647e-06,
+    "kx_n_m": 220.038,
+    "ky_n_m": 6185.8,
+    "kt_n_m_rad": 0.0554
+  },
+  "cases": [
+    {
+      "case_id": "G2a_routeB_S02_m5deg_primary",
+      "description": "v4r2 首件主推工况：G2a圆锥 + SUS301-EH 路线B(S04/S06) + S02 (U=0.14 m/s, θ=-5°, N0=0.35 N)",
+      "status": 2,
+      "cycles": 16,
+      "period_ms": 15.0457,
+      "period_cv": 0.043,
+      "max_gap_um": 107.17,
+      "max_normal_n": 3.7,
+      "expected_ut_mm": 2.1064,
+      "blind_pitch_mm": 2.0875,
+      "acf_pitch_mm": 2.1101,
+      "pitch_rel_err": 0.009,
+      "blank_fraction_5pct": 0.8259,
+      "visible_blank": true,
+      "mech_closure_rel_err": 3.575e-07,
+      "iface_closure_rel_err": 3.41e-06
+    },
+    {
+      "case_id": "G2a_routeB_S02_m10deg_check",
+      "description": "v4r2 G2a圆锥大点距对照：U=0.14 m/s, θ=-10°, N0=0.35 N",
+      "status": 2,
+      "cycles": 15,
+      "period_ms": 16.1299,
+      "period_cv": 0.029,
+      "max_gap_um": 173.85,
+      "max_normal_n": 4.42,
+      "expected_ut_mm": 2.2582,
+      "blind_pitch_mm": 2.25,
+      "acf_pitch_mm": 2.2499,
+      "pitch_rel_err": 0.0036,
+      "blank_fraction_5pct": 0.8552,
+      "visible_blank": true,
+      "mech_closure_rel_err": 4.872e-07,
+      "iface_closure_rel_err": 5.852e-06
+    },
+    {
+      "case_id": "Cyl7mm_routeB_S02_m22p5deg",
+      "description": "v4r2 Ø7mm标准圆柱对照：U=0.14 m/s, θ=-22.5°, N0=0.65 N",
+      "status": 2,
+      "cycles": 96,
+      "period_ms": 2.58,
+      "period_cv": 0.017,
+      "max_gap_um": 61.43,
+      "max_normal_n": 4.713,
+      "expected_ut_mm": 0.3612,
+      "blind_pitch_mm": 0.3625,
+      "acf_pitch_mm": 0.3621,
+      "pitch_rel_err": 0.0036,
+      "blank_fraction_5pct": 0.2617,
+      "visible_blank": true,
+      "mech_closure_rel_err": 1.171e-05,
+      "iface_closure_rel_err": 8.849e-06
+    }
+  ],
+  "passed": true
+}
