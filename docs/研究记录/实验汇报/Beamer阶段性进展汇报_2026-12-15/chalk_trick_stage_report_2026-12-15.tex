@@ -1,0 +1,853 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+% 中文与字体配置（XeLaTeX）
+\usepackage[UTF8,fontset=none]{ctex}
+\setCJKmainfont[BoldFont={Microsoft YaHei Bold}]{Microsoft YaHei}
+\setCJKsansfont[BoldFont={Microsoft YaHei Bold}]{Microsoft YaHei}
+\setCJKmonofont{Microsoft YaHei}
+
+\usepackage{amsmath,amssymb,amsthm,booktabs,mathtools,array}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,decorations.pathreplacing,shapes.geometric}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{appendixnumberbeamer}
+
+% 相对仓库根目录路径
+\graphicspath{{../../../../}}
+
+% 双屏演讲者备注 / 纯净投影双模式开关
+\IfFileExists{build_hidenotes.flag}{
+  \setbeameroption{hide notes}
+}{
+  \usepackage{pgfpages}
+  \setbeameroption{show notes on second screen=right}
+  \setbeamertemplate{note page}[plain]
+  \setbeamerfont{note page}{size=\small}
+}
+% 修复 XeLaTeX + pgfpages 双屏模式下的前景色复位（必须置于 \IfFileExists 之外使 \makeatletter 生效）
+\makeatletter
+\def\beamer@framenotesbegin{%
+  \usebeamercolor[fg]{normal text}%
+  \gdef\beamer@noteitems{}%
+  \gdef\beamer@notes{}%
+}
+\makeatother
+
+% 无障碍语义色板（色盲安全：蓝 / 橙 / 绿 / 紫 / 灰）
+\definecolor{positive}{HTML}{0173B2}
+\definecolor{negative}{HTML}{DE8F05}
+\definecolor{emphasis}{HTML}{029E73}
+\definecolor{neutral}{gray}{0.55}
+\definecolor{cbPurple}{HTML}{CC78BC}
+\newcommand{\pos}[1]{\textcolor{positive}{#1}}
+\newcommand{\con}[1]{\textcolor{negative}{#1}}
+\newcommand{\HL}[1]{\textcolor{emphasis}{#1}}
+\newcommand{\purp}[1]{\textcolor{cbPurple}{#1}}
+
+% 自定义信息框配色协调（保持最多2个彩色框规则）
+\setbeamercolor{block title}{bg=positive,fg=white}
+\setbeamercolor{block body}{bg=positive!6,fg=black}
+\setbeamercolor{block title alerted}{bg=negative!90!black,fg=white}
+\setbeamercolor{block body alerted}{bg=negative!8,fg=black}
+\setbeamercolor{block title example}{bg=emphasis,fg=white}
+\setbeamercolor{block body example}{bg=emphasis!6,fg=black}
+
+\title[粉笔虚线阶段性进展汇报]{粉笔虚线现象阶段性研究进展汇报}
+\subtitle{15 项大体检、理论算法排雷与首件实验方案大反转（2026-12-14 至 12-15）}
+\author{IYPT 粉笔虚线（Chalk Trick）课题组}
+\institute{粉笔虚线现象研究项目 \quad $\cdot$ \quad \texttt{develop} 基线 \texttt{a6d1003}}
+\date{2026 年 12 月 15 日}
+
+\begin{document}
+
+% ============================================================
+% SLIDE 1: 封面页
+% ============================================================
+\begin{frame}[plain]
+\titlepage
+\vfill
+\begin{alertblock}{诚实边界声明（先看再读）}
+自 2026-11-13 手绘预实验后，本阶段（12-14 至 12-15）全部成果为\textbf{理论推演、数值仿真、盲测算法验证、CAD 排雷与含噪模拟预演}，\con{尚未新增实验室物理实测数据}。所有 39 项自动化回归断言均已通过。
+\end{alertblock}
+\note{
+\textbf{【开场定调｜约 1 分钟】}
+\begin{itemize}
+  \item 本次汇报覆盖 2026-12-14 上一次阶段汇总之后到 12-15 的全部最新推进，基线提交为 \texttt{a6d1003}。
+  \item 一开始先亮出红线：11-13 手绘预实验之后，我们还没有发厂做实物、也没有新增真实测力与实拍数据。
+  \item 那这两天我们做了什么？核心就一件事：\textbf{在花钱发厂加工之前，把能用计算和逻辑排查的坑全部先排掉}——而且真的挖出了一个足以救回第一台样机的重大反转。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 2: 开场悬念与四大进展
+% ============================================================
+\begin{frame}{一个惊险发现：高速架子几乎“根本跳不起来”}
+\label{slide:overview}
+原本按无质量算的高速方案 \con{耐受极限仅 0.75\,g}，而实物滑架重 67--142\,g（超标 \con{20 倍以上}）！为此我们用一天半完成了四重排雷：
+
+\vspace{4pt}
+\begin{center}
+\begin{tikzpicture}[
+  box/.style={draw=positive!80, rounded corners=4pt, minimum width=2.7cm, minimum height=0.88cm,
+              font=\footnotesize, fill=positive!8, text width=2.65cm, align=center},
+  arr/.style={-{Stealth}, thick, positive}
+]
+  \node[box] (t1) {\textbf{12-14 体检}\\15 项严谨挑刺\\剔除偏乐观表述};
+  \node[box, right=0.55cm of t1] (t2) {\textbf{12-15 P0 闭环}\\起振/平滑/能量\\+ 盲测新尺子};
+  \node[box, right=0.55cm of t2, fill=negative!12, draw=negative!90!black] (t3) {\textbf{12-15 P1 反转}\\发现 0.75\,g 红线\\转向路线 B+S02};
+  \node[box, right=0.55cm of t3, fill=emphasis!10, draw=emphasis] (t4) {\textbf{12-15 P2 预演}\\冻结参数盲考\\+ BOM 防重购};
+  \draw[arr] (t1) -- (t2);
+  \draw[arr] (t2) -- (t3);
+  \draw[arr] (t3) -- (t4);
+\end{tikzpicture}
+\end{center}
+
+\vspace{4pt}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\begin{itemize}
+  \item \textbf{P0 理论排雷}：拆掉数学平滑，虚线依然稳健；保接触硬推也能跨脊起跳
+  \item \textbf{P0 换新尺子}：小点距翻倍误判率从 \con{90.63\%} 压至 \pos{0.52\%}
+\end{itemize}
+\column{0.48\textwidth}
+\begin{itemize}
+  \item \textbf{P1 硬件排雷}：实测圆锥粉笔在路线 B 打出 \HL{2.08\,mm} 清晰虚线；剔除 80\,Hz 慢电子秤芯片
+  \item \textbf{P2 裁判就位}：三套含噪模拟考卷跑通，实测一到即可客观裁决
+\end{itemize}
+\end{columns}
+
+\note{
+\textbf{【开场钩子与全局地图｜约 1 分钟】}
+\begin{itemize}
+  \item 抛一个反直觉数字开场：在 12-14 汇报时，我们算出了漂亮的 211\,Hz 跳跃虚线，但当时把夹具当成“零重量”。把真实重量放进去一算，高速路线 A 只能承受 \textbf{0.75\,g}（不到半颗回形针），而实物滑架重达 67--142\,g！
+  \item 幸好我们先做了 15 项体检和 P1 核算，才没有盲目按高速路线发厂做废品。
+  \item 顺着这条时间线（体检 $\to$ P0 $\to$ P1 $\to$ P2），我们一环扣一环往下讲。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 3: 第1章 — 15 项大体检
+% ============================================================
+\section{严谨性大体检}
+\begin{frame}{为什么要做“15 项大体检”？避免把算例当万能规律}
+发厂加工和上台实测都要真金白银；12-14 我们逐行对照源码和数据挑刺，把 \con{6 条偏乐观表述} 拉回真实物理边界\cite{review2026}：
+
+\vspace{4pt}
+\begin{center}
+\small
+\begin{tabular}{l>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{6.1cm}}
+\toprule
+\textbf{体检主题} & \textbf{上次报告怎么说（偏乐观）} & \textbf{体检整改后怎么说（严谨版）} \\
+\midrule
+怎么起跳？ & 给 $+0.005\text{ rad}$ 小扰动即可进亚临界 Hopf & 实为抬离板面 \con{119.17\,$\mu$m} 空气隙；已\textbf{撤除 Hopf 措辞} \\
+弯曲占几成？ & \texttt{S0} 提前 47.9\% 全归因柔性弯曲 & 顺序消融：几何占 73.5\%、刷毛 16.7\%、弯曲仅 \pos{9.8\%} \\
+窗口多宽？ & 笼统写成 $0.275\text{--}0.600\text{ m/s}\times 40^\circ\text{--}50^\circ$ 矩形 & 70 格实为 \pos{50 跳 / 20 滑}；0.75\,N 上限仅针对单切片 \\
+缩短多少？ & 简单报中位比 $0.608\times$ & 限定于两模型均首停的 \textbf{516 对}（IQR 0.444--0.687） \\
+数点软件 & 固定 35\,px（2.42\,mm）门槛抓峰 & 小于 2.4\,mm 密点会合并翻倍！改用\textbf{无先验盲测} \\
+图纸定级 & 称为“量产级零干涉直发标准” & 降格为\textbf{首件试制就绪}：须实测公差、质量与共振 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\note{
+\textbf{【第 1 章｜约 1.5 分钟】}
+\begin{itemize}
+  \item 科研最怕“自己写的代码自己夸”。在 12-14 汇报当天，我们自己对照原始数据和代码做了 15 项冷酷体检。
+  \item 表里这 6 条是最关键的纠偏：比如之前以为给 0.005 弧度小扰动就能跳，一查发现这相当于把粉笔抬离黑板 119 微米，根本不是贴板微扰。
+  \item 再比如 CAD 图纸虽然检出了 153 对零干涉，但那是在电脑里零公差、零重力的理想世界，所以诚实降格为“首件试制就绪”。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 4: S0 首停消融拆解
+% ============================================================
+\begin{frame}{拆开来看：\texttt{S0} 首停提前 47.9\%，弯曲其实只占 9.8\%}
+为什么新版 \texttt{v4} 单痕首次停滑从 \texttt{v3} 的 2.3636\,ms 提前到 1.2315\,ms？按顺序逐步加上物理机制，真实贡献一目了然：
+
+\vspace{4pt}
+\begin{columns}[T]
+\column{0.56\textwidth}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+  xbar,
+  bar width=14pt,
+  width=0.76\linewidth,
+  height=4.7cm,
+  xlabel={占总提前量（1.1321\,ms）比例（\%）},
+  symbolic y coords={弯曲模态,归一化刷毛,有限半径八点},
+  ytick=data,
+  xmin=0, xmax=96,
+  nodes near coords={\pgfmathprintnumber\pgfplotspointmeta\%},
+  every node near coord/.append style={font=\small\bfseries, anchor=west},
+  tick label style={font=\small},
+  xlabel style={font=\small},
+  axis lines*=left,
+  enlarge y limits=0.28,
+  grid=major,
+  xmajorgrids=true,
+  ymajorgrids=false,
+  major grid style={dashed, gray!35}
+]
+\addplot[fill=positive!80, draw=positive] coordinates {
+  (73.5,有限半径八点)
+  (16.7,归一化刷毛)
+  (9.8,弯曲模态)
+};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\column{0.40\textwidth}
+\textbf{三步递进（0.50\,m/s, 4\,N, 20$^\circ$）：}
+\begin{itemize}
+  \item 有限半径 $R=3.5\text{ mm}$ + 八点接触：提前 0.8326\,ms（\pos{73.5\%}）
+  \item 归一化刷毛 $s_i$（$\ell_b=40\,\mu\text{m}$）：提前 0.1888\,ms（\textbf{16.7\%}）
+  \item 1 阶弯曲模态（$E=3.0\text{ GPa}$）：提前 0.1107\,ms（\con{9.8\%}）
+\end{itemize}
+\vspace{4pt}
+\begin{exampleblock}{边界提醒}
+比例依赖顺序差分路径；锁定弯曲后，0.4895\,m/s 工况照样跳跃（3.821 vs 3.918\,ms）。
+\end{exampleblock}
+\end{columns}
+
+\note{
+\textbf{【第 1 章收尾｜约 1 分钟】}
+\begin{itemize}
+  \item 这张图回应了评委常问的问题：“虚线是因为粉笔弯了吗？”
+  \item 至少在单痕首次停滑阶段，主要功臣是“有限圆角半径 + 八点接触几何”（占 73.5\%），真正加入弯曲模态只占 9.8\%。
+  \item 而且在周期跳跃工况里，把弯曲锁死照样能跳，说明弯曲是“调制器”而不是“唯一开关”。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 5: 第2章 — P0-3 两个山谷的小球
+% ============================================================
+\section{理论与算法排雷（P0）}
+\begin{frame}{粉笔怎么起跳？“两个山谷的小球”（P0-3）}
+\label{slide:basin}
+\begin{columns}[T]
+\column{0.52\textwidth}
+\includegraphics[width=\textwidth,height=0.51\textheight,keepaspectratio]{simulations/V4_P0_起振吸引域与分岔审计_2026-12-15/fig1_basin_of_attraction.png}\\[3pt]
+{\small 图 1：起振吸引域（绿 = 稳滑，橙/灰 = 周期虚线）\cite{p0_2026}。}
+
+\column{0.44\textwidth}
+\textbf{平时稳滑 vs 用力一颠就跳：}
+\begin{itemize}
+  \item \textbf{温柔起步}：\pos{14 / 14 组}平滑升速（含微扰）全稳滑
+  \item \textbf{贴板硬推也能跳}：保持 $g_0=-3.46\,\mu\text{m}$ 全接触，给够猛一推照样跳：
+  \begin{itemize}
+    \item 转角 $\Delta\theta_{\mathrm{contact}}\ge\con{+8.49\text{ mrad}}$（约 $0.49^\circ$）
+    \item 或法向弹速 $v_{y0}\ge\con{+0.1275\text{ m/s}}$
+  \end{itemize}
+  \item 二维保接触网格 \HL{281 / 625 格（45.0\%）} 成功起振
+\end{itemize}
+\vspace{2pt}
+\begin{block}{一句话类比}
+稳滑与跳跃像隔着山脊的两个山谷：自己不会翻山，但黑板凸起或手抖推过山脊就会跳起来。
+\end{block}
+\end{columns}
+
+\note{
+\textbf{【第 2 章｜约 1.5 分钟】}
+\begin{itemize}
+  \item 前面体检拆穿了 $+0.005\text{ rad}$ 其实是先抬空了粉笔，那大家自然会问：\textbf{如果不许先抬起粉笔、死死压在黑板上，还能跳起来吗？}
+  \item 我们用 C++ 扫了 625 组严格保接触（压入 3.46 微米）的初始推力，发现只要给超过 0.49 度的角冲击或者 0.1275\,m/s 的法向脉冲，有 45\% 的区域照样能翻过势垒跳起来！
+  \item 这证明“初始离板”既不是必要条件，也不是充分条件。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 6: P0-3 滞回与分岔真相
+% ============================================================
+\begin{frame}{越慢越难停：升降速滞回带与分岔真相（P0-3）}
+一旦粉笔进入跳跃状态，往低速慢下来时不会立刻停住，而是“惯性赖在跳跃山谷里”形成宽阔双稳共存带：
+
+\vspace{2pt}
+\begin{center}
+\includegraphics[width=0.94\textwidth,height=0.39\textheight,keepaspectratio]{simulations/V4_P0_起振吸引域与分岔审计_2026-12-15/fig2_hysteresis_continuation.png}
+\end{center}
+\vspace{1pt}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\begin{itemize}
+  \item \textbf{升速（蓝线）}：从 0.05 升到 0.65\,m/s \pos{全程稳滑}
+  \item \textbf{降速（橙线）}：跳起后可一直维持到 \HL{0.21\,m/s}（无有理平滑至 0.19\,m/s）才塌缩
+\end{itemize}
+\column{0.48\textwidth}
+\begin{itemize}
+  \item \textbf{Floquet 审计}：0.50\,m/s 乘子 $|\rho_{\max}|=0.9100<1$；降到 0.29\,m/s 穿出单位圆（1.0623）
+  \item \textbf{单侧雅可比}：全速域稳定，$\implies$ 撤除“亚临界 Hopf”措辞\cite{p0_2026}
+\end{itemize}
+\end{columns}
+
+\note{
+\textbf{【第 2 章｜约 1 分钟】}
+\begin{itemize}
+  \item 看这张滞回图最直观：蓝线是慢慢加速，从头到尾都老实贴着黑板；橙线是一旦跳起来再慢慢减速，一直拖到 0.21\,m/s 才掉下来，形成 0.21 到 0.65\,m/s 的宽阔双稳共存带。
+  \item 同时也用庞加莱截面 Floquet 乘子和单侧雅可比核实了：稳滑态在 0.2--0.65\,m/s 从未穿出右半平面，所以严谨撤除了“亚临界 Hopf 分岔”这个未证实的说法。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 7: P0-2 拆掉圆角滤镜与能量账本
+% ============================================================
+\begin{frame}{拆掉“圆角滤镜”照样跳 + 能量账本（P0-2）}
+\label{slide:friction}
+旧模型为好算加了 2\,$\mu$m“圆角滤镜”（\texttt{rational} 平滑），在极低速把摩擦力曲线掰弯；但拆掉它后周期虚线依然稳健\cite{p0_2026}：
+
+\vspace{2pt}
+\begin{center}
+\includegraphics[width=0.94\textwidth,height=0.39\textheight,keepaspectratio]{simulations/V4_P0_能量收支与接触摩擦审计_2026-12-15/fig1_effective_friction_constitutive.png}
+\end{center}
+\vspace{1pt}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\begin{itemize}
+  \item \textbf{平滑陷阱}：5/50\,mm/s 有效摩擦比从 1.269 倒挂成 \con{0.390}
+  \item \textbf{排雷验证}：改用 \texttt{hermite}/\texttt{step} 后，周期虚线照样稳定（4.737 $\to$ \HL{4.756\,ms}）
+\end{itemize}
+\column{0.48\textwidth}
+\begin{itemize}
+  \item \textbf{四项接口闭合}：$P_{\mathrm{fric}}-\dot E_s = P_{\mathrm{irr,slip}}+P_{\mathrm{act,leak}}+P_{\mathrm{air,relax}}+P_{\mathrm{load,coup}}$
+  \item 五类工况能量闭合误差 \pos{$\le 2.7\times 10^{-5}$}（81.4\% 进真磨耗）\hfill \hyperlink{backup:energy}{\beamerbutton{备份 B1}}
+\end{itemize}
+\end{columns}
+
+\note{
+\textbf{【第 2 章｜约 1.5 分钟】}
+\begin{itemize}
+  \item 写程序时为了避免接触瞬间数值跳变，默认加了 2 微米的软平滑。我们一查发现它在 5\,mm/s 慢速时把有效摩擦硬生生拉低、甚至把斜率掰反了！
+  \item 最关键的问题是：\textbf{如果把这个数学滤镜彻底拆掉，虚线还会不会跳？}答案是：照样稳稳地跳！周期只从 4.737\,ms 微调到 4.756\,ms，证明虚线不是算法 Bug。
+  \item 右边我们还算清了四项接口功率账本，闭合误差不超过十万分之三；如果评委关心 M1/M2 掉粉公式差别，可点右下角按钮跳备份 B1。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 8: P0-4 数粉笔点的新旧尺子
+% ============================================================
+\begin{frame}{数粉笔点的“新旧尺子”：零先验盲测纠偏（P0-4）}
+\label{slide:peak}
+旧软件拿固定 35\,px（2.42\,mm）宽塑料尺去数小于 2.4\,mm 的密点，会把两颗点并成一颗；新尺子先自己估波长再数点\cite{p0_2026}：
+
+\vspace{2pt}
+\begin{center}
+\includegraphics[width=0.94\textwidth,height=0.33\textheight,keepaspectratio]{experiments/E6_20261215_peak_validation/fig1_synthetic_error_fn_fp.png}
+\end{center}
+\vspace{2pt}
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.6cm}rr>{\raggedright\arraybackslash}p{3.9cm}}
+\toprule
+\textbf{检验项目（不看力学答案 $UT$）} & \textbf{旧 35\,px 固定尺} & \textbf{新 ACF+FFT 尺} & \textbf{实际效果解读} \\
+\midrule
+512 组已知点距盲测 & 漏峰 \con{29.90\%} / 错 83.5\% & 漏 \pos{0.65\%} / 错 \pos{6.04\%} & 模糊噪声下准确数点 \\
+小点距（$<2.42\text{ mm}$）翻倍率 & \con{90.63\%}（2 点并 1） & \pos{0.52\%} & 治好“2\,mm 报 4\,mm” \\
+11-13 手绘 \texttt{E6} 三笔画 & 4.56 / 4.63 / 5.32\,mm & \textbf{4.56 / 4.90 / 5.35\,mm} & 无隐藏倍频 \hfill \hyperlink{backup:e6}{\beamerbutton{备份 B2}} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\note{
+\textbf{【第 2 章收尾｜约 1 分钟】}
+\begin{itemize}
+  \item 用一句话讲清楚：以前代码写死“两颗粉笔点至少隔 35 像素”，相当于拿一把 2.42 毫米宽的固定塑料尺去量 2 毫米的点距，结果 90.63\% 的情况下都会把两点合并成一点，把点距算翻倍！
+  \item 新模块 \texttt{peak\_detection.py} 先通过波形自相关（ACF）和傅里叶频谱自己估计周期，再自适应定最小峰距，全程不看动力学答案。512 组盲测漏峰率降到 0.65\%，也顺便确认了 11-13 历史手绘笔画没有漏掉的密点。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 9: 第3章 — P1 穿着铅鞋跳高
+% ============================================================
+\section{工程反转与硬件排雷（P1）}
+\begin{frame}{“穿着铅鞋跳高”：高速路线 A 的 0.75\,g 红线（P1）}
+\label{slide:mass}
+把 67--142\,g 真实滑架重量算进方程、并将仿真拉长到 0.60\,s 看清慢衰减后，高速路线 A（0.50\,m/s）露出致命短板\cite{p1_2026}：
+
+\vspace{2pt}
+\begin{center}
+\includegraphics[width=0.94\textwidth,height=0.38\textheight,keepaspectratio]{simulations/V4_P1_机构质量几何与联合工作窗_2026-12-15/fig1_stage_mass_impact_and_thresholds.png}
+\end{center}
+\vspace{2pt}
+\begin{columns}[T]
+\column{0.54\textwidth}
+\begin{itemize}
+  \item \textbf{高速重量上限}：X 向随动红线仅 \con{0.75\,g}，夹头转动惯量上限 \con{$0.15\times 10^{-6}\text{ kg}\cdot\text{m}^2$}
+  \item \textbf{现实图纸重量}：PA12 夹头重 15.53\,g（$3.295\times 10^{-6}$），全套滑架重 \con{67 / 142\,g}（超标 \textbf{20$\times$ 以上}）
+\end{itemize}
+\column{0.42\textwidth}
+\begin{alertblock}{重配抢救结果：0 / 192 全灭}
+在高速路线 A 下硬调 192 组弹簧钢片刚度与阻尼，\con{0 / 192 组}能维持 211\,Hz 周期跳跃！
+\end{alertblock}
+\end{columns}
+
+\note{
+\textbf{【第 3 章重头戏｜约 1.5 分钟】}
+\begin{itemize}
+  \item 回到开场悬念！为什么之前没发现？因为早期仿真假设滑架理想无质量，且只算了 0.28 秒，把正在慢慢衰减的瞬态晃动误当成了稳定周期。
+  \item 把真实零件质量矩阵和转动惯量放进去、积分到 0.60 秒后，211\,Hz 的高频跳跃就像让跳高运动员突然穿上铅鞋——只要附加质量超过 0.75 克（半颗回形针重），振动就一路衰减回稳滑！
+  \item 哪怕重新扫描 192 组弹簧钢片配比，路线 A 也 0/192 全军覆没。这一步直接避免了我们把废品图纸发给加工厂。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 10: P1 绝地翻盘 路线B + S02
+% ============================================================
+\begin{frame}{绝地翻盘：转向低速“路线 B”并复用 \texttt{S02} 钢片（P1）}
+\label{slide:routeb}
+高速带不动重滑架，低速负倾角“路线 B”（0.14\,m/s）却能借助低速摩擦负斜率，背着全套 67 / 142\,g 滑架稳稳跳跃\cite{p1_2026}：
+
+\vspace{2pt}
+\begin{center}
+\includegraphics[width=0.94\textwidth,height=0.40\textheight,keepaspectratio]{simulations/V4_P1_机构质量几何与联合工作窗_2026-12-15/fig2_retuned_stiffness_feasibility.png}
+\end{center}
+\vspace{1pt}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\begin{itemize}
+  \item \textbf{背着实重照样跳}：加载全套 PA12+304SS 滑架后，三维工作窗仍获 \pos{52 / 600 格} 周期虚线
+  \item 另有 540 格呈调制跳跃 \hfill \hyperlink{backup:win3d}{\beamerbutton{备份 B3：三维窗}}
+\end{itemize}
+\column{0.48\textwidth}
+\begin{itemize}
+  \item \textbf{借用 \texttt{S02} 一举三得}：复用路线 A 的 0.50\,mm 钢片 \texttt{S02}（6180\,N/m）替代软片簧 \texttt{S05}
+  \item 142\,g 重力下沉由 \con{1.22\,mm} 压至 \HL{0.24\,mm}，免撞 $\pm 2.5\text{ mm}$ 限位且省料
+\end{itemize}
+\end{columns}
+
+\note{
+\textbf{【第 3 章｜约 1.5 分钟】}
+\begin{itemize}
+  \item 柳暗花明在这里：既然高速 211\,Hz 扛不住滑架质量，我们立刻把全套 67\,g/142\,g 真实质量放进备选的低速负倾角路线 B（0.14\,m/s）里测试。
+  \item 结果非常漂亮：在 600 格三维窗里直接拿下 52 格规整周期虚线！
+  \item 顺手还解决了一个机械结构难题：原来路线 B 配的软钢片会被 142\,g 滑架压沉 1.22\,mm，吃掉一半保护间隙；现在直接借用路线 A 现成的 \texttt{S02} 钢片，重力下沉压到 0.24\,mm，还省了单独开模买钢片的钱。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 11: P1 意外助攻 圆锥粉笔
+% ============================================================
+\begin{frame}{意外助攻：实测“圆锥粉笔”打出 2.08\,mm 清晰虚线（P1）}
+实验室实测粉笔为大头 10.845\,mm、小头 8.185\,mm 圆锥台（外伸 60.54\,mm 刚度达名义 \HL{8.44$\times$}），放进路线 B+\texttt{S02} 反成大亮点\cite{p1_2026}：
+
+\vspace{2pt}
+\begin{center}
+\includegraphics[width=0.94\textwidth,height=0.33\textheight,keepaspectratio]{simulations/V4_P1_机构质量几何与联合工作窗_2026-12-15/fig4_chalk_geometry_and_blind_optical.png}
+\end{center}
+\vspace{2pt}
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.8cm}rrrr}
+\toprule
+\textbf{粉笔与工况（路线 B+\texttt{S02}）} & \textbf{周期} & \textbf{理论点距} & \textbf{盲测检出} & \textbf{5\% 干净空白} \\
+\midrule
+名义细圆柱（$\varnothing 7$, $-22.5^\circ$, 0.65\,N） & 2.50\,ms & 0.35\,mm & 0.350\,mm & 22.1\%（偏浅密） \\
+\rowcolor{emphasis!12}
+\textbf{实测圆锥 \texttt{G2a}（$-5^\circ$, 0.35\,N 首选）} & \textbf{14.92\,ms} & \textbf{2.09\,mm} & \HL{\textbf{2.075\,mm}} & \HL{\textbf{81.3\%}}（极清晰） \\
+实测圆锥 \texttt{G2a}（$-10^\circ$, 0.35\,N 交替） & 17.59\,ms & 2.46\,mm & 4.75\,mm（包络） & 86.4\%（强弱交替） \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\note{
+\textbf{【第 3 章｜约 1 分钟】}
+\begin{itemize}
+  \item 之前我们一直担心实验室真实粉笔（大头接近 11\,mm 的圆锥形）太硬太粗、和名义 7\,mm 细圆柱不一致。
+  \item 放进路线 B + \texttt{S02} 一算，惊喜来了：原本细圆柱在路线 B 下点距只有 0.35 毫米，黑糊糊很难拍清；换上真实圆锥粉笔 \texttt{G2a} 后，刚度暴涨 8.44 倍，在 $-5^\circ$、0.35\,N 下打出 14.92\,ms、\textbf{2.08\,mm} 的大颗粒清晰虚线，81.3\% 都是干净的黑板空白，盲测软件零先验误差仅 0.63\%！
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 12: P1 别拿慢秤称闪电
+% ============================================================
+\begin{frame}{别拿慢秤称闪电：传感器共振与采样率排雷（P1）}
+\label{slide:daq}
+211\,Hz 撞击每次仅持续 0.648\,ms；把百克夹具吊在软平行梁上、或用 80\,Hz 电子秤芯片采，测到的全是失真假象\cite{daq2026}：
+
+\vspace{2pt}
+\begin{center}
+\includegraphics[width=0.94\textwidth,height=0.39\textheight,keepaspectratio]{simulations/V4_P1_采集链带宽与同步相位审计_2026-12-15/fig1_sensor_resonance_and_sampling.png}
+\end{center}
+\vspace{2pt}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\begin{alertblock}{第一颗雷：80\,Hz 电子秤芯片太慢}
+\texttt{HX711}（80\,SPS）每 12.5\,ms 才看一眼，漏脉率达 \con{94.7\%}；1\,kS/s 漏脉仍 34.0\%（峰值均差 56.7\%），高频须 \pos{5--20\,kS/s}（P95 误差 8.2\% $\to$ 0.5\%）。
+\end{alertblock}
+\column{0.48\textwidth}
+\begin{block}{第二颗雷：吊百克夹具自己共振}
+10\,N 平行梁（$k\approx 5\times 10^4\text{ N/m}$）悬吊 150\,g 夹具后，自身一阶共振仅 \con{91.9\,Hz}；到 211\,Hz 时幅值缩为 0.234$\times$、相位倒转 $-178.8^\circ$！
+\end{block}
+\end{columns}
+
+\note{
+\textbf{【第 3 章｜约 1 分钟】}
+\begin{itemize}
+  \item 排完了机械结构雷，接着排买错仪器的雷。
+  \item 原来采购清单里写了“1\,kg 平行梁 + HX711 模块”。我们一算：HX711 是菜市场电子秤用的芯片，每秒只采 80 次，面对 0.65\,ms 的闪电式撞击，94.7\% 的脉冲根本抓不到！
+  \item 而且 10\,N 平行梁比较软，底下吊 150 克金属夹具后自己变成 91.9\,Hz 的低频弹簧，测 211\,Hz 冲击时信号直接缩小到四分之一还反相！
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 13: P1 同步时延与三档省钱配置
+% ============================================================
+\begin{frame}{同步时延红线与“三档省钱配置”方案（P1）}
+不用一步到位全买昂贵高速压电和高速相机；按实验目标拆分成三档配置，既保验收底线又控成本\cite{daq2026}：
+
+\vspace{4pt}
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{4.5cm}>{\raggedright\arraybackslash}p{4.0cm}}
+\toprule
+\textbf{配置档位} & \textbf{适用实验阶段} & \textbf{传感器与采样率（大白话）} & \textbf{图像 / 声音与放行验收} \\
+\midrule
+\textbf{档位 1（必过）} & 阶段 B 锁止稳滑 E2/E6 & 沿用 10\,N 平行梁（测平均力）+ \texttt{ADS1256}（\pos{$\ge$ 200--1,000\,S/s}，禁 HX711） & 60--240\,fps 侧视测速 + 三档曝光拍照 \\
+\rowcolor{emphasis!12}
+\textbf{档位 2（主推）} & 阶段 E 首件验证（路线 B 圆锥 57--67\,Hz） & 静置标定预载即可；若测动态力须实测悬吊 $f_n\ge 170\text{ Hz}$ & 静态拍照盲测 + \HL{48\,kHz 录音 + 960\,fps 慢动作} \\
+\textbf{档位 3（高配）} & 未来攻克 211\,Hz 波形与环路功 & 禁平行梁吊百克夹具；改底座压电（$f_n\ge 633\text{ Hz}$）+ 10--20\,kS/s & 2,000--5,000+ fps 相机；硬同步 $\le 0.025\text{ ms}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\vspace{4pt}
+\begin{alertblock}{第三颗雷：同步时延红线}
+测算高频环路功（0.0362\,mJ）时，力与位移通道错开 \con{0.025\,ms} 误差即超 10\%，错开 \con{0.225\,ms} 直接算反符号！\hfill \hyperlink{backup:skew}{\beamerbutton{备份 B4：相移与自检}}
+\end{alertblock}
+
+\note{
+\textbf{【第 3 章收尾｜约 1 分钟】}
+\begin{itemize}
+  \item 好消息是，转向低速路线 B 后，我们不需要立刻花大钱买压电传感器和 5000 帧高速相机。
+  \item 档位 1 只需要把 80\,Hz 的 HX711 换成几百元的 ADS1256 采集板，就能完美完成锁止稳滑力测定、判别 M1 和 M2。
+  \item 档位 2 用静态标定预载 + 手机 960\,fps 慢动作 + 48\,kHz 录音 + 拍照盲测，就能低成本把路线 B 圆锥粉笔的 2\,mm 虚线彻底验证出来！
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 14: 第4章 — P2 盲考裁判与 SVD 体检
+% ============================================================
+\section{盲考裁判与实测路线（P2）}
+\begin{frame}{提前练好“盲考裁判”与 SVD 不可辨识体检（P2）}
+\label{slide:p2}
+真实验数据未到前，先用三套含噪“模拟考卷”把裁判程序（\texttt{p2\_holdout\_pipeline.py}）跑通，决不事后调参凑答案\cite{p2_2026}：
+
+\vspace{2pt}
+\begin{center}
+\includegraphics[width=0.94\textwidth,height=0.39\textheight,keepaspectratio]{experiments/P2_20261215_holdout_pipeline_rehearsal/fig1_p2_m1_m2_and_identifiability.png}
+\end{center}
+\vspace{2pt}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\begin{itemize}
+  \item \textbf{三考卷准确判案}：稳滑力拟合误差仅 \pos{0.57\%--0.88\%}
+  \item 自动判别 \texttt{support\_M2} / \texttt{support\_M1} / \texttt{indistinguishable}，不强行站队
+\end{itemize}
+\column{0.48\textwidth}
+\begin{itemize}
+  \item \textbf{SVD 诚实亮盲区}：第 5、6 奇异值为 \con{0.0}
+  \item 单靠稳态亮度与线宽拆不开 $\beta G_{\mathrm{cam}}$ 与 $\text{slip\_len}/\sigma_{\mathrm{opt}}$，须另标定灰卡与清晰度
+\end{itemize}
+\end{columns}
+
+\note{
+\textbf{【第 4 章｜约 1.5 分钟】}
+\begin{itemize}
+  \item 做实验最忌讳拿到数据后再反过来改模型、调参数凑结果。
+  \item 我们在 P2 阶段先冻结了裁判程序，并用带真实噪声的三套模拟考卷预演：如果真理是 M2，它就判 M2；是 M1 就判 M1；如果是平坦曲线分不清，就老实报“无法区分”。
+  \item 而且 SVD 分解自动标出了两对“只看一张照片绝对拆不开”的参数组合，提醒我们实验时必须单独拍标准灰卡做光学标定。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 15: P2 闭卷盲测与发厂 BOM 防坑
+% ============================================================
+\begin{frame}{闭卷盲测误差 $<5\%$ 与发厂 BOM 防坑铁律（P2/P1）}
+冻结参数预测全新留出试次误差均在 \pos{5\% 以内}；发厂下单前须核对 3 对互斥件，切勿重复采购\cite{p1_2026,p2_2026}：
+
+\vspace{4pt}
+\begin{columns}[T]
+\column{0.48\textwidth}
+\textbf{1. 模拟留出试次盲测（M2 场景）}
+\vspace{2pt}
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrr}
+\toprule
+\textbf{留出试次} & \textbf{周期误差} & \textbf{点距误差} \\
+\midrule
+\texttt{0.14\,m/s, -10°} & \pos{0.11\%} & \pos{1.39\%} \\
+\texttt{0.16\,m/s, -5°} & \pos{4.28\%} & \pos{4.79\%} \\
+\texttt{2.0\,N 高载稳滑} & 不振荡 & \textbf{如实记账} \\
+\bottomrule
+\end{tabular}
+\end{center}
+\vspace{2pt}
+{\small 锁止分析强制关闭式 (7) 并检出 $+5.18\%$ 缓漂。}
+
+\column{0.48\textwidth}
+\textbf{2. BOM 互斥防重购（必选 304 不锈钢）}
+\vspace{2pt}
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llr}
+\toprule
+\textbf{3D 备用件} & \textbf{互斥激光件（必选）} & \textbf{数量} \\
+\midrule
+\texttt{P05} XY 压板 & \HL{\texttt{H01}}（防压溃） & 8 \\
+\texttt{P06} $\theta$ 压板 & \HL{\texttt{H02}}（防打滑） & 8 \\
+\texttt{P07} 锁止垫片 & \HL{\texttt{H03}}（防卡死变形） & 4 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\vspace{2pt}
+{\small 首件装配：\texttt{P04C} 内锥衬套（外伸 60.54\,mm）+ \texttt{S02}。}
+\end{columns}
+
+\note{
+\textbf{【第 4 章｜约 1 分钟】}
+\begin{itemize}
+  \item 左表展示了冻结参数做闭卷预测的效果：两条全新虚线试次误差在 1.39\%--4.79\%，第三条 2.0\,N 高压不跳的对照也会被如实记账、绝不丢弃。
+  \item 右表是给加工采购队友的防坑备忘：清单里的 P05/P06/P07（塑料打印）和 H01/H02/H03（304 不锈钢激光切割）是互斥备选，二选一直接选不锈钢即可，尤其锁止垫片 H03 必须用钢件防止在 2\,mm 槽内压变形卡死。
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 16: 证据状态灯与 4 步放行路线
+% ============================================================
+\begin{frame}{证据状态灯与下一步 4 步实测放行路线}
+\label{slide:roadmap}
+所有理论自检、算法与 CAD 排雷已就绪，下一步按四道门禁拿到真实物理数据：
+
+\vspace{2pt}
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{6.5cm}}
+\toprule
+\textbf{当前状态} & \textbf{研究模块} & \textbf{真实证据边界} \\
+\midrule
+\pos{\textbf{● 已核验}} & 理论、分岔、盲测、CAD 排雷 & \texttt{v4} 闭合 $\le 2.7\times 10^{-5}$；512 组盲测 0.52\% 倍频；\textbf{39 项回归全过} \\
+\con{\textbf{● 模拟预演}} & P2 留出预测与可辨识管线 & 三套含噪考卷已跑通，\texttt{--real-data-dir} 待真 CSV 注入 \\
+\purp{\textbf{● 待实测}} & 称重、E3 标定与路线 B 实拍 & 11-13 后暂无新测量；真重、真刚度、M1/M2 与虚线待首件采集 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{4pt}
+\begin{center}
+\begin{tikzpicture}[
+  stepbox/.style={draw=positive!80, rounded corners=4pt, minimum width=2.75cm, minimum height=0.82cm,
+                  font=\footnotesize, fill=positive!8, text width=2.7cm, align=center},
+  arr/.style={-{Stealth}, thick, positive}
+]
+  \node[stepbox] (s1) {\textbf{1. 发厂打样}\\H01--H03 + PA12\\+ \texttt{S02} + ADS1256};
+  \node[stepbox, right=0.5cm of s1] (s2) {\textbf{2. 到货体检}\\称重 / 黑板打表\\E3 标定 + CLI 自检};
+  \node[stepbox, right=0.5cm of s2] (s3) {\textbf{3. 锁 \texttt{H03} 稳滑}\\5--50\,mm/s 扫速\\裁决 M1 vs M2};
+  \node[stepbox, right=0.5cm of s3, fill=emphasis!12, draw=emphasis] (s4) {\textbf{4. 拔 \texttt{H03} 实拍}\\路线 B+圆锥粉笔\\冻结参数闭卷盲测};
+  \draw[arr] (s1) -- (s2);
+  \draw[arr] (s2) -- (s3);
+  \draw[arr] (s3) -- (s4);
+\end{tikzpicture}
+\end{center}
+
+\vspace{2pt}
+\textbf{首尾呼应 3 条结论}：① 体检撤除偏乐观表述；② 0.75\,g 红线拦住高速废品，转向\HL{路线 B+\texttt{S02}+圆锥}；③ 39 项回归与裁判就绪，只待实测！
+
+\note{
+\textbf{【收束与行动路线｜约 1.5 分钟】}
+\begin{itemize}
+  \item 最后用这张状态表和 4 步放行路线收束全场：
+  \item 第一步，按互斥 BOM 发厂打样，并配齐 ADS1256 采集板；
+  \item 第二步，到货先称零件和粉笔真实重量、测量 E3 刚度、用 CLI 脚本验采集链；
+  \item 第三步，插上 H03 垫片跑锁止稳滑，拿到物理实测摩擦参数并裁决 M1 vs M2；
+  \item 第四步，拔掉 H03 实拍路线 B 圆锥粉笔的 2\,mm 周期虚线，用冻结参数完成闭卷盲测！
+\end{itemize}
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 17: References
+% ============================================================
+\begin{frame}{References（主要参考文献与项目审计基线）}
+\small
+\begin{thebibliography}{9}
+\bibitem{astrom2008}
+K.~J. \AA str\"om and C.~Canudas-de-Wit, ``Revisiting the LuGre friction model,'' \textit{IEEE Control Systems Magazine}, vol.~28, no.~6, pp.~101--114, 2008.
+
+\bibitem{leine2002}
+R.~I. Leine, B.~Brogliato, and H.~Nijmeijer, ``Periodic motion and bifurcations induced by the Painlev\'e paradox,'' \textit{European Journal of Mechanics - A/Solids}, vol.~21, no.~5, pp.~869--896, 2002.
+
+\bibitem{ballard2016}
+P.~Ballard, ``Stick-slip and bifurcation of steady sliding,'' \textit{Discrete and Continuous Dynamical Systems - Series S}, vol.~9, no.~4, pp.~1019--1041, 2016.
+
+\bibitem{review2026}
+IYPT 粉笔虚线课题组, ``阶段性研究报告严谨性评审与改进建议（15 项）,'' 仓库文档 \texttt{docs/研究记录/阶段性研究报告严谨性评审与改进建议\_2026-12-14.md}, 2026-12-14.
+
+\bibitem{p0_2026}
+IYPT 粉笔虚线课题组, ``研究进展汇报（P0 严谨性修订版）、v4 能量/摩擦重推与 E6 盲测验证,'' 提交 \texttt{d81a577}, 2026-12-15.
+
+\bibitem{p1_2026}
+IYPT 粉笔虚线课题组, ``V4 P1 机构质量几何与联合工作窗审计及首件试制 BOM 修正清单,'' 提交 \texttt{a6d1003}, 2026-12-15.
+
+\bibitem{daq2026}
+IYPT 粉笔虚线课题组, ``V4 P1 采集链带宽审计与分层采集链选型验收规程,'' 提交 \texttt{a6d1003}, 2026-12-15.
+
+\bibitem{p2_2026}
+IYPT 粉笔虚线课题组, ``P2 冻结参数留出预测管线与可辨识性预演报告,'' 提交 \texttt{a6d1003}, 2026-12-15.
+\end{thebibliography}
+
+\note{
+\textbf{【文献索引页｜约 10 秒】}
+所有理论背景文献与本仓库 12-14 至 12-15 的全部审计脚本、数据与报告均可在 GitHub \texttt{develop} 分支按对应提交号追溯。
+}
+\end{frame}
+
+% ============================================================
+% SLIDE 18: Thank You & Q&A
+% ============================================================
+\begin{frame}{Thank You \& Q\&A（感谢聆听 · 欢迎提问）}
+\begin{center}
+\Large\bfseries \pos{感谢聆听，欢迎各位评委与队友提问讨论！}
+\end{center}
+\vspace{6pt}
+
+\begin{columns}[T]
+\column{0.52\textwidth}
+\begin{exampleblock}{核心讨论焦点}
+\begin{itemize}
+  \item 低速路线 B + 圆锥粉笔的实拍验证细节
+  \item 分层采集（ADS1256 vs 高速压电）的经费取舍
+  \item 如何用稳滑测力打破 M1/M2 照片简并
+\end{itemize}
+\end{exampleblock}
+
+\column{0.44\textwidth}
+\textbf{备用答疑页快捷跳转（Backup）：}
+\begin{itemize}
+  \item \hyperlink{backup:energy}{\beamerbutton{B1：能量账本与 M1/M2 不可分}}
+  \item \hyperlink{backup:e6}{\beamerbutton{B2：11-13 手绘 E6 盲测复核}}
+  \item \hyperlink{backup:win3d}{\beamerbutton{B3：三维联合工作窗对比}}
+  \item \hyperlink{backup:skew}{\beamerbutton{B4：环路功相移与 CLI 自检}}
+\end{itemize}
+\end{columns}
+
+\note{
+\textbf{【答疑准备】}
+提问环节如涉及能量分配、历史照片复核、三维窗口分布或 DAQ 到货自检脚本，可直接点击右侧蓝色按钮跳到对应的 Backup 页回答。
+}
+\end{frame}
+
+% ============================================================
+% APPENDIX: BACKUP SLIDES
+% ============================================================
+\appendix
+\begin{frame}[plain]
+\begin{center}
+\vspace{2.2cm}
+{\Huge\bfseries\pos{Backup Slides}}\\[8pt]
+{\large 备用答疑页：能量账本、历史 E6 复核、三维窗口与硬件自检}
+\end{center}
+\note{备用页分隔页，不计入 20 分钟主干汇报时长。}
+\end{frame}
+
+% ============================================================
+% BACKUP B1: 能量账本详图与 M1/M2
+% ============================================================
+\begin{frame}{Backup B1：单周期能量账本与 M1/M2 照片不可分（P0-2）}
+\label{backup:energy}
+\begin{center}
+\includegraphics[width=0.94\textwidth,height=0.45\textheight,keepaspectratio]{simulations/V4_P0_能量收支与接触摩擦审计_2026-12-15/fig2_v4_energy_dissipation_budget.png}
+\end{center}
+\vspace{2pt}
+\begin{itemize}
+  \item \textbf{单周期摩擦总功 $0.3853\text{ mJ}$ 去向}：81.4\%（0.3135\,mJ）进真实滑移磨耗、10.3\%（$+0.0396\text{ mJ}$）来自变载耦合 $\dot N$、7.1\% 进活性加权项、1.2\% 进离板弛豫
+  \item \textbf{M1 vs M2 合成照片}：同轨迹下盲测点距同为 \textbf{2.370\,mm}，归一化剖面差仅 \con{4.06\%} $\implies$ 必须靠低速稳滑测力判别 \hfill \hyperlink{slide:friction}{\beamerbutton{返回第 7 页}}
+\end{itemize}
+\note{用于回答“掉粉公式 M1 和 M2 为什么不能直接从虚线照片看出来”及“变载下能量是否真的闭合”。}
+\end{frame}
+
+% ============================================================
+% BACKUP B2: 11-13 手绘 E6 复核
+% ============================================================
+\begin{frame}{Backup B2：11-13 历史手绘 E6 复核与合成盲恢复（P0-4）}
+\label{backup:e6}
+\begin{center}
+\includegraphics[width=0.94\textwidth,height=0.45\textheight,keepaspectratio]{experiments/E6_20261215_peak_validation/fig3_real_e6_and_v4_blind_audit.png}
+\end{center}
+\vspace{2pt}
+\begin{itemize}
+  \item \textbf{11-13 手绘三笔画}：将最小物理峰距下探至 0.50\,mm 后，检出点距仍为 \textbf{4.56 / 4.90 / 5.35\,mm}（与 ACF 4.49 / 5.04 / 5.45\,mm 一致，\texttt{period\_doubling\_flag = False}），排除漏峰倍频疑虑
+  \item \textbf{归档 v4 合成剖面}：零 $UT$ 先验盲测精确恢复 \pos{1.920\,mm}（28 峰）与 \pos{2.370\,mm}（24 峰） \hfill \hyperlink{slide:peak}{\beamerbutton{返回第 8 页}}
+\end{itemize}
+\note{用于回答“11-13 的旧照片里是不是也藏着被 35 px 漏掉的密点”。}
+\end{frame}
+
+% ============================================================
+% BACKUP B3: 三维联合工作窗对比
+% ============================================================
+\begin{frame}{Backup B3：三维联合工作窗对比（路线 B 实重 vs 裸粉笔）}
+\label{backup:win3d}
+\begin{center}
+\includegraphics[width=0.94\textwidth,height=0.45\textheight,keepaspectratio]{simulations/V4_P1_机构质量几何与联合工作窗_2026-12-15/fig3_joint_3d_operating_window.png}
+\end{center}
+\vspace{2pt}
+\begin{itemize}
+  \item \textbf{左图（实战方案）}：路线 B + 全套 PA12/304SS 滑架（67 / 142\,g）+ \texttt{S02} 钢片，在 600 格速度--倾角--预载窗中获 \pos{52 / 600 格} 规整周期虚线
+  \item \textbf{右图（理想对照）}：无滑架裸粉笔路线 A 获 385 / 833 格（仅作理论参考，实物滑架无法进入） \hfill \hyperlink{slide:routeb}{\beamerbutton{返回第 10 页}}
+\end{itemize}
+\note{用于回答“路线 B 的稳定工作参数窗具体有多宽、和裸粉笔差多少”。}
+\end{frame}
+
+% ============================================================
+% BACKUP B4: 环路功相移、P2 留出波形与到货 CLI
+% ============================================================
+\begin{frame}{Backup B4：环路功相移红线、P2 留出波形与到货自检}
+\label{backup:skew}
+\begin{figure}
+  \begin{subfigure}{0.48\textwidth}
+    \includegraphics[width=\textwidth]{simulations/V4_P1_采集链带宽与同步相位审计_2026-12-15/fig2_phase_skew_loop_work.png}
+    \caption{环路功对通道时延的敏感性（0.025 / 0.225\,ms）}
+  \end{subfigure}\hfill
+  \begin{subfigure}{0.48\textwidth}
+    \includegraphics[width=\textwidth]{experiments/P2_20261215_holdout_pipeline_rehearsal/fig2_p2_holdout_dash_prediction.png}
+    \caption{P2 冻结参数留出盲测波形对比（误差 1.39\%--4.79\%）}
+  \end{subfigure}
+\end{figure}
+\vspace{-2pt}
+{\small\textbf{到货实测一键自检命令：}}\\
+{\footnotesize\texttt{python -X utf8 -B code/daq\_chain\_audit.py --inspect-force-csv <空载或稳滑力.csv>}}\\
+{\footnotesize\texttt{python -X utf8 -B code/daq\_chain\_audit.py --inspect-step-response <装夹具轻敲衰减.csv>}} \hfill \hyperlink{slide:daq}{\beamerbutton{返回第 13 页}}
+\note{用于回答“采集卡和传感器到货后怎么第一时间定量验收”。}
+\end{frame}
+
+\end{document}
