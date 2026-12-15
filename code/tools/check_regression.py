@@ -489,9 +489,53 @@ def test_v4_p1_p2_audits():
     )
 
 
+# ---------------- 10. chalk-apparatus-v4 CAD 工程审计与动力学联动回归 ----------------
+def test_cad_v4_audit():
+    cad_dir = ROOT / "assets" / "实验装置" / "chalk-apparatus-v4"
+    audit = json.loads((cad_dir / "manufacturing_audit_report.json").read_text(encoding="utf-8"))
+    dyn = json.loads((cad_dir / "v4_dynamics_crosscheck.json").read_text(encoding="utf-8"))
+
+    gm = audit["generalized_mass_and_resonance"]
+    vc = gm["v3_reference_comparison"]
+    asm_ok = all(v["hits"] == 0 for v in audit["assembly_checks"].values())
+    sweep_ok = (
+        len(audit["angle_sweep_checks"]) == 11
+        and audit["angle_sweep_checks"][0]["theta_deg"] == -30.0
+        and audit["angle_sweep_checks"][-1]["theta_deg"] == 55.0
+        and all(s["arc_screw_in_slot_clear"] and s["max_interference_mm3"] < 1e-3 for s in audit["angle_sweep_checks"])
+    )
+    wrench_ok = len(audit["wrench_accessibility_checks"]) == 14 and all(w["clear"] for w in audit["wrench_accessibility_checks"])
+    check(
+        "CAD v4 全维度审计(13+3件/9 DXF/6态零干涉/11档-30~+55°/14扳手无阻/减重与下沉)",
+        audit["passed"]
+        and len(audit["parts_3d_primary_checks"]) == 13
+        and len(audit["parts_3d_backup_checks"]) == 3
+        and len(audit["laser_dxf_checks"]) == 9
+        and asm_ok
+        and sweep_ok
+        and wrench_ok
+        and vc["v4_P02_PA12_g"] < 35.0
+        and gm["stage_mass_y_kg"] < 0.125
+        and gm["gravity_sag_with_G2a_mm"]["S02_6180Nm"] < 0.25,
+        f"P02={vc['v4_P02_PA12_g']}g, my={gm['stage_mass_y_kg']}kg, sag_S02={gm['gravity_sag_with_G2a_mm']['S02_6180Nm']}mm",
+    )
+
+    c0 = dyn["cases"][0]
+    check(
+        "CAD v4 真实广义质量×v4_model 动力学闭环 (G2a@-5°周期虚线/盲测<5%/闭合<1e-4)",
+        dyn["passed"]
+        and c0["case_id"] == "G2a_routeB_S02_m5deg_primary"
+        and c0["status"] == 2
+        and c0["pitch_rel_err"] < 0.05
+        and c0["blank_fraction_5pct"] > 0.70
+        and all(c["mech_closure_rel_err"] < 1e-4 and c["iface_closure_rel_err"] < 1e-4 for c in dyn["cases"]),
+        f"pitch={c0['blind_pitch_mm']}mm (err={c0['pitch_rel_err']}), blank={c0['blank_fraction_5pct']}",
+    )
+
+
 if __name__ == "__main__":
     print("=" * 68)
-    print("回归测试：v1 / v2 / v3 / v4 基准、P0/P1/P2 专项审计与 I(ξ) 后处理")
+    print("回归测试：v1 / v2 / v3 / v4 基准、P0/P1/P2/CAD-v4 专项审计与 I(ξ) 后处理")
     print("=" * 68)
     test_deposit_profile()
     test_v1_nominal()
@@ -502,6 +546,7 @@ if __name__ == "__main__":
     test_v4_benchmark()
     test_v4_p0_audits()
     test_v4_p1_p2_audits()
+    test_cad_v4_audit()
     print("-" * 68)
     if FAIL:
         print(f"结果：{len(FAIL)} 项失败 -> {FAIL}")

@@ -1,0 +1,33 @@
+﻿代号,文件名/物料名称,类别,加工/采购方式,推荐材料,数量,采购状态与互斥组,外形尺寸,发厂文件路径,工程说明与接口备注
+P00,P00_gantry_z_adapter,3D打印定制件,3D打印 SLS PA12 / 6061CNC,PA12,1,必选主件,60.0×96.0×16.0 mm,manufacturing_3d_parts/P00_gantry_z_adapter.step (.stl),龙门横梁至P09接柱转接角座
+P01,P01_flexure_base_mount,3D打印定制件,3D打印 SLS PA12,PA12,1,必选主件,145.0×37.0×38.0 mm,manufacturing_3d_parts/P01_flexure_base_mount.step (.stl),固定基座(完整4×LZ40孔/M6/M4孔与Y锁止臂)
+P02,P02_flexure_mid_bridge,3D打印定制件,3D打印 SLS PA12,PA12,1,必选主件,53.0×40.5×103.5 mm,manufacturing_3d_parts/P02_flexure_mid_bridge.step (.stl),轻量化两阶梯Y-X正交过渡块(配X锁止臂)
+P03,P03_flexure_floating_stage,3D打印定制件,3D打印 SLS PA12,PA12,1,必选主件,43.0×61.0×34.9 mm,manufacturing_3d_parts/P03_flexure_floating_stage.step (.stl),轻量化跨骑式X-θ浮动载台(含±8.5°限位柱)
+P04A,P04A_theta_hinge_rotor,3D打印定制件,3D打印 SLS PA12,PA12,1,必选主件,44.5×61.0×30.6 mm,manufacturing_3d_parts/P04A_theta_hinge_rotor.step (.stl),轻量化交叉片簧动座U型摇篮(恒0°+刻线槽)
+P04B,P04B_swivel_chalk_holder,3D打印定制件,3D打印 SLS PA12 (1用1备),PA12,2,必选主件,34.4×21.2×32.2 mm,manufacturing_3d_parts/P04B_swivel_chalk_holder.step (.stl),双颊中空分体式调角夹持体(-30°~+55°弧槽)
+P04C,P04C_collet_taper_8to11mm,3D打印定制件,3D打印 SLS PA12 / PETG,PA12,2,必选主件(首件),14.2×14.2×20.7 mm,manufacturing_3d_parts/P04C_collet_taper_8to11mm.step (.stl),G2a实测圆锥内锥衬套(含1.5mm限深挡肩+顶出孔)
+P04D,P04D_collet_cyl_7mm,3D打印定制件,3D打印 SLS PA12 / PETG,PA12,2,必选主件,14.2×14.2×19.1 mm,manufacturing_3d_parts/P04D_collet_cyl_7mm.step (.stl),Ø7.0 mm无尘圆柱粉笔弹性衬套
+P04E,P04E_collet_cyl_10mm,3D打印定制件,3D打印 SLS PA12 / PETG,PA12,2,必选主件,14.2×14.2×19.1 mm,manufacturing_3d_parts/P04E_collet_cyl_10mm.step (.stl),Ø10.0 mm普通圆柱粉笔弹性衬套
+P08,P08_blackboard_corner_clamp,3D打印定制件,3D打印 SLS PA12 / PETG,PA12,4,必选主件,21.0×18.0×8.2 mm,manufacturing_3d_parts/P08_blackboard_corner_clamp.step (.stl),黑板四角零干涉侧压夹码
+P09,P09_z_column_spacer,3D打印定制件,3D打印 SLS PA12 / PETG,PA12,1,必选主件(v4新增),38.0×38.0×76.5 mm,manufacturing_3d_parts/P09_z_column_spacer.step (.stl),P00至LZ40顶面刚性十字接柱(76.5mm)
+P10A,P10A_loadcell_top_spacer,3D打印定制件,3D打印 SLS PA12 / 6061,PA12,1,必选主件(v4新增),34.0×34.0×5.0 mm,manufacturing_3d_parts/P10A_loadcell_top_spacer.step (.stl),10N平行梁固定端5.0mm垫高让位块
+P10B,P10B_loadcell_rigid_bypass,3D打印定制件,3D打印 SLS PA12 / 6061,PA12,1,必选主件(v4新增),77.5×34.0×17.7 mm,manufacturing_3d_parts/P10B_loadcell_rigid_bypass.step (.stl),10N平行梁等高刚性旁路桥(档位2避85.2Hz共振)
+S01,S01_blade_X_routeA_65Mn_0p15mm_qty2,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.15mm,2,可选对比(路线A),68.0×24.0×0.15 mm,manufacturing_laser_dxf/S01_blade_X_routeA_65Mn_0p15mm_qty2.dxf (.step),路线A X向片簧 (kx=150.9 N/m)
+S02,S02_blade_Y_routeA_65Mn_0p50mm_qty2,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.50mm,2,首件必选(路线B复用+路线A),70.0×24.0×0.50 mm,manufacturing_laser_dxf/S02_blade_Y_routeA_65Mn_0p50mm_qty2.dxf (.step),首件路线B复用&路线A Y向片簧 (ky=6180.0 N/m)
+S03,S03_blade_theta_routeA_65Mn_0p20mm_qty4,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.20mm,4,可选对比(路线A),33.0×9.0×0.20 mm,manufacturing_laser_dxf/S03_blade_theta_routeA_65Mn_0p20mm_qty4.dxf (.step),路线A θ交叉片簧 (kθ=0.1831 N·m/rad)
+S04,S04_blade_X_routeB_65Mn_0p15mm_qty2,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.15mm,2,首件必选(路线B),68.0×24.0×0.15 mm,manufacturing_laser_dxf/S04_blade_X_routeB_65Mn_0p15mm_qty2.dxf (.step),首件路线B X向片簧 (kx=220.0 N/m)
+S05,S05_blade_Y_routeB_65Mn_0p30mm_qty2,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.30mm,2,可选对比(路线B软Y),70.0×24.0×0.30 mm,manufacturing_laser_dxf/S05_blade_Y_routeB_65Mn_0p30mm_qty2.dxf (.step),路线B 软Y向备用片簧 (ky=1201.4 N/m)
+S06,S06_blade_theta_routeB_65Mn_0p15mm_qty4,激光切割平面件,精密光纤激光切割(1:1 DXF),65Mn/SUS301 0.15mm,4,首件必选(路线B),33.0×9.0×0.15 mm,manufacturing_laser_dxf/S06_blade_theta_routeB_65Mn_0p15mm_qty4.dxf (.step),首件路线B θ交叉片簧 (kθ=0.0556 N·m/rad)
+H01,H01_clamp_plate_XY_304SS_1p5mm_qty8,激光切割平面件,精密光纤激光切割(1:1 DXF),304不锈钢 1.5mm,8,首件必选(互斥组1:取代P05),24.0×10.0×1.50 mm,manufacturing_laser_dxf/H01_clamp_plate_XY_304SS_1p5mm_qty8.dxf (.step),X/Y通用减重压板 (1.50mm)
+H02,H02_clamp_plate_theta_304SS_1p5mm_qty8,激光切割平面件,精密光纤激光切割(1:1 DXF),304不锈钢 1.5mm,8,首件必选(互斥组2:取代P06),9.0×9.0×1.50 mm,manufacturing_laser_dxf/H02_clamp_plate_theta_304SS_1p5mm_qty8.dxf (.step),θ交叉减重压板 (1.50mm)
+H03,H03_lock_u_shim_304SS_2p0mm_qty4,激光切割平面件,精密光纤激光切割(1:1 DXF),304不锈钢 2.0mm,4,首件必选(互斥组3:取代P07),14.0×17.0×2.00 mm,manufacturing_laser_dxf/H03_lock_u_shim_304SS_2p0mm_qty4.dxf (.step),三轴快插锁止垫片 (2.00mm配2.10mm槽)
+P05,P05_clamp_plate_XY,3D打印备选件(已隔离),塑料备选(与H01互斥，默认不下),PETG,0 (备选8),互斥备选(与H01二选一),24.0×10.0×1.5 mm,optional_3d_backup/P05_clamp_plate_XY.step (.stl),X/Y片簧塑料备用压板(1.5mm)
+P06,P06_clamp_plate_theta,3D打印备选件(已隔离),塑料备选(与H02互斥，默认不下),PETG,0 (备选8),互斥备选(与H02二选一),9.0×9.0×1.5 mm,optional_3d_backup/P06_clamp_plate_theta.step (.stl),θ片簧塑料备用压板(1.5mm)
+P07,P07_lock_u_shim_2mm,3D打印备选件(已隔离),塑料备选(与H03互斥，默认不下),PETG,0 (备选4),互斥备选(与H03二选一),14.0×17.0×2.0 mm,optional_3d_backup/P07_lock_u_shim_2mm.step (.stl),2.00mm U型锁止垫片塑料备用
+STD-01,2020欧标铝型材与角码,标准件,型材切割发货,6063-T5铝,1批,首件必选,"600×2, 390×2, 220×1, 180×4 mm",—,"含L型角码×12, M5船型螺母×30, M5×10螺栓×30"
+STD-02,直线光轴滑台+GT2同步带驱动,标准件,淘宝采购,光轴/NEMA17,1套,首件必选,"Ø10×520×2, 42步进+GT2带",—,有效匀速行程≥300 mm，支持0.005~0.60 m/s
+STD-03,LZ40 Z向手动微调台,标准件,淘宝采购,铝合金,1台,首件必选,40×40 mm (±6.5 mm行程),—,精度0.01 mm，覆盖-30°~+55°全部触板高程
+STD-04,10 N平行梁测力传感器 + ADS1256高速采集,标准件,淘宝采购,铝合金/DAQ,1套,档位1必选(稳滑),80×12.7×12.7 mm (≥200-1000 S/s),—,严禁用80SPS HX711测动态/黏滑；档位2虚线实测改换P10B刚性旁路+48kHz录音+960fps
+STD-05,M3内六角圆柱头螺钉(DIN912),标准紧固件,标准盒装,304不锈钢,1盒,首件必选,"M3×10(×24), M3×12(×24), M3×30(×4)",—,含M3标准六角螺母×60
+STD-06,M4内六角圆柱头螺钉(DIN912),标准紧固件,标准盒装,304不锈钢,1盒,首件必选,"M4×18(×8), M4×12(×6)",—,含M4标准六角螺母×16
+STD-07,Ø4×6 mm 圆柱定位销(GB/T119),标准紧固件,淘宝采购,304不锈钢,4颗,首件必选,Ø4.0×6.0 mm,—,装于P04A/P04B左右枢轴孔(2用2备)

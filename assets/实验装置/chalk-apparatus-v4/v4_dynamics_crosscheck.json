@@ -1,0 +1,65 @@
+{
+  "cad_mass_inputs": {
+    "stage_mass_x_kg": 0.06326,
+    "stage_mass_y_kg": 0.11713,
+    "clamp_inertia_G2a_kg_m2": 5.4445e-06,
+    "clamp_inertia_7mm_kg_m2": 5.4623e-06
+  },
+  "cases": [
+    {
+      "case_id": "G2a_routeB_S02_m5deg_primary",
+      "description": "首件主推工况：G2a圆锥 + 路线B(S04/S06) + 复用S02 (U=0.14 m/s, θ=-5°, N0=0.35 N)",
+      "status": 2,
+      "cycles": 17,
+      "period_ms": 14.3623,
+      "period_cv": 0.0395,
+      "max_gap_um": 86.81,
+      "max_normal_n": 3.346,
+      "expected_ut_mm": 2.0107,
+      "blind_pitch_mm": 2.0,
+      "acf_pitch_mm": 2.0182,
+      "pitch_rel_err": 0.0053,
+      "blank_fraction_5pct": 0.8135,
+      "visible_blank": true,
+      "mech_closure_rel_err": 1.168e-07,
+      "iface_closure_rel_err": 2.965e-06
+    },
+    {
+      "case_id": "G2a_routeB_S02_m10deg_check",
+      "description": "G2a圆锥大点距对照：U=0.14 m/s, θ=-10°, N0=0.35 N",
+      "status": 2,
+      "cycles": 14,
+      "period_ms": 16.9825,
+      "period_cv": 0.0365,
+      "max_gap_um": 196.27,
+      "max_normal_n": 4.886,
+      "expected_ut_mm": 2.3776,
+      "blind_pitch_mm": 2.3,
+      "acf_pitch_mm": 2.2451,
+      "pitch_rel_err": 0.0326,
+      "blank_fraction_5pct": 0.8598,
+      "visible_blank": true,
+      "mech_closure_rel_err": 8.043e-07,
+      "iface_closure_rel_err": 5.962e-06
+    },
+    {
+      "case_id": "Cyl7mm_routeB_S02_m22p5deg",
+      "description": "Ø7mm标准圆柱对照：U=0.14 m/s, θ=-22.5°, N0=0.65 N",
+      "status": 2,
+      "cycles": 97,
+      "period_ms": 2.5472,
+      "period_cv": 0.0132,
+      "max_gap_um": 59.87,
+      "max_normal_n": 4.657,
+      "expected_ut_mm": 0.3566,
+      "blind_pitch_mm": 0.35,
+      "acf_pitch_mm": 0.3576,
+      "pitch_rel_err": 0.0185,
+      "blank_fraction_5pct": 0.2387,
+      "visible_blank": true,
+      "mech_closure_rel_err": 1.132e-05,
+      "iface_closure_rel_err": 1.547e-05
+    }
+  ],
+  "passed": true
+}

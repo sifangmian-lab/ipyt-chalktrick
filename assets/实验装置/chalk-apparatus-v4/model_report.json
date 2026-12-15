@@ -1,0 +1,290 @@
+{
+  "freecad_version": "1.1.4",
+  "design_version": "chalk-apparatus-v4-first-article",
+  "primary_configuration": "Route B (S04/S06) + S02 (6180 N/m Y-blade) + G2a cone chalk (-5.0 deg, P04C)",
+  "key_coordinates_mm": {
+    "chalk_tip_center_G2a_m5deg": [
+      -26.0,
+      0.0,
+      52.377
+    ],
+    "clamp_pivot_H": [
+      -19.939,
+      0.0,
+      121.652
+    ],
+    "routeA_vs_routeB_z_stage_delta_mm": 1.65,
+    "blackboard_top_Z": 52.0,
+    "gantry_X": 141.561,
+    "shim_thickness_mm": 2.0,
+    "shim_air_gap_mm": 2.1,
+    "plate_thickness_mm": 1.5,
+    "theta_sweep_range_deg": [
+      -30.0,
+      55.0
+    ]
+  },
+  "theoretical_stiffness": {
+    "route_B_S02_primary": {
+      "kx_N_per_m": 220.032,
+      "ky_N_per_m": 6180.0,
+      "ktheta_Nm_per_rad": 0.0556
+    },
+    "route_B_S05_soft": {
+      "kx_N_per_m": 220.032,
+      "ky_N_per_m": 1201.392,
+      "ktheta_Nm_per_rad": 0.0556
+    },
+    "route_A": {
+      "kx_N_per_m": 150.879,
+      "ky_N_per_m": 6180.0,
+      "ktheta_Nm_per_rad": 0.1831
+    }
+  },
+  "parts_3d_metrics": {
+    "P00_gantry_z_adapter": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 49449.34,
+      "est_mass_pla_100pct_g": 61.32,
+      "est_mass_pa12_g": 49.94,
+      "bbox_mm": [
+        60.0,
+        96.0,
+        16.0
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P01_flexure_base_mount": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 33961.75,
+      "est_mass_pla_100pct_g": 42.11,
+      "est_mass_pa12_g": 34.3,
+      "bbox_mm": [
+        145.0,
+        37.0,
+        38.0
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P02_flexure_mid_bridge": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 29239.17,
+      "est_mass_pla_100pct_g": 36.26,
+      "est_mass_pa12_g": 29.53,
+      "bbox_mm": [
+        53.0,
+        40.5,
+        103.5
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P03_flexure_floating_stage": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 18586.28,
+      "est_mass_pla_100pct_g": 23.05,
+      "est_mass_pa12_g": 18.77,
+      "bbox_mm": [
+        43.0,
+        61.0,
+        34.9
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P04A_theta_hinge_rotor": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 6999.33,
+      "est_mass_pla_100pct_g": 8.68,
+      "est_mass_pa12_g": 7.07,
+      "bbox_mm": [
+        44.5,
+        61.0,
+        30.6
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P04B_swivel_chalk_holder": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 3910.54,
+      "est_mass_pla_100pct_g": 4.85,
+      "est_mass_pa12_g": 3.95,
+      "bbox_mm": [
+        34.4,
+        21.2,
+        32.24
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P04C_collet_taper_8to11mm": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 915.49,
+      "est_mass_pla_100pct_g": 1.14,
+      "est_mass_pa12_g": 0.92,
+      "bbox_mm": [
+        14.16,
+        14.2,
+        20.65
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P04D_collet_cyl_7mm": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 1584.02,
+      "est_mass_pla_100pct_g": 1.96,
+      "est_mass_pa12_g": 1.6,
+      "bbox_mm": [
+        14.16,
+        14.2,
+        19.1
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P04E_collet_cyl_10mm": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 913.99,
+      "est_mass_pla_100pct_g": 1.13,
+      "est_mass_pa12_g": 0.92,
+      "bbox_mm": [
+        14.16,
+        14.2,
+        19.1
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P08_blackboard_corner_clamp": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 2476.18,
+      "est_mass_pla_100pct_g": 3.07,
+      "est_mass_pa12_g": 2.5,
+      "bbox_mm": [
+        21.0,
+        18.0,
+        8.2
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P09_z_column_spacer": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 57376.91,
+      "est_mass_pla_100pct_g": 71.15,
+      "est_mass_pa12_g": 57.95,
+      "bbox_mm": [
+        38.0,
+        38.0,
+        76.53
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P10A_loadcell_top_spacer": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 5475.54,
+      "est_mass_pla_100pct_g": 6.79,
+      "est_mass_pa12_g": 5.53,
+      "bbox_mm": [
+        34.0,
+        34.0,
+        5.0
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P10B_loadcell_rigid_bypass": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 22220.24,
+      "est_mass_pla_100pct_g": 27.55,
+      "est_mass_pa12_g": 22.44,
+      "bbox_mm": [
+        77.5,
+        34.0,
+        17.72
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    }
+  },
+  "optional_backup_metrics": {
+    "P05_clamp_plate_XY": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 332.22,
+      "est_mass_pla_100pct_g": 0.41,
+      "est_mass_pa12_g": 0.34,
+      "bbox_mm": [
+        24.0,
+        10.0,
+        1.5
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P06_clamp_plate_theta": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 107.2,
+      "est_mass_pla_100pct_g": 0.13,
+      "est_mass_pa12_g": 0.11,
+      "bbox_mm": [
+        9.0,
+        9.0,
+        1.5
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P07_lock_u_shim_2mm": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 382.47,
+      "est_mass_pla_100pct_g": 0.47,
+      "est_mass_pa12_g": 0.39,
+      "bbox_mm": [
+        14.0,
+        17.0,
+        2.0
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    }
+  },
+  "laser_dxf_count": 9,
+  "bom_csv": "BOM_and_Order_List.csv"
+}
