@@ -207,6 +207,8 @@ GANTRY_X = P01_LC_MOUNT_X + LC_ARM_SPAN
 
 ZSTAGE_W = 40.0
 ZSTAGE_H = 40.0
+P00_P09_PITCH = 25.0               # P00 <-> P09 顶面沿用 25×25 mm (±12.5)
+LZ40_PITCH = 32.0                  # 实购 RUNJIA LZ40 上下接口孔距 32×32 mm (±16.0)
 GANTRY_BEAM_BOT_Z = 20.0 + GANTRY_H
 
 # Z 轴连接链高度精确锚定 (P10A 增厚至 7.00 mm 容纳 M4 沉头孔，P09 联动缩减 2.00 mm)
@@ -568,39 +570,50 @@ def build_p09_z_column_spacer() -> Part.Shape:
     """
     CNC 6061-T6 定制件 P09：Z 轴刚性十字接柱 (总高 74.53 mm)。
     - 取消无法 CNC 铣削的深窄内槽，改为敞口实心十字柱芯，3 轴从四侧一次装夹可全部铣出；
-    - 上下 38×38×7.0 mm 法兰各带 4×Ø3.3 mm 25×25 mm 通孔，四角敞口扳手无遮挡。
+    - 上法兰 38×38×7.0 mm 带 4×Ø3.25 mm 25×25 mm 通孔（向上锁入 P00）；
+    - 下法兰扩至 40×40×7.0 mm，带 4×Ø2.50 mm (M3×0.5 攻丝) 32×32 mm 孔，适配倒装 RUNJIA LZ40 底座 3-Ø3.5 过孔。
     """
     gx = GANTRY_X
     z0, z1 = P09_Z_BOT, P09_Z_TOP
     flange_h = 7.0
-    bot_f = box_bounds(gx - 19.0, gx + 19.0, -19.0, 19.0, z0, z0 + flange_h)
+    bot_f = box_bounds(gx - 20.0, gx + 20.0, -20.0, 20.0, z0, z0 + flange_h)
     top_f = box_bounds(gx - 19.0, gx + 19.0, -19.0, 19.0, z1 - flange_h, z1)
     core_x = box_bounds(gx - 6.5, gx + 6.5, -17.0, 17.0, z0 + flange_h - 0.5, z1 - flange_h + 0.5)
     core_y = box_bounds(gx - 17.0, gx + 17.0, -6.5, 6.5, z0 + flange_h - 0.5, z1 - flange_h + 0.5)
     part = bot_f.fuse(top_f).fuse(core_x).fuse(core_y).removeSplitter()
 
-    for dx in (-12.5, 12.5):
-        for dy in (-12.5, 12.5):
-            part = cut_hole_and_nut(part, V(gx + dx, dy, z0 - 1.0), V(0, 0, 1), flange_h + 2.0, R_M3_CLR)
+    # 下法兰：32×32 mm (±16.0) 4×M3×0.5 攻丝通孔（兼容 LZ40 3-Ø3.5 底座任意 90° 朝向）
+    half_lz = LZ40_PITCH / 2.0
+    for dx in (-half_lz, half_lz):
+        for dy in (-half_lz, half_lz):
+            part = cut_hole_and_nut(part, V(gx + dx, dy, z0 - 1.0), V(0, 0, 1), flange_h + 2.0, R_M3_TAP)
+    # 上法兰：25×25 mm (±12.5) 4×Ø3.25 mm M3 通孔（接 P00）
+    half_top = P00_P09_PITCH / 2.0
+    for dx in (-half_top, half_top):
+        for dy in (-half_top, half_top):
             part = cut_hole_and_nut(part, V(gx + dx, dy, z1 - flange_h - 1.0), V(0, 0, 1), flange_h + 2.0, R_M3_CLR)
     return part.removeSplitter()
 
 
 def build_p10a_loadcell_top_spacer() -> Part.Shape:
     """
-    CNC 6061-T6 定制件 P10A (DFM-08): 34×34×7.0 mm 传感器垫高让位块。
-    - 平行梁固定端 2×Ø4.3 mm 孔顶面增设 Ø8.2 × 4.5 mm 沉头孔（留 2.5 mm 底台，DIN 912 M4×14 头深埋 0.5 mm 低于 LZ40）；
-    - 四角 25×25 mm 4×Ø3.3 mm 通孔，由底部拧入 M3×12 锁紧 LZ40 底面。
+    CNC 6061-T6 定制件 P10A (DFM-08 & LZ40 32×32 适配): 40×40×7.0 mm 传感器垫高让位块。
+    - 平行梁固定端 2×Ø4.3 mm 孔顶面设 Ø8.2 × 4.5 mm 沉头孔（留 2.5 mm 底台，DIN 912 M4×14 头深埋 0.5 mm 低于 LZ40）；
+    - 底面左侧 (x∈[gx-20.5, gx-12.0], y∈[-8.5, +8.5]) 铣 2.5 mm 让位槽，避免压碰 10 N 平行梁中央弹性切口区；
+    - 四角 32×32 mm (±16.0) 4×Ø3.25 mm 通孔，由底部拧入 4×M3×12 锁紧倒装 LZ40 移动面 (9-M3 深 6)。
     """
     gx = GANTRY_X
     z0, z1 = P10A_Z_BOT, P10A_Z_TOP
-    part = box_bounds(gx - 17.0, gx + 17.0, -17.0, 17.0, z0, z1)
+    part = box_bounds(gx - 20.0, gx + 20.0, -20.0, 20.0, z0, z1)
+    # 底面左侧应变片/弹性梁让位槽（2.5 mm 深，避开左侧 M4 沉头底台 gx-11.6 与 ±16 M3 螺孔耳）
+    part = part.cut(box_bounds(gx - 20.5, gx - 12.0, -8.5, 8.5, z0 - 0.5, z0 + 2.5))
     for dx in (-LC_PITCH / 2.0, LC_PITCH / 2.0):
         part = cut_hole_and_nut(part, V(gx + dx, 0.0, z0 - 1.0), V(0, 0, 1), P10A_THK + 2.0, R_M4_CLR)
         # 顶面沉头孔 Ø8.2 × 4.5 mm 深
         part = part.cut(Part.makeCylinder(4.10, 5.5, V(gx + dx, 0.0, z1 - 4.5), V(0, 0, 1)))
-    for dx in (-12.5, 12.5):
-        for dy in (-12.5, 12.5):
+    half_lz = LZ40_PITCH / 2.0
+    for dx in (-half_lz, half_lz):
+        for dy in (-half_lz, half_lz):
             part = cut_hole_and_nut(part, V(gx + dx, dy, z0 - 1.0), V(0, 0, 1), P10A_THK + 2.0, R_M3_CLR)
     return part.removeSplitter()
 
@@ -608,30 +621,30 @@ def build_p10a_loadcell_top_spacer() -> Part.Shape:
 def build_p10b_loadcell_rigid_bypass() -> Part.Shape:
     """
     CNC 6061-T6 定制件 P10B：10 N 平行梁 + P10A 的等高刚性旁路桥 (总高 19.72 mm, 跨距 50.0 mm)。
-    - 左脚厚 10.0 mm，带 2×Ø3.3 mm 攻丝底孔 (M4×0.7)，复用 P01 底部 2×M4×25 向上锁紧（取消冗余 M6）；
-    - 右座厚 19.72 mm，带 4×Ø3.3 mm 孔与底部 Ø8.0×13.0 mm 沉头孔（留 6.72 mm 顶法兰），复用 4×M3×12 锁紧 LZ40。
+    - 左脚厚 10.0 mm，带 2×Ø3.3 mm 攻丝底孔 (M4×0.7)，复用 P01 底部 2×M4×25 向上锁紧；
+    - 右端采用“上 40×40×6.72 mm 法兰 + 下 22×22 mm 立柱芯”敞口四角结构，避免 32×32 mm (±16) 沉孔破边，
+      4×M3×12 直接自下向上穿过四角 Ø3.25 mm 通孔锁入倒装 LZ40 移动面 (咬合 5.28 mm < 6 mm)。
     """
     gx = GANTRY_X
     mx = P01_LC_MOUNT_X
     z0 = LC_Z_BOT
     z1 = P10A_Z_TOP
     left_foot = box_bounds(mx - 11.0, mx + 11.0, -10.0, 10.0, z0, z0 + 10.0)
-    right_blk = box_bounds(gx - 17.0, gx + 17.0, -17.0, 17.0, z0, z1)
-    bridge_bot = box_bounds(mx + 6.0, gx - 15.0, -10.0, 10.0, z0, z0 + 6.5)
-    rib_l = box_bounds(mx + 10.5, gx - 15.0, -10.0, -5.2, z0 + 5.5, z1)
-    rib_r = box_bounds(mx + 10.5, gx - 15.0, 5.2, 10.0, z0 + 5.5, z1)
-    part = left_foot.fuse(right_blk).fuse(bridge_bot).fuse(rib_l).fuse(rib_r).removeSplitter()
+    right_flange = box_bounds(gx - 20.0, gx + 20.0, -20.0, 20.0, z1 - 6.72, z1)
+    right_core = box_bounds(gx - 11.0, gx + 11.0, -11.0, 11.0, z0, z1 - 6.72 + 1.0)
+    bridge_bot = box_bounds(mx + 6.0, gx - 10.0, -10.0, 10.0, z0, z0 + 6.5)
+    rib_l = box_bounds(mx + 10.0, gx - 10.0, -10.0, -5.2, z0 + 5.5, z1)
+    rib_r = box_bounds(mx + 10.0, gx - 10.0, 5.2, 10.0, z0 + 5.5, z1)
+    part = left_foot.fuse(right_flange).fuse(right_core).fuse(bridge_bot).fuse(rib_l).fuse(rib_r).removeSplitter()
 
-    # 右侧减重掏空
-    part = part.cut(box_bounds(gx - 8.5, gx + 8.5, -8.5, 8.5, z0 - 1.0, z1 - 5.5))
     # 左侧 2×M4×0.7 攻丝底孔 (Ø3.3 mm 通孔，10 mm 深度)
     for dx in (-LC_PITCH / 2.0, LC_PITCH / 2.0):
         part = cut_hole_and_nut(part, V(mx + dx, 0.0, z0 - 1.0), V(0, 0, 1), 12.0, R_M4_TAP)
-    # 右侧 LZ40 25×25 mm 4×M3 通孔 + 底部 Ø8.0×13.0 mm 沉孔（留顶法兰 6.72 mm）
-    for dx in (-12.5, 12.5):
-        for dy in (-12.5, 12.5):
-            part = cut_hole_and_nut(part, V(gx + dx, dy, z0 - 1.0), V(0, 0, 1), (z1 - z0) + 2.0, R_M3_CLR)
-            part = part.cut(Part.makeCylinder(4.0, 14.0, V(gx + dx, dy, z0 - 1.0), V(0, 0, 1)))
+    # 右侧 LZ40 32×32 mm (±16.0) 4×Ø3.25 mm 敞口四角通孔（法兰厚 6.72 mm）
+    half_lz = LZ40_PITCH / 2.0
+    for dx in (-half_lz, half_lz):
+        for dy in (-half_lz, half_lz):
+            part = cut_hole_and_nut(part, V(gx + dx, dy, z1 - 7.5), V(0, 0, 1), 8.5, R_M3_CLR)
     return part.removeSplitter()
 
 
@@ -644,9 +657,11 @@ def build_z_stage_and_loadcell() -> dict:
     loadcell = loadcell.cut(box_at(0.5 * (lc_x0 + lc_x1), 0.0, 0.5 * (LC_Z_BOT + LC_Z_TOP), 12.0, LC_WID + 4.0, 4.0))
 
     z_stage = box_bounds(GANTRY_X - ZSTAGE_W / 2.0, GANTRY_X + ZSTAGE_W / 2.0, -ZSTAGE_W / 2.0, ZSTAGE_W / 2.0, ZS_Z_BOT, ZS_Z_TOP)
-    micrometer = Part.makeCylinder(5.5, 32.0, V(GANTRY_X, ZSTAGE_W / 2.0, 0.5 * (ZS_Z_BOT + ZS_Z_TOP)), V(0, 1, 0))
+    # 倒装 RUNJIA LZ40：微分头最大外伸 46 mm 位于上端固定座 (+Y)，旁附锁紧旋钮
+    micrometer = Part.makeCylinder(6.0, 46.0, V(GANTRY_X + 10.0, ZSTAGE_W / 2.0, ZS_Z_TOP - 11.0), V(0, 1, 0))
+    lock_knob = Part.makeCylinder(5.0, 16.0, V(GANTRY_X - 5.0, ZSTAGE_W / 2.0, ZS_Z_TOP - 13.0), V(0, 1, 0))
     return {
-        "z_stage": Part.makeCompound([z_stage, micrometer]),
+        "z_stage": Part.makeCompound([z_stage, micrometer, lock_knob]),
         "loadcell": loadcell,
     }
 
@@ -684,13 +699,9 @@ def build_p01_flexure_base() -> Part.Shape:
         body = cut_hole_and_nut(body, V(hx_y, hy, z1 + 0.5), V(0, 0, -1), 9.5, R_M3_TAP)
         body = cut_hole_and_nut(body, V(hx_y, hy, z0 - 0.5), V(0, 0, 1), 9.5, R_M3_TAP)
 
-    # 平行梁/旁路桥 15 mm 孔距 2×Ø4.3 mm 通孔 (无螺母沉孔、无冗余 M6)
+    # 平行梁/旁路桥 15 mm 孔距 2×Ø4.3 mm 通孔 (无螺母沉孔、无冗余 M6、移除废弃 25×25 LZ40 预留孔)
     for dx_lc in (-LC_PITCH / 2.0, LC_PITCH / 2.0):
         body = cut_hole_and_nut(body, V(P01_LC_MOUNT_X + dx_lc, 0.0, P01_LC_BOSS_Z + 1.0), V(0, 0, -1), 19.0, R_M4_CLR)
-    # 预留 4×LZ40 25×25 mm 直连孔 (落在 y=±12.5 侧耳，避开 y∈[-11,+11] 扳手槽)
-    for dx in (-12.5, 12.5):
-        for dy in (-12.5, 12.5):
-            body = cut_hole_and_nut(body, V(P01_LC_MOUNT_X + dx, dy, z1 + 4.0), V(0, 0, -1), 15.0, R_M3_CLR)
 
     # 前侧 (-Y) Y 向锁止臂 (与 P02 y=-12.0 保持 2.10 mm 间隙) + ±2.50 mm Z 限位爪
     zc = 0.5 * (z0 + z1)
@@ -1437,10 +1448,10 @@ def main():
     # 五大真实工艺分组导出
     cnc_specs = [
         ("P00_gantry_z_adapter", p00_adapter, V(1, 0, 0), 180.0, 1, "CNC 3轴铣削 + 4×M3攻丝", "6061-T6 铝合金 (本色/阳极)", "必选主件", "龙门横梁至P09接柱转接座(4×M3底面攻丝+M5×16)"),
-        ("P01_flexure_base_mount", p01_base, V(1, 0, 0), 0.0, 1, "CNC 3轴铣削 + 4×M3攻丝", "6061-T6 铝合金 (本色/阳极)", "必选主件", "固定基座(直通-Z扳手槽/4×M3攻丝Y孔/消M6)"),
-        ("P09_z_column_spacer", p09_col, V(1, 0, 0), 0.0, 1, "CNC 3轴铣削", "6061-T6 铝合金 (本色/阳极)", "必选主件", "P00至LZ40顶面刚性十字接柱(74.53mm敞口)"),
-        ("P10A_loadcell_top_spacer", p10a_spacer, V(1, 0, 0), 0.0, 1, "CNC 3轴铣削", "6061-T6 铝合金 (本色/阳极)", "必选主件", "10N传感器垫块(7.0mm带2×Ø8.2×4.5mm M4沉头)"),
-        ("P10B_loadcell_rigid_bypass", p10b_bypass, V(1, 0, 0), 0.0, 1, "CNC 3轴铣削 + 2×M4攻丝", "6061-T6 铝合金 (本色/阳极)", "必选主件", "等高刚性旁路桥(19.72mm, fn>1600Hz)"),
+        ("P01_flexure_base_mount", p01_base, V(1, 0, 0), 0.0, 1, "CNC 3轴铣削 + 4×M3攻丝", "6061-T6 铝合金 (本色/阳极)", "必选主件", "固定基座(直通-Z扳手槽/4×M3攻丝Y孔/消M6及25×25预留孔)"),
+        ("P09_z_column_spacer", p09_col, V(1, 0, 0), 0.0, 1, "CNC 3轴铣削 + 底面4×M3攻丝", "6061-T6 铝合金 (本色/阳极)", "必选主件", "P00(25×25)至倒装LZ40底座(40×40/32×32攻丝)刚性十字接柱(74.53mm)"),
+        ("P10A_loadcell_top_spacer", p10a_spacer, V(1, 0, 0), 0.0, 1, "CNC 3轴铣削", "6061-T6 铝合金 (本色/阳极)", "必选主件", "10N传感器垫块(40×40×7.0/32×32接LZ40/2×Ø8.2沉头+2.5mm应变区让位)"),
+        ("P10B_loadcell_rigid_bypass", p10b_bypass, V(1, 0, 0), 0.0, 1, "CNC 3轴铣削 + 2×M4攻丝", "6061-T6 铝合金 (本色/阳极)", "必选主件", "等高刚性旁路桥(81×40×19.72/敞口四角32×32法兰, fn>1400Hz)"),
     ]
     mjf_specs = [
         ("P02_flexure_mid_bridge", p02_mid, V(1, 0, 0), 180.0, 1, "HP MJF 尼龙粉末烧结", "MJF PA12 (暗灰/黑)", "必选主件", "Y-X正交过渡块(下阶梯13.4mm/24.4mm浅槽)"),
@@ -1534,7 +1545,7 @@ def main():
     std_items = [
         ["STD-01", "2020欧标铝型材与角码(含M5×16)", "标准件", "淘宝/五金标准件", "型材切割发货", "6063-T5铝 / 304SS", "1批", "首件必选", "600×2, 390×2, 220×1, 180×4 mm; M5×16(×4)", "—", "含L型角码×12, M5船型螺母×34, M5×10(×30)配角码 + M5×16(×4)锁P00"],
         ["STD-02", "直线光轴滑台+GT2同步带驱动", "标准件", "淘宝/五金标准件", "成品采购", "光轴/NEMA17", "1套", "首件必选", "Ø10×520×2, 42步进+GT2带", "—", "有效匀速行程≥300 mm，支持0.005~0.60 m/s"],
-        ["STD-03", "LZ40 Z向手动微调台", "标准件", "淘宝/五金标准件", "成品采购", "铝合金", "1台", "首件必选", "40×40 mm (±6.5 mm行程)", "—", "精度0.01 mm，覆盖-30°~+55°全部触板高程"],
+        ["STD-03", "RUNJIA LZ40 Z向手动微调台", "标准件", "淘宝/五金标准件", "成品采购", "铝合金", "1台", "首件必选", "40×40×36~46 mm (10 mm行程)", "—", "倒装(底3-Ø3.5朝上接P09, 顶9-M3深6朝下32×32接P10A/B), 调高后锁紧旋钮；超10mm需调横梁/外伸"],
         ["STD-04", "10 N平行梁测力传感器 + ADS1256高速采集", "标准件", "淘宝/五金标准件", "成品采购", "铝合金/DAQ", "1套", "档位1必选(稳滑)", "80×12.7×12.7 mm (≥200-1000 S/s)", "—", "严禁用80SPS HX711测动态/黏滑；档位2改换P10B刚性旁路+48kHz录音+960fps"],
         ["STD-05", "M3内六角圆柱头螺钉(DIN912)", "标准紧固件", "淘宝/五金标准件", "标准盒装", "304不锈钢", "1盒", "首件必选", "M3×10(×24), M3×12(×28), M3×30(×4), M3×35(×4)", "—", "含M3标准六角螺母×60；M3×35用于P04A加厚+Y凸台锁角"],
         ["STD-06", "M4内六角圆柱头螺钉(DIN912)", "标准紧固件", "淘宝/五金标准件", "标准盒装", "304不锈钢", "1盒", "首件必选", "M4×14(×4), M4×18(×8), M4×25(×4)", "—", "含M4标准六角螺母×16；M4×14锁P10A，M4×25从P01底锁LoadCell/P10B"],
@@ -1593,6 +1604,8 @@ def main():
             "gantry_X": round(GANTRY_X, 3),
             "p10a_thickness_mm": P10A_THK,
             "p09_height_mm": round(P09_Z_TOP - P09_Z_BOT, 2),
+            "p00_p09_hole_pitch_mm": P00_P09_PITCH,
+            "lz40_hole_pitch_mm": LZ40_PITCH,
             "plate_thickness_mm": PLATE_THK,
             "shim_thickness_mm": SHIM_THK,
             "shim_air_gap_mm": SHIM_GAP,

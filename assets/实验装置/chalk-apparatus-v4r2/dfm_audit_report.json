@@ -31,8 +31,8 @@
         "solids": 1,
         "zmin": 0.0,
         "bbox": [
-          38.0,
-          38.0,
+          40.0,
+          40.0,
           74.53
         ]
       },
@@ -42,8 +42,8 @@
         "solids": 1,
         "zmin": 0.0,
         "bbox": [
-          34.0,
-          34.0,
+          40.0,
+          40.0,
           7.0
         ]
       },
@@ -53,8 +53,8 @@
         "solids": 1,
         "zmin": 0.0,
         "bbox": [
-          78.0,
-          34.0,
+          81.0,
+          40.0,
           19.72
         ]
       }
@@ -730,14 +730,14 @@
       "in_bom": true
     },
     {
-      "joint": "P09 -> LZ40 Top Tapped",
+      "joint": "LZ40 Base 3-Ø3.5 -> P09 Bottom Tapped (32×32)",
       "spec": "M3×12",
-      "grip_mm": 7.0,
-      "thread_engage_mm": 5.0,
+      "grip_mm": 6.0,
+      "thread_engage_mm": 6.0,
       "in_bom": true
     },
     {
-      "joint": "P10A -> LZ40 Bottom Tapped",
+      "joint": "P10A -> LZ40 Top 9-M3 深 6 (32×32)",
       "spec": "M3×12",
       "grip_mm": 7.0,
       "thread_engage_mm": 5.0,
@@ -758,7 +758,7 @@
       "in_bom": true
     },
     {
-      "joint": "P10B -> LZ40 Bottom Tapped",
+      "joint": "P10B -> LZ40 Top 9-M3 深 6 (32×32)",
       "spec": "M3×12",
       "grip_mm": 6.72,
       "thread_engage_mm": 5.28,
@@ -833,10 +833,10 @@
   "generalized_mass_and_resonance": {
     "component_masses_g": {
       "P00_6061Al": 122.93,
-      "P01_6061Al": 100.41,
-      "P09_6061Al": 170.18,
-      "P10A_6061Al": 19.74,
-      "P10B_6061Al": 69.6,
+      "P01_6061Al": 101.65,
+      "P09_6061Al": 173.38,
+      "P10A_6061Al": 27.22,
+      "P10B_6061Al": 74.94,
       "P02_MJF_PA12": 30.37,
       "P03_MJF_PA12": 18.93,
       "P04A_MJF_PA12": 8.91,
@@ -866,9 +866,9 @@
       "S05_soft": 1.0243
     },
     "suspended_resonance_hz": {
-      "suspended_total_mass_g": 231.02,
-      "with_10N_parallel_beam_k50kNm": 74.04,
-      "with_P10B_bypass_6061Al": 1404.8
+      "suspended_total_mass_g": 232.27,
+      "with_10N_parallel_beam_k50kNm": 73.84,
+      "with_P10B_bypass_6061Al": 1401.1
     }
   },
   "stiffness": {
@@ -890,5 +890,42 @@
   },
   "critical_defects": 0,
   "high_defects": 0,
-  "passed": true
+  "passed": true,
+  "lz40_runjia_interface_checks": {
+    "P09_bot_flange_40x40_32x32_tap": {
+      "bbox_mm": [
+        40.0,
+        40.0,
+        74.53
+      ],
+      "edge_wall_mm": 2.75,
+      "tap_holes_open_and_centered": true,
+      "passed": true
+    },
+    "P10A_40x40x7_32x32_and_relief": {
+      "bbox_mm": [
+        40.0,
+        40.0,
+        7.0
+      ],
+      "edge_wall_mm": 2.375,
+      "strain_gauge_relief_gap_mm": 2.45,
+      "m3_wrench_clear_vs_loadcell_p01_mm3": 0.0,
+      "passed": true
+    },
+    "P10B_40x40_open_corner_32x32": {
+      "bbox_mm": [
+        81.0,
+        40.0,
+        19.72
+      ],
+      "edge_wall_mm": 2.375,
+      "open_corners_below_flange": true,
+      "passed": true
+    },
+    "P01_obsolete_25x25_lz40_holes_removed": {
+      "solid_at_old_25x25_sites": true,
+      "passed": true
+    }
+  }
 }

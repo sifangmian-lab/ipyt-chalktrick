@@ -799,8 +799,8 @@ def audit_v4r2() -> dict:
         ("P04A_angle_lock_M3x35", V(cx + m.ARC_SCREW_DX, -14.0, cz + m.ARC_SCREW_DZ), V(0, -1, 0), 32.0, 3.0, set()),
         ("P04B_chalk_clamp_M3", p04b_clamp_world, V(0, -1, 0), 32.0, 3.0, {"P04A_ThetaRotor"}),
         ("P09_top_flange_M3", V(gx - 12.5, 12.5, m.P09_Z_TOP - 7.5), V(0, 0, -1), 22.0, 3.0, set()),
-        ("P09_bot_flange_M3", V(gx - 12.5, -12.5, m.P09_Z_BOT + 7.5), V(0, 0, 1), 22.0, 3.0, set()),
-        ("P10B_right_M3_bolt", V(gx - 12.5, -12.5, m.LC_Z_BOT - 1.0), V(0, 0, -1), 25.0, 3.8, set()),
+        ("P09_bot_flange_M3", V(gx - 16.0, -16.0, m.P09_Z_BOT + 7.5), V(0, 0, 1), 22.0, 3.0, set()),
+        ("P10B_right_M3_bolt", V(gx - 16.0, -16.0, m.P10A_Z_TOP - 6.72 - 0.5), V(0, 0, -1), 30.0, 3.8, set()),
     ]
     for wname, pt, ax, slen, wr, excl in wrench_cases:
         cyl = Part.makeCylinder(wr, slen, pt, ax)
@@ -826,11 +826,11 @@ def audit_v4r2() -> dict:
     fastener_joints = [
         {"joint": "P00 -> 2020 Gantry Beam", "spec": "M5×16", "grip_mm": 8.0, "thread_engage_mm": 8.0, "in_bom": "M5×16" in bom_text},
         {"joint": "P09 -> P00 Bottom Tapped", "spec": "M3×12", "grip_mm": 7.0, "thread_engage_mm": 5.0, "in_bom": "M3×12" in bom_text},
-        {"joint": "P09 -> LZ40 Top Tapped", "spec": "M3×12", "grip_mm": 7.0, "thread_engage_mm": 5.0, "in_bom": "M3×12" in bom_text},
-        {"joint": "P10A -> LZ40 Bottom Tapped", "spec": "M3×12", "grip_mm": 7.0, "thread_engage_mm": 5.0, "in_bom": "M3×12" in bom_text},
+        {"joint": "LZ40 Base 3-Ø3.5 -> P09 Bottom Tapped (32×32)", "spec": "M3×12", "grip_mm": 6.0, "thread_engage_mm": 6.0, "in_bom": "M3×12" in bom_text},
+        {"joint": "P10A -> LZ40 Top 9-M3 深 6 (32×32)", "spec": "M3×12", "grip_mm": 7.0, "thread_engage_mm": 5.0, "in_bom": "M3×12" in bom_text},
         {"joint": "P10A -> LoadCell10N Top Tapped", "spec": "M4×14", "grip_mm": 2.5, "thread_engage_mm": 11.5, "in_bom": "M4×14" in bom_text},
         {"joint": "P01 -> LoadCell10N / P10B Tapped", "spec": "M4×25", "grip_mm": 16.5, "thread_engage_mm": 8.5, "in_bom": "M4×25" in bom_text},
-        {"joint": "P10B -> LZ40 Bottom Tapped", "spec": "M3×12", "grip_mm": 6.72, "thread_engage_mm": 5.28, "in_bom": "M3×12" in bom_text},
+        {"joint": "P10B -> LZ40 Top 9-M3 深 6 (32×32)", "spec": "M3×12", "grip_mm": 6.72, "thread_engage_mm": 5.28, "in_bom": "M3×12" in bom_text},
         {"joint": "P01 Y-Blades -> P01 Tapped M3", "spec": "M3×10", "grip_mm": 2.5, "thread_engage_mm": 7.5, "in_bom": "M3×10" in bom_text},
         {"joint": "P02/P03/P04A Blades + H01/H02 + Nut", "spec": "M3×10", "grip_mm": 5.7, "nut_engage_mm": 4.3, "in_bom": "M3×10" in bom_text},
         {"joint": "Y/X/theta H03 Lock Bolts + Nut", "spec": "M4×18", "grip_mm": 14.0, "nut_engage_mm": 4.0, "in_bom": "M4×18" in bom_text},
@@ -840,6 +840,71 @@ def audit_v4r2() -> dict:
     ]
     assert all(j["in_bom"] for j in fastener_joints), f"BOM 缺漏紧固件: {[j for j in fastener_joints if not j['in_bom']]}"
     report["fastener_bom_closure_checks"] = fastener_joints
+
+    # 9b. RUNJIA LZ40 实购接口专项 B-Rep 复核 (32×32 孔距、壁厚、应变区让位与 P01 废弃孔清理)
+    p09_shape = objs_b["P09_ZColumnSpacer"]
+    p09_bb = p09_shape.BoundBox
+    p09_edge_wall = round(20.0 - 16.0 - m.R_M3_TAP, 3)
+    p09_tap_ok = all(
+        not p09_shape.isInside(V(gx + dx, dy, m.P09_Z_BOT + 3.5), 1e-4, True)
+        and p09_shape.isInside(V(gx + dx + (2.0 if dx < 0 else -2.0), dy, m.P09_Z_BOT + 3.5), 1e-4, True)
+        for dx in (-16.0, 16.0) for dy in (-16.0, 16.0)
+    )
+
+    p10a_bb = p10a.BoundBox
+    p10a_edge_wall = round(20.0 - 16.0 - m.R_M3_CLR, 3)
+    p10a_relief_spans = ray_material_spans(p10a, V(gx - 16.0, 0.0, m.P10A_Z_BOT + 0.05), V(0, 0, 1), max_len=8.0, step=0.05)
+    p10a_relief_gap = round(p10a_relief_spans[0][0], 3) if p10a_relief_spans else 0.0
+    p10a_wrench_cyl = Part.makeCylinder(3.2, 22.0, V(gx - 16.0, -16.0, m.P10A_Z_BOT - 0.5), V(0, 0, -1))
+    p10a_wrench_hit = max(
+        float(p10a_wrench_cyl.common(objs_b["LoadCell10N"]).Volume),
+        float(p10a_wrench_cyl.common(p01).Volume),
+    )
+
+    p10b_bb = p10b.BoundBox
+    p10b_edge_wall = round(20.0 - 16.0 - m.R_M3_CLR, 3)
+    p10b_open_corners = all(
+        not p10b.isInside(V(gx + dx, dy, m.P10A_Z_TOP - 8.5), 1e-4, True)
+        and p10b.isInside(V(gx + dx + (2.0 if dx < 0 else -2.0), dy, m.P10A_Z_TOP - 3.0), 1e-4, True)
+        for dx in (-16.0, 16.0) for dy in (-16.0, 16.0)
+    )
+
+    p01_old_holes_removed = all(
+        p01.isInside(V(mx + dx, dy, m.P01_Z_TOP + 1.5), 1e-4, True)
+        for dx in (-12.5, 12.5) for dy in (-12.5, 12.5)
+    )
+
+    lz40_checks = {
+        "P09_bot_flange_40x40_32x32_tap": {
+            "bbox_mm": [round(p09_bb.XLength, 2), round(p09_bb.YLength, 2), round(p09_bb.ZLength, 2)],
+            "edge_wall_mm": p09_edge_wall,
+            "tap_holes_open_and_centered": p09_tap_ok,
+            "passed": p09_bb.XLength >= 39.9 and p09_bb.YLength >= 39.9 and p09_edge_wall >= 2.40 and p09_tap_ok,
+        },
+        "P10A_40x40x7_32x32_and_relief": {
+            "bbox_mm": [round(p10a_bb.XLength, 2), round(p10a_bb.YLength, 2), round(p10a_bb.ZLength, 2)],
+            "edge_wall_mm": p10a_edge_wall,
+            "strain_gauge_relief_gap_mm": p10a_relief_gap,
+            "m3_wrench_clear_vs_loadcell_p01_mm3": round(p10a_wrench_hit, 6),
+            "passed": (
+                p10a_bb.XLength >= 39.9 and p10a_bb.YLength >= 39.9
+                and p10a_edge_wall >= 2.30 and p10a_relief_gap >= 2.45
+                and p10a_wrench_hit < INTERF_THRESH_MM3
+            ),
+        },
+        "P10B_40x40_open_corner_32x32": {
+            "bbox_mm": [round(p10b_bb.XLength, 2), round(p10b_bb.YLength, 2), round(p10b_bb.ZLength, 2)],
+            "edge_wall_mm": p10b_edge_wall,
+            "open_corners_below_flange": p10b_open_corners,
+            "passed": p10b_bb.YLength >= 39.9 and p10b_edge_wall >= 2.30 and p10b_open_corners,
+        },
+        "P01_obsolete_25x25_lz40_holes_removed": {
+            "solid_at_old_25x25_sites": p01_old_holes_removed,
+            "passed": p01_old_holes_removed,
+        },
+    }
+    assert all(v["passed"] for v in lz40_checks.values()), f"LZ40 适配核查未通过: {lz40_checks}"
+    report["lz40_runjia_interface_checks"] = lz40_checks
 
     # 10. 五工艺真实公差叠加表
     report["tolerance_stackup_mm"] = {
