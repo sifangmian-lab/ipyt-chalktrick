@@ -1,0 +1,418 @@
+{
+  "freecad_version": "1.1.4",
+  "design_version": "chalk-apparatus-v4r3-heatset-verified",
+  "primary_configuration": "Route B (S04/S06 SUS301-EH) + S02 (6185.8 N/m) + G2a cone chalk (-5.0 deg, P04C SLA)",
+  "process_material_summary": {
+    "01_heatset_petg_pa12": "P00, P01, P09, P10A, P10B (FDM PETG / PA12 SLS; 14处原攻丝孔改M3×6×OD4.2 / M4×8×OD5.3热熔螺母)",
+    "02_mjf_pa12": "P02, P03, P04A, P04B, P08 (HP MJF PA12, ±0.15 mm; 保留25处防转六角螺母槽)",
+    "03_sla_tough_resin": "P04C, P04D, P04E (工业级 SLA 韧性尼龙树脂, ±0.06 mm)",
+    "04_etch_edm_sus301_blades": "S01..S06 (光化学蚀刻/叠片慢走丝 SUS301-EH, E=197 GPa)",
+    "05_laser_edm_plates_shims": "H01, H02 (6061-T6 2.0mm) & H03 (304SS 2.0mm)"
+  },
+  "heatset_inserts_summary": {
+    "total_inserts": 14,
+    "M3x6xOD4p2_qty": 12,
+    "M4x8xOD5p3_qty": 2,
+    "hex_nut_pockets_preserved": 25
+  },
+  "heatset_inserts_spec": [
+    {
+      "group_id": "HS-P00",
+      "part": "P00",
+      "insert_ids": [
+        "H00-1",
+        "H00-2",
+        "H00-3",
+        "H00-4"
+      ],
+      "model": "M3×6×OD4.2",
+      "qty": 4,
+      "pilot_bore_mm": "Ø4.00 × 深 8.00 (盲孔)",
+      "positions_local_mm": [
+        "(-12.5, -12.5, Z_bot)",
+        "(+12.5, -12.5, Z_bot)",
+        "(-12.5, +12.5, Z_bot)",
+        "(+12.5, +12.5, Z_bot)"
+      ],
+      "pitch_mm": "25.0 × 25.0 (居中于 48×48 底面，边距 11.50)",
+      "press_in_direction": "自底面(装配态朝下/打印态朝上)垂直压入至齐平",
+      "paired_bolt": "M3×12 (×4，自 P09 上法兰向上锁入，螺纹咬合 4.98 mm，孔底余隙 3.02 mm)",
+      "design_min_wall_mm": 9.5,
+      "design_roof_wall_mm": 8.0
+    },
+    {
+      "group_id": "HS-P01",
+      "part": "P01",
+      "insert_ids": [
+        "H01-T1",
+        "H01-T2",
+        "H01-B1",
+        "H01-B2"
+      ],
+      "model": "M3×6×OD4.2",
+      "qty": 4,
+      "pilot_bore_mm": "Ø4.00 × 深 8.50 (自 0.30 mm Y浅槽底计深 8.20 mm 盲孔)",
+      "positions_local_mm": [
+        "(x0+5.0, -8.0, Z_top-0.30)",
+        "(x0+5.0, +8.0, Z_top-0.30)",
+        "(x0+5.0, -8.0, Z_bot+0.30)",
+        "(x0+5.0, +8.0, Z_bot+0.30)"
+      ],
+      "pitch_mm": "Y向孔距 16.0，距主体左端面 5.00，上下各 2 孔",
+      "press_in_direction": "分别自 +Z / -Z Y片簧浅槽底面垂直压入（螺母端面略低于槽底 0.10 mm）",
+      "paired_bolt": "M3×10 (×4，穿过 H01 2.0 mm + S02 0.5 mm 压紧，孔底余隙 ≥0.50 mm)",
+      "design_min_wall_mm": 3.0,
+      "design_window_wall_mm": 2.0
+    },
+    {
+      "group_id": "HS-P09",
+      "part": "P09",
+      "insert_ids": [
+        "H09-1",
+        "H09-2",
+        "H09-3",
+        "H09-4"
+      ],
+      "model": "M3×6×OD4.2",
+      "qty": 4,
+      "pilot_bore_mm": "Ø4.00 × 通 7.00 (42×42×7.0 下法兰四角)",
+      "positions_local_mm": [
+        "(-16.0, -16.0, Z_bot)",
+        "(+16.0, -16.0, Z_bot)",
+        "(-16.0, +16.0, Z_bot)",
+        "(+16.0, +16.0, Z_bot)"
+      ],
+      "pitch_mm": "32.0 × 32.0 (距 42×42 四外边各 5.00)",
+      "press_in_direction": "自下法兰底面(Z_bot)向上垂直压入至齐平，顶部留 1.00 mm 溢料缓冲",
+      "paired_bolt": "M3×12 (×3/4，自倒装 LZ40 底座 3-Ø3.5 孔向上锁入，咬合 6.00 mm)",
+      "design_min_wall_mm": 3.0
+    },
+    {
+      "group_id": "HS-P10B",
+      "part": "P10B",
+      "insert_ids": [
+        "H10B-1",
+        "H10B-2"
+      ],
+      "model": "M4×8×OD5.3",
+      "qty": 2,
+      "pilot_bore_mm": "防拉脱阶梯孔：下 2.00 mm 为 Ø4.30 过孔止推台阶 + 上 8.00 mm 为 Ø5.00 热熔孔",
+      "positions_local_mm": [
+        "(mx-7.5, 0.0, Z_top_foot)",
+        "(mx+7.5, 0.0, Z_top_foot)"
+      ],
+      "pitch_mm": "15.0 (Y居中，27×20×10.0 左脚距 -X/+X 端面各 6.00)",
+      "press_in_direction": "自左脚顶面(Z0+10.0)向下垂直压入，直至抵住 Z0+2.00 mm 止推台阶",
+      "paired_bolt": "M4×25 (×2，自 P01 底部 -Z 扳手槽向上穿过 16.52 mm 锁入，拉紧止推台阶，咬合 6.48 mm)",
+      "design_min_wall_mm": 3.5,
+      "design_shoulder_mm": 2.0
+    }
+  ],
+  "key_coordinates_mm": {
+    "chalk_tip_center_G2a_m5deg": [
+      -26.0,
+      0.0,
+      52.377
+    ],
+    "clamp_pivot_H": [
+      -19.939,
+      0.0,
+      121.652
+    ],
+    "routeA_vs_routeB_z_stage_delta_mm": 1.65,
+    "blackboard_top_Z": 52.0,
+    "gantry_X": 141.561,
+    "p10a_thickness_mm": 7.0,
+    "p09_height_mm": 74.53,
+    "p09_bot_flange_w_mm": 42.0,
+    "p10b_left_foot_len_mm": 27.0,
+    "p00_p09_hole_pitch_mm": 25.0,
+    "lz40_hole_pitch_mm": 32.0,
+    "plate_thickness_mm": 2.0,
+    "shim_thickness_mm": 2.0,
+    "shim_air_gap_mm": 2.1,
+    "theta_sweep_range_deg": [
+      -30.0,
+      55.0
+    ]
+  },
+  "theoretical_stiffness": {
+    "route_B_S02_primary": {
+      "kx_N_per_m": 220.038,
+      "ky_N_per_m": 6185.8,
+      "ktheta_Nm_per_rad": 0.0554
+    },
+    "route_B_S05_soft": {
+      "kx_N_per_m": 220.038,
+      "ky_N_per_m": 1199.966,
+      "ktheta_Nm_per_rad": 0.0554
+    },
+    "route_A": {
+      "kx_N_per_m": 150.9,
+      "ky_N_per_m": 6185.8,
+      "ktheta_Nm_per_rad": 0.1839
+    }
+  },
+  "parts_metrics": {
+    "P00_gantry_z_adapter": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 45324.89,
+      "est_mass_g": 57.56,
+      "material": "PETG (≥5壁/80%填充) 或 PA12 SLS",
+      "process": "FDM PETG / PA12 SLS + 4×M3热熔螺母",
+      "bbox_mm": [
+        48.0,
+        96.0,
+        16.0
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P01_flexure_base_mount": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 38321.44,
+      "est_mass_g": 48.67,
+      "material": "PETG (≥5壁/80%填充) 或 PA12 SLS",
+      "process": "FDM PETG / PA12 SLS + 4×M3热熔螺母",
+      "bbox_mm": [
+        145.0,
+        37.0,
+        37.0
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P09_z_column_spacer": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 65149.33,
+      "est_mass_g": 82.74,
+      "material": "PETG (≥5壁/80%填充) 或 PA12 SLS",
+      "process": "FDM PETG / PA12 SLS + 底面4×M3热熔螺母",
+      "bbox_mm": [
+        42.0,
+        42.0,
+        74.53
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P10A_loadcell_top_spacer": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 10079.82,
+      "est_mass_g": 10.18,
+      "material": "PA12 SLS/MJF (推荐) 或 PETG",
+      "process": "PA12 SLS/MJF (或高填充PETG, 全光孔)",
+      "bbox_mm": [
+        40.0,
+        40.0,
+        7.0
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P10B_loadcell_rigid_bypass": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 28146.0,
+      "est_mass_g": 35.75,
+      "material": "PETG (≥5壁/80%填充) 或 PA12 SLS",
+      "process": "FDM PETG / PA12 SLS + 2×M4阶梯热熔螺母",
+      "bbox_mm": [
+        83.5,
+        40.0,
+        19.72
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P02_flexure_mid_bridge": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 30070.73,
+      "est_mass_g": 30.37,
+      "material": "MJF PA12 (暗灰/黑)",
+      "process": "HP MJF 尼龙粉末烧结",
+      "bbox_mm": [
+        53.0,
+        40.5,
+        105.15
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P03_flexure_floating_stage": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 18744.51,
+      "est_mass_g": 18.93,
+      "material": "MJF PA12 (暗灰/黑)",
+      "process": "HP MJF 尼龙粉末烧结",
+      "bbox_mm": [
+        48.5,
+        61.6,
+        34.9
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P04A_theta_hinge_rotor": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 8824.03,
+      "est_mass_g": 8.91,
+      "material": "MJF PA12 (暗灰/黑)",
+      "process": "HP MJF 尼龙粉末烧结",
+      "bbox_mm": [
+        51.2,
+        61.6,
+        30.88
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P04B_swivel_chalk_holder": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 4340.81,
+      "est_mass_g": 4.38,
+      "material": "MJF PA12 (暗灰/黑)",
+      "process": "HP MJF 尼龙粉末烧结 (1用1备)",
+      "bbox_mm": [
+        35.7,
+        21.2,
+        32.72
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P08_blackboard_corner_clamp": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 2450.9,
+      "est_mass_g": 2.48,
+      "material": "MJF PA12 (暗灰/黑)",
+      "process": "HP MJF 尼龙粉末烧结",
+      "bbox_mm": [
+        21.0,
+        18.0,
+        8.0
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P04C_collet_taper_8to11mm": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 1223.92,
+      "est_mass_g": 1.38,
+      "material": "韧性尼龙树脂 (Somos Taurus/UTR-8100)",
+      "process": "工业级 SLA 垂直打印(禁水平摆)",
+      "bbox_mm": [
+        14.96,
+        15.0,
+        20.65
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P04D_collet_cyl_7mm": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 1878.42,
+      "est_mass_g": 2.12,
+      "material": "韧性尼龙树脂 (Somos Taurus/UTR-8100)",
+      "process": "工业级 SLA 垂直打印",
+      "bbox_mm": [
+        14.96,
+        15.0,
+        19.1
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P04E_collet_cyl_10mm": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 1208.39,
+      "est_mass_g": 1.37,
+      "material": "韧性尼龙树脂 (Somos Taurus/UTR-8100)",
+      "process": "工业级 SLA 垂直打印",
+      "bbox_mm": [
+        14.96,
+        15.0,
+        19.1
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    }
+  },
+  "optional_backup_metrics": {
+    "P05_clamp_plate_XY": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 442.95,
+      "est_mass_g": 0.55,
+      "material": "PETG/PA12",
+      "process": "塑料备选(与H01互斥，默认不下)",
+      "bbox_mm": [
+        24.0,
+        10.0,
+        2.0
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P06_clamp_plate_theta": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 142.94,
+      "est_mass_g": 0.18,
+      "material": "PETG/PA12",
+      "process": "塑料备选(与H02互斥，默认不下)",
+      "bbox_mm": [
+        9.0,
+        9.0,
+        2.0
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    },
+    "P07_lock_u_shim_2mm": {
+      "valid": true,
+      "solids": 1,
+      "zmin_mm": 0.0,
+      "volume_mm3": 382.47,
+      "est_mass_g": 0.47,
+      "material": "PETG/PA12",
+      "process": "塑料备选(与H03互斥，默认不下)",
+      "bbox_mm": [
+        14.0,
+        17.0,
+        2.0
+      ],
+      "mesh_solid": true,
+      "mesh_nonmanifolds": false
+    }
+  },
+  "dxfs_count": 9,
+  "bom_csv": "BOM_and_Order_List.csv"
+}

@@ -1,0 +1,34 @@
+﻿代号,文件名/物料名称,类别,发厂分组,加工/采购方式,推荐材料,数量,采购状态与互斥组,外形尺寸,发厂文件路径,工程说明与接口备注
+P00,P00_gantry_z_adapter,热熔螺母结构件,厂家A_3D打印热熔件,FDM PETG / PA12 SLS + 4×M3热熔螺母,PETG (≥5壁/80%填充) 或 PA12 SLS,1,必选主件,48.0×96.0×16.0 mm,01_heatset_petg_pa12/P00_gantry_z_adapter.step (.stl),龙门横梁转接座(底面25×25 4×Ø4.00×8.00盲孔热熔M3×6×OD4.2 + M5×16)
+P01,P01_flexure_base_mount,热熔螺母结构件,厂家A_3D打印热熔件,FDM PETG / PA12 SLS + 4×M3热熔螺母,PETG (≥5壁/80%填充) 或 PA12 SLS,1,必选主件,145.0×37.0×37.0 mm,01_heatset_petg_pa12/P01_flexure_base_mount.step (.stl),固定基座(Y槽4×Ø4.00×8.50盲孔热熔M3×6×OD4.2 + 缩窗留2.0mm底壁 + -Z扳手槽)
+P09,P09_z_column_spacer,热熔螺母结构件,厂家A_3D打印热熔件,FDM PETG / PA12 SLS + 底面4×M3热熔螺母,PETG (≥5壁/80%填充) 或 PA12 SLS,1,必选主件,42.0×42.0×74.5 mm,01_heatset_petg_pa12/P09_z_column_spacer.step (.stl),"Z轴十字接柱(下法兰扩42×42, 32×32 4×Ø4.00通孔热熔M3×6×OD4.2, 孔壁3.00mm)"
+P10A,P10A_loadcell_top_spacer,热熔螺母结构件,厂家A_3D打印热熔件,"PA12 SLS/MJF (或高填充PETG, 全光孔)",PA12 SLS/MJF (推荐) 或 PETG,1,必选主件,40.0×40.0×7.0 mm,01_heatset_petg_pa12/P10A_loadcell_top_spacer.step (.stl),"10N传感器垫块(40×40×7.0/32×32接LZ40/2×Ø8.2沉头+2.5mm让位槽, 无需热熔)"
+P10B,P10B_loadcell_rigid_bypass,热熔螺母结构件,厂家A_3D打印热熔件,FDM PETG / PA12 SLS + 2×M4阶梯热熔螺母,PETG (≥5壁/80%填充) 或 PA12 SLS,1,必选主件,83.5×40.0×19.7 mm,01_heatset_petg_pa12/P10B_loadcell_rigid_bypass.step (.stl),等高旁路桥(83.5×40×19.72/左脚27×20 2×阶梯孔下Ø4.3×2+上Ø5.0×8热熔M4×8×OD5.3)
+P02,P02_flexure_mid_bridge,MJF轻量化运动件,厂家B_HP_MJF尼龙,HP MJF 尼龙粉末烧结,MJF PA12 (暗灰/黑),1,必选主件,53.0×40.5×105.2 mm,02_mjf_pa12/P02_flexure_mid_bridge.step (.stl),Y-X正交过渡块(保留8×M3+1×M4防转六角螺母槽)
+P03,P03_flexure_floating_stage,MJF轻量化运动件,厂家B_HP_MJF尼龙,HP MJF 尼龙粉末烧结,MJF PA12 (暗灰/黑),1,必选主件,48.5×61.6×34.9 mm,02_mjf_pa12/P03_flexure_floating_stage.step (.stl),X-θ浮动载台(保留8×M3+1×M4防转六角螺母槽)
+P04A,P04A_theta_hinge_rotor,MJF轻量化运动件,厂家B_HP_MJF尼龙,HP MJF 尼龙粉末烧结,MJF PA12 (暗灰/黑),1,必选主件,51.2×61.6×30.9 mm,02_mjf_pa12/P04A_theta_hinge_rotor.step (.stl),交叉片簧动座(保留5×M3+1×M4防转六角螺母槽)
+P04B,P04B_swivel_chalk_holder,MJF轻量化运动件,厂家B_HP_MJF尼龙,HP MJF 尼龙粉末烧结 (1用1备),MJF PA12 (暗灰/黑),2,必选主件,35.7×21.2×32.7 mm,02_mjf_pa12/P04B_swivel_chalk_holder.step (.stl),调角夹持体(保留1×M3防转六角螺母槽)
+P08,P08_blackboard_corner_clamp,MJF轻量化运动件,厂家B_HP_MJF尼龙,HP MJF 尼龙粉末烧结,MJF PA12 (暗灰/黑),4,必选主件,21.0×18.0×8.0 mm,02_mjf_pa12/P08_blackboard_corner_clamp.step (.stl),黑板四角侧压夹码(5.50mm台阶负间隙压紧)
+P04C,P04C_collet_taper_8to11mm,SLA精密配合件,厂家C_精密SLA树脂,工业级 SLA 垂直打印(禁水平摆),韧性尼龙树脂 (Somos Taurus/UTR-8100),2,必选主件(首件),15.0×15.0×20.7 mm,03_sla_tough_resin/P04C_collet_taper_8to11mm.step (.stl),G2a圆锥衬套(Ø13.8/壁>=1.4mm/4槽全通尾端)
+P04D,P04D_collet_cyl_7mm,SLA精密配合件,厂家C_精密SLA树脂,工业级 SLA 垂直打印,韧性尼龙树脂 (Somos Taurus/UTR-8100),2,必选主件,15.0×15.0×19.1 mm,03_sla_tough_resin/P04D_collet_cyl_7mm.step (.stl),Ø7.0mm圆柱弹性衬套(Ø13.8外径/4槽全通)
+P04E,P04E_collet_cyl_10mm,SLA精密配合件,厂家C_精密SLA树脂,工业级 SLA 垂直打印,韧性尼龙树脂 (Somos Taurus/UTR-8100),2,必选主件,15.0×15.0×19.1 mm,03_sla_tough_resin/P04E_collet_cyl_10mm.step (.stl),Ø10.0mm圆柱弹性衬套(Ø13.8外径/4槽全通)
+S01,S01_blade_X_routeA_SUS301EH_0p15mm_qty2,薄片精密弹性件,厂家D_光化学蚀刻/慢走丝,光化学蚀刻/叠片慢走丝(禁普通激光),SUS301-EH 全硬不锈钢 0.15mm,2,可选对比(路线A),68.0×24.0×0.15 mm,04_etch_edm_sus301_blades/S01_blade_X_routeA_SUS301EH_0p15mm_qty2.dxf (.step),路线A X向片簧 (kx=150.9 N/m)
+S02,S02_blade_Y_routeA_SUS301EH_0p50mm_qty2,薄片精密弹性件,厂家D_光化学蚀刻/慢走丝,线切割/光化学蚀刻/氮气精切,SUS301-EH 全硬不锈钢 0.50mm,2,首件必选(路线B复用+路线A),70.0×24.0×0.50 mm,04_etch_edm_sus301_blades/S02_blade_Y_routeA_SUS301EH_0p50mm_qty2.dxf (.step),首件路线B复用&路线A Y向片簧 (ky=6185.8 N/m)
+S03,S03_blade_theta_routeA_SUS301EH_0p20mm_qty4,薄片精密弹性件,厂家D_光化学蚀刻/慢走丝,光化学蚀刻/叠片慢走丝(禁普通激光),SUS301-EH 全硬不锈钢 0.20mm,4,可选对比(路线A),33.0×9.0×0.20 mm,04_etch_edm_sus301_blades/S03_blade_theta_routeA_SUS301EH_0p20mm_qty4.dxf (.step),路线A θ交叉片簧 (kθ=0.1839 N·m/rad)
+S04,S04_blade_X_routeB_SUS301EH_0p15mm_qty2,薄片精密弹性件,厂家D_光化学蚀刻/慢走丝,光化学蚀刻/叠片慢走丝(禁普通激光),SUS301-EH 全硬不锈钢 0.15mm,2,首件必选(路线B),68.0×24.0×0.15 mm,04_etch_edm_sus301_blades/S04_blade_X_routeB_SUS301EH_0p15mm_qty2.dxf (.step),首件路线B X向片簧 (kx=220.0 N/m)
+S05,S05_blade_Y_routeB_SUS301EH_0p30mm_qty2,薄片精密弹性件,厂家D_光化学蚀刻/慢走丝,线切割/光化学蚀刻/氮气精切,SUS301-EH 全硬不锈钢 0.30mm,2,可选对比(路线B软Y),70.0×24.0×0.30 mm,04_etch_edm_sus301_blades/S05_blade_Y_routeB_SUS301EH_0p30mm_qty2.dxf (.step),路线B 软Y向备用片簧 (ky=1200.0 N/m)
+S06,S06_blade_theta_routeB_SUS301EH_0p15mm_qty4,薄片精密弹性件,厂家D_光化学蚀刻/慢走丝,光化学蚀刻/叠片慢走丝(禁普通激光),SUS301-EH 全硬不锈钢 0.15mm,4,首件必选(路线B),33.0×9.0×0.15 mm,04_etch_edm_sus301_blades/S06_blade_theta_routeB_SUS301EH_0p15mm_qty4.dxf (.step),首件路线B θ交叉片簧 (kθ=0.0554 N·m/rad)
+H01,H01_clamp_plate_XY_6061T6_2p0mm_qty8,刚性金属平板件,厂家E_精密板材激光/线切割,精密激光/线切割/CNC(去毛刺),6061-T6 铝合金 2.0mm,8,首件必选(互斥组1:取代P05),24.0×10.0×2.00 mm,05_laser_edm_plates_shims/H01_clamp_plate_XY_6061T6_2p0mm_qty8.dxf (.step),"X/Y通用轻量化高刚度压板 (2.00mm, 1.20g)"
+H02,H02_clamp_plate_theta_6061T6_2p0mm_qty8,刚性金属平板件,厂家E_精密板材激光/线切割,精密微连接激光/线切割(去毛刺),6061-T6 铝合金 2.0mm,8,首件必选(互斥组2:取代P06),9.0×9.0×2.00 mm,05_laser_edm_plates_shims/H02_clamp_plate_theta_6061T6_2p0mm_qty8.dxf (.step),"θ交叉轻量化高刚度压板 (2.00mm, 0.39g)"
+H03,H03_lock_u_shim_304SS_2p0mm_qty4,刚性金属平板件,厂家E_精密板材激光/线切割,精密光纤激光/线切割(实测<=2.00mm),304 不锈钢 2.0mm,4,首件必选(互斥组3:取代P07),14.0×17.0×2.00 mm,05_laser_edm_plates_shims/H03_lock_u_shim_304SS_2p0mm_qty4.dxf (.step),三轴快插锁止垫片 (2.00mm配2.10mm槽)
+P05,P05_clamp_plate_XY,塑料备选件(已隔离),隔离备份(不下发),塑料备选(与H01互斥，默认不下),PETG/PA12,0 (备选8),互斥备选(与H01二选一),24.0×10.0×2.0 mm,optional_3d_backup/P05_clamp_plate_XY.step (.stl),X/Y片簧塑料备用压板(2.0mm)
+P06,P06_clamp_plate_theta,塑料备选件(已隔离),隔离备份(不下发),塑料备选(与H02互斥，默认不下),PETG/PA12,0 (备选8),互斥备选(与H02二选一),9.0×9.0×2.0 mm,optional_3d_backup/P06_clamp_plate_theta.step (.stl),θ片簧塑料备用压板(2.0mm)
+P07,P07_lock_u_shim_2mm,塑料备选件(已隔离),隔离备份(不下发),塑料备选(与H03互斥，默认不下),PETG/PA12,0 (备选4),互斥备选(与H03二选一),14.0×17.0×2.0 mm,optional_3d_backup/P07_lock_u_shim_2mm.step (.stl),2.00mm U型锁止垫片塑料备用
+STD-01,2020欧标铝型材与角码(含M5×16),标准件,淘宝/五金标准件,型材切割发货,6063-T5铝 / 304SS,1批,首件必选,"600×2, 390×2, 220×1, 180×4 mm; M5×16(×4)",—,"含L型角码×12, M5船型螺母×34, M5×10(×30)配角码 + M5×16(×4)锁P00"
+STD-02,直线光轴滑台+GT2同步带驱动,标准件,淘宝/五金标准件,成品采购,光轴/NEMA17,1套,首件必选,"Ø10×520×2, 42步进+GT2带",—,有效匀速行程≥300 mm，支持0.005~0.60 m/s
+STD-03,RUNJIA LZ40 Z向手动微调台,标准件,淘宝/五金标准件,成品采购,铝合金,1台,首件必选,40×40×36~46 mm (10 mm行程),—,"倒装(底3-Ø3.5朝上接P09热熔螺母, 顶9-M3深6朝下32×32接P10A/B)"
+STD-04,10 N平行梁测力传感器 + ADS1256高速采集,标准件,淘宝/五金标准件,成品采购,铝合金/DAQ,1套,档位1必选(稳滑),80×12.7×12.7 mm (≥200-1000 S/s),—,严禁用80SPS HX711测动态/黏滑；档位2改换P10B刚性旁路+48kHz录音+960fps
+STD-05,M3内六角圆柱头螺钉(DIN912),标准紧固件,淘宝/五金标准件,标准盒装,304不锈钢,1盒,首件必选,"M3×10(×24), M3×12(×28), M3×30(×4), M3×35(×4)",—,含M3标准六角螺母×60(供P02/P03/P04A/P04B防转螺母槽); M3×10/12长度直接兼容v4r3热熔螺母
+STD-06,M4内六角圆柱头螺钉(DIN912),标准紧固件,淘宝/五金标准件,标准盒装,304不锈钢,1盒,首件必选,"M4×14(×4), M4×18(×8), M4×25(×4)",—,含M4标准六角螺母×16(供P02/P03/P04A); M4×25从P01底向上锁入P10B热熔螺母
+STD-07,Ø4×6 mm 圆柱定位销(GB/T119),标准紧固件,淘宝/五金标准件,标准采购,304不锈钢,4颗,首件必选,Ø4.0×6.0 mm,—,装于P04A/P04B左右枢轴孔(总座深6.10mm，2用2备)
+STD-08,滚花铜热熔螺母套装 (极细外径型),标准紧固件,淘宝/五金标准件,标准盒装,H59黄铜,1批(用14),首件必选(v4r3新增),M3×6×OD4.2 (用12/买25) + M4×8×OD5.3 (用2/买10),—,"P00底面×4, P01 Y槽×4, P09下法兰×4均用M3×6×OD4.2(Ø4.00孔); P10B左脚×2用M4×8×OD5.3(Ø5.00阶梯孔)"
