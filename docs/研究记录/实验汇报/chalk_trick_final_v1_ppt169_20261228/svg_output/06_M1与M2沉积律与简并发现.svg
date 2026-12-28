@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg-canvas">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="1280" height="5" fill="#16325C"/>
+  </g>
+
+  <!-- Masthead -->
+  <g id="p06-header">
+    <rect x="36" y="13" width="84" height="24" fill="#16325C"/>
+    <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 02</text>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#16325C">理论建模：M1 / M2 沉积候选律与观测简并</text>
+    <rect x="1086" y="13" width="82" height="24" fill="#15803D"/>
+    <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">已完成</text>
+    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#16325C" stroke-width="1.5"/>
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#16325C">06 / 20</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#16325C" stroke-width="2"/>
+  </g>
+
+  <!-- Assertion Title -->
+  <g id="p06-title">
+    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#16325C">关键负结果：单凭虚线照片无法区分 M1 与 M2，必须靠扫速破简并</text>
+    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#475569">同一动力学轨迹下，两种截然不同的沉积机制合成出的虚线点距完全一致，归一化剖面差仅 3.53%–4.06%。</text>
+    <line x1="36" y1="116" x2="1244" y2="116" stroke="#CBD5E1" stroke-width="1"/>
+  </g>
+
+  <!-- Left Top: M1 vs M2 Equation & Table -->
+  <g id="p06-m1m2-laws">
+    <rect x="36" y="130" width="690" height="224" fill="#FFFFFF" stroke="#16325C" stroke-width="2"/>
+    <rect x="36" y="130" width="690" height="28" fill="#16325C"/>
+    <use data-icon="tabler-outline/scale" x="48" y="135" width="18" height="18" fill="#FFFFFF" stroke-width="2"/>
+    <text x="74" y="149" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">两类竞争性沉积律候选（稳态单次强度与可检验推论）</text>
+
+    <!-- formula_003 (ratio 16.00 -> 608x38) -->
+    <rect x="48" y="166" width="666" height="50" fill="#EEF3FA" stroke="#CBD5E1" stroke-width="1"/>
+    <image href="../images/formula_003.png" x="77" y="172" width="608" height="38" preserveAspectRatio="xMidYMid meet"/>
+
+    <!-- Mini comparison grid -->
+    <line x1="36" y1="226" x2="726" y2="226" stroke="#16325C" stroke-width="1.5"/>
+    <rect x="37" y="227" width="144" height="28" fill="#E2E9F3"/>
+    <rect x="181" y="227" width="212" height="28" fill="#E2E9F3"/>
+    <rect x="393" y="227" width="332" height="28" fill="#E2E9F3"/>
+    <text x="109" y="246" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#16325C">检验维度</text>
+    <text x="287" y="246" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#16325C">M1：载荷—滑移型</text>
+    <text x="559" y="246" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#16325C">M2：干 LuGre 不可逆耗散型</text>
+
+    <line x1="36" y1="255" x2="726" y2="255" stroke="#16325C" stroke-width="1"/>
+    <text x="109" y="278" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#475569">稳态空间强度</text>
+    <text x="287" y="278" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#1E293B">κ · N</text>
+    <text x="559" y="278" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1E293B">正比于 N₀·μ(U)（随摩擦弱化而变）</text>
+
+    <line x1="36" y1="288" x2="726" y2="288" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="109" y="311" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#475569">5 vs 50 mm/s 比</text>
+    <text x="287" y="311" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#2E6DA4">理论值 ~ 1.0</text>
+    <text x="559" y="311" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#16325C">随 μ(U) 下降明显拉开（破简并主锚）</text>
+
+    <line x1="36" y1="320" x2="726" y2="320" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="109" y="342" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#475569">起笔与移相推论</text>
+    <text x="287" y="342" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#475569">随法向力瞬态同步起笔</text>
+    <text x="559" y="342" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1E293B">零初载 s² 爬坡（式 6）；注意移相退化见右</text>
+
+    <line x1="181" y1="226" x2="181" y2="354" stroke="#CBD5E1" stroke-width="1"/>
+    <line x1="393" y1="226" x2="393" y2="354" stroke="#CBD5E1" stroke-width="1"/>
+  </g>
+
+  <!-- Right Top: Eq 7 & Degeneracy Alert -->
+  <g id="p06-eq7-and-alert">
+    <rect x="744" y="130" width="500" height="122" fill="#EEF3FA" stroke="#16325C" stroke-width="2"/>
+    <rect x="744" y="130" width="500" height="26" fill="#2E6DA4"/>
+    <text x="756" y="148" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">EQ 7 · 共点正交弹簧稳滑力矩锁定律（v3 式 7）</text>
+    <!-- formula_004 (ratio 6.52 -> 346x53) -->
+    <image href="../images/formula_004.png" x="821" y="162" width="346" height="53" preserveAspectRatio="xMidYMid meet"/>
+    <text x="756" y="240" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#475569">注意：式 7 仅适用于无夹具力偶的稳滑，须与刚性锁止 E2 分开检验。</text>
+
+    <rect x="744" y="264" width="500" height="90" fill="#FDECEC" stroke="#C0392B" stroke-width="2"/>
+    <use data-icon="tabler-outline/eye" x="758" y="278" width="22" height="22" fill="#C0392B" stroke-width="2"/>
+    <text x="788" y="294" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#C0392B">重要自我修正：为什么移相判据变弱了？</text>
+    <text x="758" y="320" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">
+      <tspan x="758" dy="0">在 v4 归一化刷毛 A=1 下，恒速小幅谐波 N(t) 的式 10 全通移相</tspan>
+      <tspan x="758" dy="20">结构性归零；rational 也仅留 <tspan font-weight="bold" fill="#C0392B">-3.7° ~ -14.2°</tspan>。</tspan>
+    </text>
+  </g>
+
+  <!-- Bottom Evidence Figure: fig_p0_m1m2.png (ratio 2.60 -> 702x270) -->
+  <g id="p06-evidence-fig">
+    <rect x="36" y="368" width="1208" height="260" fill="#FFFFFF" stroke="#16325C" stroke-width="2"/>
+    <rect x="36" y="368" width="1208" height="26" fill="#16325C"/>
+    <use data-icon="tabler-outline/bulb" x="48" y="372" width="18" height="18" fill="#FFFFFF" stroke-width="2"/>
+    <text x="72" y="386" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">FIG · 同一轨迹下 M1 与 M2 合成虚线盲测对照（点距一致 2.370 mm，剖面差仅 3.53%–4.06%）</text>
+
+    <image href="../images/fig_p0_m1m2.png" x="52" y="400" width="585" height="225" preserveAspectRatio="xMidYMid meet"/>
+
+    <!-- Big Negative Result Metric Box on Right -->
+    <line x1="654" y1="394" x2="654" y2="628" stroke="#16325C" stroke-width="1.5"/>
+    <rect x="670" y="408" width="268" height="106" fill="#EEF3FA" stroke="#16325C" stroke-width="1.5"/>
+    <text x="686" y="432" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#475569">BLIND DASH SPACING</text>
+    <text x="686" y="478" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="38" font-weight="bold" fill="#16325C">2.370 mm</text>
+    <text x="686" y="502" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#475569">M1 与 M2 盲测检峰结果完全相同</text>
+
+    <rect x="954" y="408" width="272" height="106" fill="#FDECEC" stroke="#C0392B" stroke-width="1.5"/>
+    <text x="970" y="432" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#C0392B">PROFILE DIFFERENCE</text>
+    <text x="970" y="478" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="34" font-weight="bold" fill="#C0392B">3.53%–4.06%</text>
+    <text x="970" y="502" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#C0392B">低于实际相机噪声与基线误差</text>
+
+    <rect x="670" y="528" width="556" height="84" fill="#FFFFFF" stroke="#16325C" stroke-width="1.5"/>
+    <rect x="670" y="528" width="8" height="84" fill="#16325C"/>
+    <text x="692" y="554" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#16325C">对实验设计的决定性指导：</text>
+    <text x="692" y="580" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">
+      <tspan x="692" dy="0">放弃“拍一张虚线照片猜摩擦机制”的直觉做法；</tspan>
+      <tspan x="692" dy="22">改由锁止态 E2 恒载 <tspan font-weight="bold">5 vs 50 mm/s</tspan> 同步测力与 E6-B 沉积比完成裁决。</tspan>
+    </text>
+  </g>
+
+  <!-- Pending Theory Extension Slot -->
+  <g id="p06-pending-slot">
+    <rect x="36" y="640" width="1208" height="40" fill="#F8FAFC" stroke="#C0392B" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <text x="52" y="665" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#C0392B">PENDING S-05</text>
+    <text x="158" y="665" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#475569">[待填：若阶段 B 实测揭示静置老化 μₛ(t)、记忆偏离或回划抹粉效应，补入修正状态方程、重推能量恒等式与无量纲控制参数组]</text>
+  </g>
+
+  <!-- Footer -->
+  <g id="p06-footer">
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#16325C" stroke-width="1"/>
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#64748B">粉笔虚线（Chalk Trick）最终汇报初版 · develop @ 96d2d3e</text>
+    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#64748B">来源：v3 推导式 6/7/10 · V4-P0 能量收支与接触摩擦审计(2026-12-15)</text>
+  </g>
+</svg>

@@ -1,0 +1,158 @@
+{
+  "providers": [
+    "codecogs",
+    "quicklatex",
+    "mathpad",
+    "wikimedia"
+  ],
+  "items": [
+    {
+      "id": "formula_001",
+      "latex": "P_{\\mathrm{fric}} - \\dot{E}_s = P_{\\mathrm{irr,slip}} + P_{\\mathrm{act,leak}} + P_{\\mathrm{air,relax}} + P_{\\mathrm{load,coupling}}",
+      "display": "block",
+      "color": "#16325C",
+      "background": "#FFFFFF",
+      "transparent": true,
+      "dpi": 300,
+      "filename": "formula_001.png",
+      "file": "images/formula_001.png",
+      "providers": [
+        "codecogs",
+        "quicklatex",
+        "mathpad",
+        "wikimedia"
+      ],
+      "transparent_tolerance": 12,
+      "provider": "codecogs",
+      "pixel_width": 1292,
+      "pixel_height": 82,
+      "ratio": 15.7561,
+      "status": "Rendered"
+    },
+    {
+      "id": "formula_002",
+      "latex": "E_s = \\sum_i \\frac{1}{2} N_i \\ell_b s_i^2, \\quad P_{\\mathrm{load,coupling}} = -\\sum_i \\frac{1}{2} \\ell_b s_i^2 \\dot{N}_i",
+      "display": "block",
+      "color": "#16325C",
+      "background": "#FFFFFF",
+      "transparent": true,
+      "dpi": 300,
+      "filename": "formula_002.png",
+      "file": "images/formula_002.png",
+      "providers": [
+        "codecogs",
+        "quicklatex",
+        "mathpad",
+        "wikimedia"
+      ],
+      "transparent_tolerance": 12,
+      "provider": "codecogs",
+      "pixel_width": 1208,
+      "pixel_height": 155,
+      "ratio": 7.7935,
+      "status": "Rendered"
+    },
+    {
+      "id": "formula_003",
+      "latex": "\\mathrm{M1:}\\; \\dot{m}_d = \\kappa N |v| \\qquad \\mathrm{vs.} \\qquad \\mathrm{M2:}\\; \\dot{m}_d = \\beta P_{\\mathrm{irr}}",
+      "display": "block",
+      "color": "#16325C",
+      "background": "#FFFFFF",
+      "transparent": true,
+      "dpi": 300,
+      "filename": "formula_003.png",
+      "file": "images/formula_003.png",
+      "providers": [
+        "codecogs",
+        "quicklatex",
+        "mathpad",
+        "wikimedia"
+      ],
+      "transparent_tolerance": 12,
+      "provider": "codecogs",
+      "pixel_width": 1104,
+      "pixel_height": 69,
+      "ratio": 16.0,
+      "status": "Rendered"
+    },
+    {
+      "id": "formula_004",
+      "latex": "I_0 = \\beta N_0 \\mu(U) = \\beta \\left(N_0 - \\frac{b}{L}mg\\right)\\tan\\theta_0",
+      "display": "block",
+      "color": "#16325C",
+      "background": "#FFFFFF",
+      "transparent": true,
+      "dpi": 300,
+      "filename": "formula_004.png",
+      "file": "images/formula_004.png",
+      "providers": [
+        "codecogs",
+        "quicklatex",
+        "mathpad",
+        "wikimedia"
+      ],
+      "transparent_tolerance": 12,
+      "provider": "codecogs",
+      "pixel_width": 965,
+      "pixel_height": 148,
+      "ratio": 6.5203,
+      "status": "Rendered"
+    },
+    {
+      "id": "formula_005",
+      "latex": "\\lambda = U \\cdot T_{\\mathrm{osc}}, \\qquad \\mathcal{R}_{5/50} = \\frac{I(5\\,\\mathrm{mm/s})}{I(50\\,\\mathrm{mm/s})}",
+      "display": "block",
+      "color": "#16325C",
+      "background": "#FFFFFF",
+      "transparent": true,
+      "dpi": 300,
+      "filename": "formula_005.png",
+      "file": "images/formula_005.png",
+      "providers": [
+        "codecogs",
+        "quicklatex",
+        "mathpad",
+        "wikimedia"
+      ],
+      "transparent_tolerance": 12,
+      "provider": "codecogs",
+      "pixel_width": 922,
+      "pixel_height": 146,
+      "ratio": 6.3151,
+      "status": "Rendered"
+    },
+    {
+      "id": "formula_006",
+      "latex": "\\mathrm{SVD\\;Nullspace:}\\; \\beta \\cdot G_{\\mathrm{cam}}, \\quad \\ell_{\\mathrm{slip}} / \\sigma_{\\mathrm{opt}}",
+      "display": "block",
+      "color": "#C0392B",
+      "background": "#FFFFFF",
+      "transparent": true,
+      "dpi": 300,
+      "filename": "formula_006.png",
+      "file": "images/formula_006.png",
+      "providers": [
+        "codecogs",
+        "quicklatex",
+        "mathpad",
+        "wikimedia"
+      ],
+      "transparent_tolerance": 12,
+      "provider": "codecogs",
+      "pixel_width": 905,
+      "pixel_height": 71,
+      "ratio": 12.7465,
+      "status": "Rendered"
+    }
+  ],
+  "renderer": {
+    "providers": [
+      "codecogs",
+      "quicklatex",
+      "mathpad",
+      "wikimedia"
+    ],
+    "default_dpi": 300,
+    "output_dir": "images"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "lang": "zh",
+  "recommend": {
+    "canvas": "ppt169",
+    "mode": "academic",
+    "visual_style": "academic-defense",
+    "icons": "tabler-outline",
+    "image_usage": "provided",
+    "formula_policy": "mixed",
+    "generation_mode": "continuous"
+  },
+  "page_count": {
+    "value": "18-20"
+  },
+  "audience": {
+    "value": "IYPT/CUPT 评委专家、物理竞赛指导教师与课题组评审（学术答辩，严格区分已验证结果与待补实验留空）"
+  },
+  "color": {
+    "selected": 0,
+    "candidates": [
+      {
+        "name": "学术深蓝 · 答辩标准",
+        "name_zh": "学术深蓝 · 答辩标准",
+        "name_en": "Academic Navy Defense",
+        "note": "白底深海蓝主结构 + 浅蓝灰信息面板 + 克制朱红单点警示，最契合学术答辩与多图谱混排。",
+        "note_zh": "白底深海蓝主结构 + 浅蓝灰信息面板 + 克制朱红单点警示，最契合学术答辩与多图谱混排。",
+        "note_en": "White field with deep navy chrome, soft blue-tinted panels, and restrained crimson highlights for alerts.",
+        "palette": {
+          "background": "#FFFFFF",
+          "secondary_bg": "#EEF3FA",
+          "primary": "#16325C",
+          "accent": "#C0392B",
+          "secondary_accent": "#2E6DA4",
+          "body_text": "#1E293B"
+        }
+      },
+      {
+        "name": "石墨青绿 · 期刊极简",
+        "name_zh": "石墨青绿 · 期刊极简",
+        "name_en": "Academic Graphite & Teal",
+        "note": "中性石墨灰骨架 + 深青绿主强调 + 暖琥珀待补提示，视觉极度克制，突出仿真图与工程图本身。",
+        "note_zh": "中性石墨灰骨架 + 深青绿主强调 + 暖琥珀待补提示，视觉极度克制，突出仿真图与工程图本身。",
+        "note_en": "Neutral graphite frame with physics teal accents and warm amber tags for pending experimental slots.",
+        "palette": {
+          "background": "#FFFFFF",
+          "secondary_bg": "#F3F5F7",
+          "primary": "#1F2937",
+          "accent": "#0F766E",
+          "secondary_accent": "#B45309",
+          "body_text": "#111827"
+        }
+      },
+      {
+        "name": "牛津藏青 · 琥珀高光",
+        "name_zh": "牛津藏青 · 琥珀高光",
+        "name_en": "Oxford Navy & Amber",
+        "note": "稳重牛津深蓝主色 + 暖琥珀数据高光，对黑板粉笔摄影与明亮图表均友好。",
+        "note_zh": "稳重牛津深蓝主色 + 暖琥珀数据高光，对黑板粉笔摄影与明亮图表均友好。",
+        "note_en": "Classic Oxford navy structure paired with warm amber data highlights, balanced for dark board photos and light plots.",
+        "palette": {
+          "background": "#FBFBFD",
+          "secondary_bg": "#EFF3F8",
+          "primary": "#1E3A5F",
+          "accent": "#D97706",
+          "secondary_accent": "#3B82F6",
+          "body_text": "#1E2430"
+        }
+      }
+    ]
+  },
+  "typography": {
+    "selected": 0,
+    "candidates": [
+      {
+        "name": "无衬线投影清晰组合（推荐 · 同族字重对比）",
+        "name_zh": "无衬线投影清晰组合（推荐 · 同族字重对比）",
+        "name_en": "Clean Projector Sans (Recommended · Concord)",
+        "note": "全套 PPT 预装安全字体，投影仪远距清晰、中文与数据表格混排稳健（代码/参数另配 Consolas）。",
+        "note_zh": "全套 PPT 预装安全字体，投影仪远距清晰、中文与数据表格混排稳健（代码/参数另配 Consolas）。",
+        "note_en": "PPT-safe pre-installed sans for sharp projector legibility and clean tabular data (Consolas for code/params).",
+        "heading": {
+          "cjk": "Microsoft YaHei",
+          "latin": "Arial",
+          "css": "Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "sample_cjk": "粉笔虚线非线性动力学与实验装置",
+          "sample_latin": "Chalk Trick: 4-DOF Dynamics"
+        },
+        "body": {
+          "cjk": "Microsoft YaHei",
+          "latin": "Arial",
+          "css": "Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "sample_cjk": "名义周期 4.737 ms，跨求解器相对差 8.82×10⁻⁸",
+          "sample_latin": "Period 4.737 ms, rel. diff 8.82e-8"
+        },
+        "body_size": 18
+      },
+      {
+        "name": "衬线标题 × 无衬线正文（学术期刊对比）",
+        "name_zh": "衬线标题 × 无衬线正文（学术期刊对比）",
+        "name_en": "Editorial Serif Heading × Clean Sans Body (Contrast)",
+        "note": "Georgia + 宋体标题增强学术论文出版质感，微软雅黑 + Arial 正文保证密集图表面板可读性。",
+        "note_zh": "Georgia + 宋体标题增强学术论文出版质感，微软雅黑 + Arial 正文保证密集图表面板可读性。",
+        "note_en": "Georgia + SimSun headings for scholarly gravitas paired with crisp sans body for dense evidence panels.",
+        "heading": {
+          "cjk": "SimSun",
+          "latin": "Georgia",
+          "css": "Georgia, SimSun, serif",
+          "sample_cjk": "粉笔虚线非线性动力学与实验装置",
+          "sample_latin": "Chalk Trick: 4-DOF Dynamics"
+        },
+        "body": {
+          "cjk": "Microsoft YaHei",
+          "latin": "Arial",
+          "css": "Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+          "sample_cjk": "名义周期 4.737 ms，跨求解器相对差 8.82×10⁻⁸",
+          "sample_latin": "Period 4.737 ms, rel. diff 8.82e-8"
+        },
+        "body_size": 18
+      }
+    ]
+  },
+  "image_strategy": {
+    "selected": 0,
+    "candidates": [
+      {
+        "name": "方案 A · 瑞士极简机理图",
+        "name_zh": "方案 A · 瑞士极简机理图",
+        "name_en": "Plan A · Minimalist Swiss",
+        "rendering": "minimalist-swiss",
+        "palette": "cool-corporate",
+        "visual": "极简几何网格、平涂色块、无阴影无渐变",
+        "visual_zh": "极简几何网格、平涂色块、无阴影无渐变",
+        "visual_en": "Swiss-grid flat geometry, crisp lines, zero gradients or shadows",
+        "color": "浅底 #EEF3FA (65%) + 深海蓝 #16325C 主体 (28%) + 朱红 #C0392B 关键点 (<7%)",
+        "color_zh": "浅底 #EEF3FA (65%) + 深海蓝 #16325C 主体 (28%) + 朱红 #C0392B 关键点 (<7%)",
+        "color_en": "Light field #EEF3FA (65%) + deep navy #16325C (28%) + crimson #C0392B (<7%)",
+        "mood": "冷静、精密、学术克制；如 Nature/APS 学术综述图解",
+        "mood_zh": "冷静、精密、学术克制；如 Nature/APS 学术综述图解",
+        "mood_en": "Restrained, precise, scholarly; like a Nature/APS review schematic"
+      },
+      {
+        "name": "方案 B · 工程蓝图示意",
+        "name_zh": "方案 B · 工程蓝图示意",
+        "name_en": "Plan B · Engineering Blueprint",
+        "rendering": "blueprint",
+        "palette": "cool-corporate",
+        "visual": "精细技术线稿、等距机械结构、尺寸标注感",
+        "visual_zh": "精细技术线稿、等距机械结构、尺寸标注感",
+        "visual_en": "Technical schematic linework, isometric mechanical structure, crisp callouts",
+        "color": "深蓝/浅灰底 (60%) + 主蓝 #16325C / #2E6DA4 线框 (30%) + 朱红 #C0392B 标注 (10%)",
+        "color_zh": "深蓝/浅灰底 (60%) + 主蓝 #16325C / #2E6DA4 线框 (30%) + 朱红 #C0392B 标注 (10%)",
+        "color_en": "Blueprint field (60%) + navy/steel linework #16325C/#2E6DA4 (30%) + crimson callout (10%)",
+        "mood": "硬核工程感；如物理实验仪器设计蓝图",
+        "mood_zh": "硬核工程感；如物理实验仪器设计蓝图",
+        "mood_en": "Rigorous engineering precision; like a lab apparatus design sheet"
+      },
+      {
+        "name": "方案 C · 期刊专题插图",
+        "name_zh": "方案 C · 期刊专题插图",
+        "name_en": "Plan C · Editorial Scientific",
+        "rendering": "editorial",
+        "palette": "editorial-classic",
+        "visual": "杂志级分栏信息图、细微纸感、清晰视觉引导",
+        "visual_zh": "杂志级分栏信息图、细微纸感、清晰视觉引导",
+        "visual_en": "Magazine infographic layout, subtle texture, structured visual hierarchy",
+        "color": "白底 #FFFFFF (60%) + 深海蓝 #16325C 主块 (30%) + 朱红 #C0392B 导引线 (10%)",
+        "color_zh": "白底 #FFFFFF (60%) + 深海蓝 #16325C 主块 (30%) + 朱红 #C0392B 导引线 (10%)",
+        "color_en": "White field #FFFFFF (60%) + navy #16325C (30%) + crimson rule #C0392B (10%)",
+        "mood": "叙事感与学术深度并重；如 Physics Today 专题封面",
+        "mood_zh": "叙事感与学术深度并重；如 Physics Today 专题封面",
+        "mood_en": "Analytical editorial depth; like a Physics Today feature spread"
+      }
+    ]
+  },
+  "refine_spec": {
+    "value": false
+  }
+}

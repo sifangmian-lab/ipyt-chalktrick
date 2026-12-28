@@ -1,0 +1,43 @@
+{
+  "canvas": "ppt169",
+  "page_count": "18-20",
+  "audience": "IYPT/CUPT 评委专家、物理竞赛指导教师与课题组评审（学术答辩，严格区分已验证结果与待补实验留空）",
+  "mode": "严谨学术，并生动展示研究过程",
+  "visual_style": "brutalist",
+  "color": {
+    "name": "学术深蓝 · 答辩标准",
+    "palette": {
+      "background": "#FFFFFF",
+      "secondary_bg": "#EEF3FA",
+      "primary": "#16325C",
+      "accent": "#C0392B",
+      "secondary_accent": "#2E6DA4",
+      "body_text": "#1E293B"
+    }
+  },
+  "icons": "tabler-outline",
+  "typography": {
+    "name": "无衬线投影清晰组合（推荐 · 同族字重对比）",
+    "heading": {
+      "cjk": "Microsoft YaHei",
+      "css": "Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+      "latin": "Arial",
+      "sample_cjk": "粉笔虚线非线性动力学与实验装置",
+      "sample_latin": "Chalk Trick: 4-DOF Dynamics"
+    },
+    "body": {
+      "cjk": "Microsoft YaHei",
+      "css": "Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+      "latin": "Arial",
+      "sample_cjk": "名义周期 4.737 ms，跨求解器相对差 8.82×10⁻⁸",
+      "sample_latin": "Period 4.737 ms, rel. diff 8.82e-8"
+    },
+    "body_size": "18"
+  },
+  "formula_policy": "mixed",
+  "image_usage": "provided",
+  "generation_mode": "continuous",
+  "refine_spec": false,
+  "status": "confirmed",
+  "confirmed_at": "2026-12-28T23:22:44"
+}

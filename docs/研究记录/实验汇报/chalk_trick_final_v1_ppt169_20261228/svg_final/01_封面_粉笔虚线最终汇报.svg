@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  
+  <g id="bg-canvas">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="0" width="1280" height="8" fill="#16325C" />
+    <rect x="0" y="712" width="1280" height="8" fill="#16325C" />
+    <line x1="816" y1="36" x2="816" y2="684" stroke="#16325C" stroke-width="3" />
+    <line x1="36" y1="78" x2="1244" y2="78" stroke="#16325C" stroke-width="2" />
+  </g>
+
+  
+  <g id="cover-header">
+    <rect x="36" y="34" width="184" height="32" fill="#16325C" />
+    <text x="48" y="55" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">IYPT / CHALK TRICK</text>
+    <text x="234" y="55" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#16325C">最终汇报初版 · 学术答辩稿</text>
+    <rect x="836" y="34" width="150" height="32" fill="#EEF3FA" stroke="#16325C" stroke-width="1.5" />
+    <text x="911" y="55" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#16325C">2026-12-28</text>
+    <rect x="996" y="34" width="176" height="32" fill="#EEF3FA" stroke="#16325C" stroke-width="1.5" />
+    <text x="1084" y="55" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#16325C">develop @ 96d2d3e</text>
+    <rect x="1182" y="34" width="62" height="32" fill="#C0392B" />
+    <text x="1213" y="55" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#FFFFFF">V1.0</text>
+  </g>
+
+  
+  <g id="cover-hero">
+    <rect x="36" y="102" width="128" height="26" fill="#C0392B" />
+    <text x="100" y="120" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">PHYSICS REPORT</text>
+    <text x="178" y="120" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#475569">物理机制 · 数值审计 · 受控实验方案</text>
+
+    <text font-weight="bold" font-size="56" fill="#16325C" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="36" y="206">粉笔虚线现象</text><text font-weight="bold" font-size="56" fill="#16325C" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="36" y="280">从四代建模到</text><text font-weight="bold" font-size="56" fill="#16325C" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="36" y="354">受控实验蓝图</text><line x1="36" y1="392" x2="778" y2="392" stroke="#16325C" stroke-width="2" />
+    <rect x="36" y="408" width="96" height="10" fill="#16325C" />
+    <rect x="160" y="408" width="64" height="10" fill="#16325C" />
+    <rect x="252" y="408" width="96" height="10" fill="#16325C" />
+    <rect x="376" y="408" width="32" height="10" fill="#C0392B" />
+    <rect x="436" y="408" width="96" height="10" fill="#16325C" />
+    <rect x="560" y="408" width="64" height="10" fill="#2E6DA4" />
+    <rect x="652" y="408" width="96" height="10" fill="#16325C" />
+    <text x="778" y="418" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#64748B">λ</text>
+
+    <text font-weight="bold" font-size="20" fill="#1E293B" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="36" y="460">不止解释“为什么断续”，更坦诚记录</text><text font-weight="bold" font-size="20" fill="#1E293B" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="36" y="492"><tspan>每一次推翻假设、审计纠偏与 <tspan fill="#C0392B">0.75 g 红线反转</tspan>。</tspan>
+    </text><rect x="36" y="534" width="748" height="148" fill="#EEF3FA" stroke="#16325C" stroke-width="2" />
+    <rect x="36" y="534" width="8" height="148" fill="#16325C" />
+    <text x="60" y="562" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#16325C">RIGOR STATEMENT · 汇报四条底线（承接 12-14 评审闭环）</text>
+    <text font-size="14" fill="#1E293B" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="60" y="592">1. 跨求解器一致（8.82×10⁻⁸）属代码实现验证，绝不冒充实物预测精度。</text><text font-size="14" fill="#1E293B" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="60" y="616">2. 正式撤除未证实的“亚临界 Hopf 分岔”，改述为双稳共存与有限扰动起振。</text><text font-size="14" fill="#1E293B" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="60" y="640">3. S0 消融比例依赖顺序差分路径，不表述为独立因果贡献率。</text><text font-size="14" fill="#1E293B" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="60" y="664">4. 严格区分早期探索初测与受控同步实验；未执行实验与计算一律留空待填。</text></g>
+
+  
+  <g id="cover-status-legend">
+    <rect x="836" y="102" width="408" height="132" fill="#FFFFFF" stroke="#16325C" stroke-width="2" />
+    <rect x="836" y="102" width="408" height="30" fill="#16325C" />
+    <text x="850" y="122" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#FFFFFF">STATUS LEGEND · 证据状态标识</text>
+
+    <rect x="850" y="146" width="84" height="24" fill="#15803D" />
+    <text x="892" y="163" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">已完成</text>
+    <text x="946" y="163" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">可追溯代码/仿真/审计支撑</text>
+
+    <rect x="850" y="176" width="84" height="24" fill="#2E6DA4" />
+    <text x="892" y="193" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">探索初测</text>
+    <text x="946" y="193" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">早期无同步记录，仅供参考</text>
+
+    <rect x="850" y="206" width="84" height="22" fill="#C0392B" />
+    <text x="892" y="221" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">待补实验</text>
+    <text x="946" y="221" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">虚线槽严格留空，严禁编造</text>
+  </g>
+
+  <g id="cover-agenda">
+    <rect x="836" y="252" width="408" height="366" fill="#FFFFFF" stroke="#16325C" stroke-width="2" />
+    <rect x="836" y="252" width="408" height="32" fill="#E2E9F3" />
+    <line x1="836" y1="284" x2="1244" y2="284" stroke="#16325C" stroke-width="1.5" />
+    
+  <g transform="translate(848.0, 259.0) scale(0.75)" fill="none" stroke="#16325C" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+    <path d="M12 7v5l3 3" />
+  </g>
+    <text x="872" y="273" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#16325C">12 MIN AGENDA · 20 SLIDES</text>
+
+    <line x1="836" y1="322" x2="1244" y2="322" stroke="#CBD5E1" stroke-width="1" />
+    <text x="850" y="308" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#16325C">01</text>
+    <text x="880" y="308" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">题目、文献张力与探索观测</text>
+    <text x="1230" y="308" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#475569">P02–03 · 1.5m</text>
+
+    <line x1="836" y1="360" x2="1244" y2="360" stroke="#CBD5E1" stroke-width="1" />
+    <text x="850" y="346" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#16325C">02</text>
+    <text x="880" y="346" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">理论建模：v1→v4 与能量闭合</text>
+    <text x="1230" y="346" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#475569">P04–06 · 2.5m</text>
+
+    <line x1="836" y1="398" x2="1244" y2="398" stroke="#CBD5E1" stroke-width="1" />
+    <text x="850" y="384" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#16325C">03</text>
+    <text x="880" y="384" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">数值审计与 0.75 g 路线反转</text>
+    <text x="1230" y="384" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#475569">P07–10 · 2.5m</text>
+
+    <line x1="836" y1="436" x2="1244" y2="436" stroke="#CBD5E1" stroke-width="1" />
+    <text x="850" y="422" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#16325C">04</text>
+    <text x="880" y="422" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">装置工程、采集排雷与盲测管线</text>
+    <text x="1230" y="422" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#475569">P11–13 · 1.5m</text>
+
+    <rect x="837" y="437" width="406" height="37" fill="#FDECEC" />
+    <line x1="836" y1="474" x2="1244" y2="474" stroke="#CBD5E1" stroke-width="1" />
+    <text x="850" y="460" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#C0392B">05</text>
+    <text x="880" y="460" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#C0392B">基础标定与 M1/M2 判别 [待填]</text>
+    <text x="1230" y="460" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C0392B">P14 · 1.0m</text>
+
+    <rect x="837" y="475" width="406" height="37" fill="#FDECEC" />
+    <line x1="836" y1="512" x2="1244" y2="512" stroke="#CBD5E1" stroke-width="1" />
+    <text x="850" y="498" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#C0392B">06</text>
+    <text x="880" y="498" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#C0392B">受控虚线、相图与留出 [待填]</text>
+    <text x="1230" y="498" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C0392B">P15–16 · 2.0m</text>
+
+    <rect x="837" y="513" width="406" height="37" fill="#FDECEC" />
+    <line x1="836" y1="550" x2="1244" y2="550" stroke="#CBD5E1" stroke-width="1" />
+    <text x="850" y="536" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#C0392B">07</text>
+    <text x="880" y="536" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#C0392B">普遍性拓展与痕迹盲反演 [待填]</text>
+    <text x="1230" y="536" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C0392B">P17 · 0.5m</text>
+
+    <line x1="836" y1="584" x2="1244" y2="584" stroke="#CBD5E1" stroke-width="1" />
+    <text x="850" y="572" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#16325C">08</text>
+    <text x="880" y="572" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">不确定度、结论边界与文献</text>
+    <text x="1230" y="572" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#475569">P18 · 0.5m</text>
+
+    <text x="850" y="606" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#16325C">09–10  Q&amp;A 预案与待补任务清单</text>
+    <text x="1230" y="606" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#475569">P19–20</text>
+  </g>
+
+  <g id="cover-footer">
+    <rect x="836" y="636" width="408" height="46" fill="#16325C" />
+    <text x="1040" y="664" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">IYPT / CUPT 评委 · 指导教师 · 课题组评审初版</text>
+  </g>
+</svg>
