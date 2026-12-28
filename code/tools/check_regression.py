@@ -849,6 +849,116 @@ def test_cad_v4r4_budget_100rmb_package():
     )
 
 
+def test_cad_v4r4_plan_b_turnkey_pack():
+    import zipfile as _zf
+    import pymupdf
+
+    pdir = ROOT / "assets" / "实验装置" / "chalk-apparatus-v4r4" / "plan_b"
+    guide_md = ROOT / "docs" / "实验指导" / "chalk-apparatus-v4r4_PlanB完整发厂与个人实操手册_2026-12-28.md"
+    dyn_p = pdir / "plan_b_dynamics_crosscheck.json"
+    bom_p = pdir / "BOM_PlanB_采购与发厂总表.csv"
+    dxf_p = pdir / "PlanB_S06片簧排版总图_SUS301EH全硬0p15MM_6片.dxf"
+    tpl_pdf = pdir / "PlanB_直条裁剪与S06来料1比1检验纸模_A4实际大小.pdf"
+    pdf_s06 = pdir / "S06加工工艺与验收说明单_可打印版.pdf"
+    pdf_sla = pdir / "SLA下单参数与验收卡_可打印版.pdf"
+    pdf_fdm = pdir / "FDM分盘打印与14热熔螺母验收卡_可打印版.pdf"
+    png1 = pdir / "views_plan_b_01_diy_cut_and_inspect.png"
+    png2 = pdir / "views_plan_b_02_workflow_and_packages.png"
+    files_ok = all(
+        p.is_file() and p.stat().st_size > 0
+        for p in (guide_md, dyn_p, bom_p, dxf_p, tpl_pdf, pdf_s06, pdf_sla, pdf_fdm, png1, png2)
+    )
+
+    pdfs_ok = True
+    tpl_dim = "missing"
+    for pp, check_exact in ((tpl_pdf, True), (pdf_s06, False), (pdf_sla, False), (pdf_fdm, False)):
+        if not pp.is_file():
+            pdfs_ok = False
+            break
+        doc = pymupdf.open(pp)
+        w_mm = doc[0].rect.width * 25.4 / 72.0
+        h_mm = doc[0].rect.height * 25.4 / 72.0
+        if doc.page_count != 1 or (check_exact and (abs(w_mm - 297.0) > 1.0 or abs(h_mm - 210.0) > 1.0)):
+            pdfs_ok = False
+        if check_exact:
+            tpl_dim = f"{w_mm:.1f}x{h_mm:.1f}mm({doc.page_count}p)"
+        doc.close()
+
+    dxf_ok = False
+    if dxf_p.is_file():
+        raw_b = dxf_p.read_bytes()
+        crlf_n = raw_b.count(b"\r\n")
+        if crlf_n > 0 and raw_b.count(b"\n") == crlf_n and raw_b.count(b"\r") == crlf_n:
+            lines = raw_b.decode("gbk").splitlines()
+            if "$INSUNITS" not in lines and "AC1009" in lines and "ANSI_936" in lines:
+                n_fr = n_pt = n_hl = 0
+                for idx in range(0, len(lines) - 3, 2):
+                    if lines[idx] == "0" and lines[idx + 1] == "POLYLINE" and lines[idx + 2] == "8":
+                        if lines[idx + 3] == "SHEET_FRAME":
+                            n_fr += 1
+                        elif lines[idx + 3] == "CUT_OUTER":
+                            n_pt += 1
+                    elif lines[idx] == "0" and lines[idx + 1] == "CIRCLE" and lines[idx + 2] == "8" and lines[idx + 3] == "CUT_HOLES":
+                        n_hl += 1
+                dxf_ok = (n_fr, n_pt, n_hl) == (1, 6, 12)
+
+    zip_specs = [
+        ("01_直发快走丝微激光厂_仅S06片簧6片.zip", 5),
+        ("02_直发嘉立创SLA_仅P04A_P04B_P04C共4件.zip", 8),
+        ("03_FDM自打或代打_PETG_11种36件.zip", 13),
+    ]
+    zips_ok = True
+    for zn, exp_cnt in zip_specs:
+        zp = pdir / zn
+        if not zp.is_file():
+            zips_ok = False
+            break
+        with _zf.ZipFile(zp, "r") as zf_in:
+            infos = [i for i in zf_in.infolist() if not i.is_dir()]
+            if zf_in.testzip() is not None or len(infos) != exp_cnt or any(i.file_size <= 0 for i in infos):
+                zips_ok = False
+                break
+
+    dyn = json.loads(dyn_p.read_text(encoding="utf-8"))
+    core_ids = {"PlanB_12mm_G2a_m5deg", "PlanB_12mm_Cyl7mm_m22p5deg", "PlanB_12p7mm_Feeler_G2a_m5deg"}
+    boundary_ids = {"PlanB_12mm_G2a_m10deg"}
+    core_rows = [c for c in dyn["cases"] if c["case_id"] in core_ids]
+    bnd_rows = [c for c in dyn["cases"] if c["case_id"] in boundary_ids]
+    dyn_ok = (
+        bool(dyn["passed"])
+        and bool(dyn.get("boundary_note"))
+        and len(core_rows) == 3
+        and len(bnd_rows) == 1
+        and all(
+            c["status"] == 2
+            and c["visible_blank"]
+            and c["pitch_rel_err"] is not None
+            and c["pitch_rel_err"] < 0.05
+            and c["mech_closure_rel_err"] < 1e-4
+            and c["iface_closure_rel_err"] < 1e-4
+            and (not c["is_g2a"] or c["blank_fraction_5pct"] > 0.50)
+            for c in core_rows
+        )
+        and all(
+            c["status"] in (2, 3)
+            and c["visible_blank"]
+            and c["blank_fraction_5pct"] > 0.50
+            and c["pitch_rel_err"] is not None
+            and c["pitch_rel_err"] < 0.05
+            and c["mech_closure_rel_err"] < 1e-4
+            and c["iface_closure_rel_err"] < 1e-4
+            for c in bnd_rows
+        )
+    )
+    c0 = next(c for c in core_rows if c["case_id"] == "PlanB_12mm_G2a_m5deg")
+    cb = bnd_rows[0]
+    check(
+        "CAD v4r4 Plan B 完整直发包 (S06严格R12/3直发ZIP/4份单页PDF含1:1纸模/3核心status=2+-10°边界说明)",
+        files_ok and pdfs_ok and dxf_ok and zips_ok and dyn_ok,
+        f"tpl={tpl_dim}, m5={c0['blind_pitch_mm']}mm(err={c0['pitch_rel_err']},b5={c0['blank_fraction_5pct']}), m10_CV={cb['period_cv']}, dxf={dxf_ok}, zips={zips_ok}",
+    )
+
+
 if __name__ == "__main__":
     print("=" * 68)
     print("回归测试：v1 / v2 / v3 / v4 基准、P0/P1/P2/CAD-v4 专项审计与 I(ξ) 后处理")
@@ -867,6 +977,7 @@ if __name__ == "__main__":
     test_cad_v4r3_heatset_audit()
     test_cad_v4r4_vendor_ready_audit()
     test_cad_v4r4_budget_100rmb_package()
+    test_cad_v4r4_plan_b_turnkey_pack()
     print("-" * 68)
     if FAIL:
         print(f"结果：{len(FAIL)} 项失败 -> {FAIL}")

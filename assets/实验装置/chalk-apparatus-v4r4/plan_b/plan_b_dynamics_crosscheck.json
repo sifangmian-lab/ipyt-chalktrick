@@ -1,0 +1,168 @@
+{
+  "model_basis": "chalk-apparatus-v4r4 Plan B (zero CAD edit, S06 wire-EDM + 12mm X/Y punchless strips + FDM/SLA)",
+  "solver_settings": {
+    "horizon_s": 0.6,
+    "settled_from_s": 0.35,
+    "max_step_s": 8e-06,
+    "rtol": 1e-07
+  },
+  "component_masses_g": {
+    "P01_PETG_solid": 50.55,
+    "P02_PETG_80pct": 33.68,
+    "P03_PETG_80pct": 21.37,
+    "P04A_SLA": 10.31,
+    "P04B_SLA": 4.91,
+    "P04C_SLA": 1.38,
+    "P04D_SLA": 2.12,
+    "P05_with_2xM3_washer": 0.86,
+    "P06_with_1xM3_washer": 0.33,
+    "X_strip_68x12x0p15_half_g": 0.967,
+    "Y_strip_70x12x0p50_half_g": 3.318,
+    "S06_blade_half_g": 0.4733,
+    "clamp_total_with_hw_g": 27.09
+  },
+  "generalized_mass": {
+    "stage_mass_x_kg": 0.06378,
+    "stage_mass_y_kg": 0.11553,
+    "clamp_inertia_G2a_kg_m2": 6.9e-06,
+    "clamp_inertia_7mm_kg_m2": 6.918e-06,
+    "gravity_sag_mm": {
+      "width_12p0mm": 0.2663,
+      "width_12p7mm_feeler": 0.2516
+    },
+    "preload_0p35N_displacement_mm": {
+      "width_12p0mm": 0.074,
+      "width_12p7mm_feeler": 0.0699
+    },
+    "suspended_resonance_hz": {
+      "suspended_total_mass_g": 185.33,
+      "with_10N_beam_k50kNm": 82.67,
+      "with_P10B_PETG_bypass": 273.7
+    }
+  },
+  "stiffness": {
+    "PlanB_12mm": {
+      "kx_n_m": 144.287,
+      "ky_n_m": 4728.0,
+      "kt_n_m_rad": 0.055391
+    },
+    "PlanB_12p7mm_feeler": {
+      "kx_n_m": 152.704,
+      "ky_n_m": 5003.8,
+      "kt_n_m_rad": 0.055391
+    },
+    "S06_comsol_ref": {
+      "target": 0.0554,
+      "K_fine": 0.055391,
+      "error_pct": -0.0164,
+      "peak_MPa_6deg": 121.782
+    }
+  },
+  "stress_and_safety_vs_1150MPa": {
+    "X_0p15x12_at_3p5mm_MPa": 134.7,
+    "X_safety_factor": 8.54,
+    "Y_0p50x12_at_2p0mm_MPa": 236.4,
+    "Y_0p50x12_at_2p5mm_lim_MPa": 295.5,
+    "Y_safety_factor_at_2p0mm": 4.86,
+    "Y_safety_factor_at_2p5mm": 3.89,
+    "Y_force_at_2p0mm_N": 9.46,
+    "S06_comsol_6deg_MPa": 121.8,
+    "S06_safety_factor_at_6deg": 9.44,
+    "S06_analytical_8p8deg_MPa": 302.6,
+    "S06_safety_factor_at_8p8deg": 3.8
+  },
+  "cases": [
+    {
+      "case_id": "PlanB_12mm_G2a_m5deg",
+      "description": "Plan B 主推（12×0.15 X + 12×0.50 Y 免孔直条 + S06 快走丝）· G2a @ -5°",
+      "is_g2a": true,
+      "kx_n_m": 144.287,
+      "ky_n_m": 4728.0,
+      "kt_n_m_rad": 0.055391,
+      "status": 2,
+      "cycles": 15,
+      "period_ms": 15.7432,
+      "period_cv": 0.0415,
+      "max_gap_um": 112.17,
+      "max_normal_n": 3.766,
+      "expected_ut_mm": 2.204,
+      "blind_pitch_mm": 2.175,
+      "acf_pitch_mm": 2.2154,
+      "pitch_rel_err": 0.0132,
+      "blank_fraction_5pct": 0.831,
+      "visible_blank": true,
+      "mech_closure_rel_err": 1.449e-07,
+      "iface_closure_rel_err": 3.265e-06
+    },
+    {
+      "case_id": "PlanB_12mm_G2a_m10deg",
+      "description": "Plan B 大点距对照 · G2a @ -10° (U=0.14 m/s, N0=0.35 N)",
+      "is_g2a": true,
+      "kx_n_m": 144.287,
+      "ky_n_m": 4728.0,
+      "kt_n_m_rad": 0.055391,
+      "status": 3,
+      "cycles": 17,
+      "period_ms": 14.0867,
+      "period_cv": 0.0889,
+      "max_gap_um": 137.78,
+      "max_normal_n": 4.086,
+      "expected_ut_mm": 1.9721,
+      "blind_pitch_mm": 1.95,
+      "acf_pitch_mm": 2.1198,
+      "pitch_rel_err": 0.0112,
+      "blank_fraction_5pct": 0.8264,
+      "visible_blank": true,
+      "mech_closure_rel_err": 8.949e-09,
+      "iface_closure_rel_err": 5.808e-06
+    },
+    {
+      "case_id": "PlanB_12mm_Cyl7mm_m22p5deg",
+      "description": "Plan B 标准圆柱对照 · Ø7 mm @ -22.5° (U=0.14 m/s, N0=0.65 N)",
+      "is_g2a": false,
+      "kx_n_m": 144.287,
+      "ky_n_m": 4728.0,
+      "kt_n_m_rad": 0.055391,
+      "status": 2,
+      "cycles": 96,
+      "period_ms": 2.5889,
+      "period_cv": 0.0138,
+      "max_gap_um": 60.16,
+      "max_normal_n": 4.548,
+      "expected_ut_mm": 0.3624,
+      "blind_pitch_mm": 0.375,
+      "acf_pitch_mm": 0.3661,
+      "pitch_rel_err": 0.0346,
+      "blank_fraction_5pct": 0.249,
+      "visible_blank": true,
+      "mech_closure_rel_err": 1.189e-05,
+      "iface_closure_rel_err": 1.105e-05
+    },
+    {
+      "case_id": "PlanB_12p7mm_Feeler_G2a_m5deg",
+      "description": "Plan B 12.7 mm 现成塞尺片对照 · G2a @ -5° (U=0.14 m/s, N0=0.35 N)",
+      "is_g2a": true,
+      "kx_n_m": 152.704,
+      "ky_n_m": 5003.8,
+      "kt_n_m_rad": 0.055391,
+      "status": 2,
+      "cycles": 15,
+      "period_ms": 15.7157,
+      "period_cv": 0.0407,
+      "max_gap_um": 114.5,
+      "max_normal_n": 3.792,
+      "expected_ut_mm": 2.2002,
+      "blind_pitch_mm": 2.2,
+      "acf_pitch_mm": 2.2035,
+      "pitch_rel_err": 0.0001,
+      "blank_fraction_5pct": 0.8315,
+      "visible_blank": true,
+      "mech_closure_rel_err": 1.043e-07,
+      "iface_closure_rel_err": 3.42e-06
+    }
+  ],
+  "core_cases_passed": true,
+  "boundary_cases_checked": true,
+  "boundary_note": "因 X 向免孔直条 (12×0.15 mm) 较原 S04 (219.6 N/m) 偏软至 144.3 N/m，PlanB_12mm_G2a_m10deg (-10° 大倾角) 仍具 82.64% 高对比可见空白与 1.12% 盲测点距误差，但出现轻度周期调制 (CV=0.0889, status=3)；因此 Plan B 首测推荐锁定 -5° 主窗口 (CV=0.0415, status=2)。",
+  "passed": true
+}
