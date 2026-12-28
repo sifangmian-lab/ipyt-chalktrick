@@ -1,41 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
   <g id="bg-canvas">
-    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
-    <rect x="0" y="0" width="1280" height="5" fill="#16325C"/>
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="0" width="1280" height="5" fill="#334559" />
   </g>
 
-  <!-- Masthead -->
+  
   <g id="p04-header">
-    <rect x="36" y="13" width="84" height="24" fill="#16325C"/>
+    <rect x="36" y="13" width="84" height="24" fill="#334559" />
     <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 02</text>
-    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#16325C">理论建模：模型逐代演进（v1 → v4）</text>
-    <rect x="1086" y="13" width="82" height="24" fill="#15803D"/>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#334559">理论建模：模型逐代演进（v1 → v4）</text>
+    <rect x="1086" y="13" width="82" height="24" fill="#4E7A66" />
     <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">已完成</text>
-    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#16325C" stroke-width="1.5"/>
-    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#16325C">04 / 20</text>
-    <line x1="36" y1="45" x2="1244" y2="45" stroke="#16325C" stroke-width="2"/>
+    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#334559" stroke-width="1.5" />
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#334559">04 / 22</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#334559" stroke-width="2" />
   </g>
 
-  <!-- Assertion Title -->
+  
   <g id="p04-title">
-    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#16325C">每一代盲区推动一次建模升级：v4 首次闭合多周期离板—再接触</text>
-    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#475569">不是盲目堆砌复杂方程：每一次升代都直接回应上一代无法解释的定量物理缺口。</text>
-    <line x1="36" y1="116" x2="1244" y2="116" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#334559">每一代盲区推动一次建模升级：v4 首次闭合多周期离板—再接触</text>
+    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#566170">不是盲目堆砌复杂方程：每一次升代都直接回应上一代无法解释的定量物理缺口。</text>
+    <line x1="36" y1="116" x2="1244" y2="116" stroke="#D5DCE3" stroke-width="1" />
   </g>
 
-  <!-- Left: Comparison Table v1 -> v4 -->
+  
   <g id="p04-evolution-table">
-    <!-- Outer frame -->
-    <rect x="36" y="134" width="752" height="482" fill="#FFFFFF" stroke="#16325C" stroke-width="2"/>
+    
+    <rect x="36" y="134" width="752" height="482" fill="#FFFFFF" stroke="#334559" stroke-width="2" />
 
-    <!-- Header Row -->
-    <rect x="36" y="134" width="118" height="52" fill="#E2E9F3"/>
-    <rect x="154" y="134" width="150" height="52" fill="#64748B"/>
-    <rect x="304" y="134" width="150" height="52" fill="#475569"/>
-    <rect x="454" y="134" width="156" height="52" fill="#2E6DA4"/>
-    <rect x="610" y="134" width="178" height="52" fill="#16325C"/>
+    
+    <rect x="36" y="134" width="118" height="52" fill="#E8ECF1" />
+    <rect x="154" y="134" width="150" height="52" fill="#747F8D" />
+    <rect x="304" y="134" width="150" height="52" fill="#566170" />
+    <rect x="454" y="134" width="156" height="52" fill="#54738C" />
+    <rect x="610" y="134" width="178" height="52" fill="#334559" />
 
-    <text x="95" y="165" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#16325C">对比维度</text>
+    <text x="95" y="165" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#334559">对比维度</text>
     <text x="229" y="157" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#FFFFFF">v1</text>
     <text x="229" y="176" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#FFFFFF">铰轴刚体基准</text>
     <text x="379" y="157" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#FFFFFF">v2</text>
@@ -45,164 +46,167 @@
     <text x="699" y="157" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#FFFFFF">v4 ★ 当前主线</text>
     <text x="699" y="176" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#FFFFFF">4-DOF 弯曲 + 八点接触</text>
 
-    <!-- Highlight column tint for v4 -->
-    <rect x="610" y="186" width="178" height="430" fill="#EEF3FA"/>
+    
+    <rect x="610" y="186" width="178" height="430" fill="#F3F5F8" />
 
-    <!-- Row 1: DOF & Friction (h=118) -->
-    <line x1="36" y1="186" x2="788" y2="186" stroke="#16325C" stroke-width="1.5"/>
-    <rect x="37" y="187" width="117" height="117" fill="#F8FAFC"/>
-    <text x="95" y="242" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#16325C">
+    
+    <line x1="36" y1="186" x2="788" y2="186" stroke="#334559" stroke-width="1.5" />
+    <rect x="37" y="187" width="117" height="117" fill="#F7F8FA" />
+    <text x="95" y="242" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#334559">
       <tspan x="95" dy="0">自由度与</tspan>
       <tspan x="95" dy="22">接触框架</tspan>
     </text>
-    <text x="164" y="216" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">
+    <text x="164" y="216" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
       <tspan x="164" dy="0">固定铰轴刚体杆</tspan>
       <tspan x="164" dy="22">尖端罚接触</tspan>
       <tspan x="164" dy="22">tanh 库仑平滑</tspan>
-      <tspan x="164" dy="22" fill="#64748B">无正交夹持柔度</tspan>
+      <tspan x="164" dy="22" fill="#747F8D">无正交夹持柔度</tspan>
     </text>
-    <text x="314" y="216" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">
+    <text x="314" y="216" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
       <tspan x="314" dy="0">弹性杆 + 手端弹簧</tspan>
       <tspan x="314" dy="22">(kₓ, kᵧ, kθ)</tspan>
       <tspan x="314" dy="22">罚接触 / 刚性 LCP</tspan>
-      <tspan x="314" dy="22" fill="#64748B">修正预载符号</tspan>
+      <tspan x="314" dy="22" fill="#747F8D">修正预载符号</tspan>
     </text>
-    <text x="464" y="216" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">
+    <text x="464" y="216" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
       <tspan x="464" dy="0">偏心双正交弹簧</tspan>
       <tspan x="464" dy="22">3-DOF 刚体</tspan>
       <tspan x="464" dy="22">干 LuGre 内态</tspan>
-      <tspan x="464" dy="22" fill="#64748B">(σ₁ = σ₂ = 0)</tspan>
+      <tspan x="464" dy="22" fill="#747F8D">(σ₁ = σ₂ = 0)</tspan>
     </text>
-    <text x="620" y="212" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#16325C">
+    <text x="620" y="212" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#334559">
       <tspan x="620" dy="0">平动+转动+1阶弯曲</tspan>
       <tspan x="620" dy="22">有限半径八点单边</tspan>
       <tspan x="620" dy="22">归一化刷毛内态 sᵢ</tspan>
-      <tspan x="620" dy="22" fill="#2E6DA4">真实随动质量+圆锥</tspan>
+      <tspan x="620" dy="22" fill="#54738C">真实随动质量+圆锥</tspan>
     </text>
 
-    <!-- Row 2: Core Breakthrough (h=126) -->
-    <line x1="36" y1="304" x2="788" y2="304" stroke="#16325C" stroke-width="1"/>
-    <rect x="37" y="305" width="117" height="125" fill="#F8FAFC"/>
-    <text x="95" y="362" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#16325C">
+    
+    <line x1="36" y1="304" x2="788" y2="304" stroke="#334559" stroke-width="1" />
+    <rect x="37" y="305" width="117" height="125" fill="#F7F8FA" />
+    <text x="95" y="362" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#334559">
       <tspan x="95" dy="0">核心突破</tspan>
       <tspan x="95" dy="22">与定位</tspan>
     </text>
-    <text x="164" y="336" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">
+    <text x="164" y="336" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
       <tspan x="164" dy="0">建立 N 下降段</tspan>
       <tspan x="164" dy="22">退化基准</tspan>
       <tspan x="164" dy="22">统一空间强度</tspan>
       <tspan x="164" dy="22">后处理管线</tspan>
     </text>
-    <text x="314" y="336" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">
+    <text x="314" y="336" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
       <tspan x="314" dy="0">证实 kₙ 是真实</tspan>
       <tspan x="314" dy="22">物理参数</tspan>
       <tspan x="314" dy="22">软罚接触下无纯</tspan>
       <tspan x="314" dy="22">几何角度相界</tspan>
     </text>
-    <text x="464" y="336" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1E293B">
+    <text x="464" y="336" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
       <tspan x="464" dy="0">闭合不可逆耗散与</tspan>
       <tspan x="464" dy="22">笔痕推导(式4/6/7)</tspan>
       <tspan x="464" dy="22">区分 Stribeck 与</tspan>
       <tspan x="464" dy="22">高速模态耦合通道</tspan>
     </text>
-    <text x="620" y="332" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#16325C">
+    <text x="620" y="332" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#334559">
       <tspan x="620" dy="0">闭合多周期离板再撞</tspan>
       <tspan x="620" dy="22">与 COMSOL 6.4 互证</tspan>
       <tspan x="620" dy="22">四项能量全闭合</tspan>
-      <tspan x="620" dy="22" fill="#15803D">支撑路线 B 反转</tspan>
+      <tspan x="620" dy="22" fill="#4E7A66">支撑路线 B 反转</tspan>
     </text>
 
-    <!-- Row 3: Exposed Blind Spot / Trigger for Next Gen (h=126) -->
-    <line x1="36" y1="430" x2="788" y2="430" stroke="#16325C" stroke-width="1"/>
-    <rect x="37" y="431" width="117" height="125" fill="#FDECEC"/>
-    <text x="95" y="486" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#C0392B">
+    
+    <line x1="36" y1="430" x2="788" y2="430" stroke="#334559" stroke-width="1" />
+    <rect x="37" y="431" width="117" height="125" fill="#F8F1F0" />
+    <text x="95" y="486" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#9E534F">
       <tspan x="95" dy="0">暴露盲区</tspan>
       <tspan x="95" dy="22">→ 驱动升级</tspan>
     </text>
-    <text x="164" y="462" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#C0392B">
+    <text x="164" y="462" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#9E534F">
       <tspan x="164" dy="0">无真正黏着阶段</tspan>
       <tspan x="164" dy="22">无法描述多周期</tspan>
       <tspan x="164" dy="22">离板与再接触</tspan>
     </text>
-    <text x="314" y="462" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#C0392B">
+    <text x="314" y="462" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#9E534F">
       <tspan x="314" dy="0">缺少偏心夹持—</tspan>
       <tspan x="314" dy="22">质心几何结构</tspan>
       <tspan x="314" dy="22">缺能量闭合摩擦</tspan>
     </text>
-    <text x="464" y="462" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#C0392B">
+    <text x="464" y="462" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#9E534F">
       <tspan x="464" dy="0">单尖端刚体 200 ms</tspan>
       <tspan x="464" dy="22">延拓于 143.7 ms</tspan>
       <tspan x="464" dy="22">转水平前未得周期</tspan>
     </text>
-    <text x="620" y="462" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#C0392B">
+    <text x="620" y="462" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#9E534F">
       <tspan x="620" dy="0">真实起振路径、老化</tspan>
       <tspan x="620" dy="22">与 M1/M2 本构仍待</tspan>
       <tspan x="620" dy="22" font-weight="bold">物理实验最终裁决</tspan>
     </text>
 
-    <!-- Row 4: Upgrade Arrow Strip -->
-    <line x1="36" y1="556" x2="788" y2="556" stroke="#16325C" stroke-width="1.5"/>
-    <rect x="37" y="557" width="117" height="58" fill="#E2E9F3"/>
-    <text x="95" y="591" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#16325C">KEY ARCHIVE</text>
-    <text x="229" y="590" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#475569">deposit-profile</text>
-    <text x="379" y="590" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#475569">S4–S8 v2 基线</text>
-    <text x="532" y="590" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#475569">式 4/6/7/10/11–16</text>
-    <text x="699" y="590" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#16325C">V4Model · 1074例</text>
+    
+    <line x1="36" y1="556" x2="788" y2="556" stroke="#334559" stroke-width="1.5" />
+    <rect x="37" y="557" width="117" height="58" fill="#E8ECF1" />
+    <text x="95" y="591" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#334559">KEY ARCHIVE</text>
+    <text x="229" y="590" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#566170">deposit-profile</text>
+    <text x="379" y="590" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#566170">S4–S8 v2 基线</text>
+    <text x="532" y="590" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#566170">式 4/6/7/10/11–16</text>
+    <text x="699" y="590" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#334559">V4Model · 1074例</text>
 
-    <!-- Vertical grid lines -->
-    <line x1="154" y1="134" x2="154" y2="616" stroke="#16325C" stroke-width="1.5"/>
-    <line x1="304" y1="134" x2="304" y2="616" stroke="#CBD5E1" stroke-width="1"/>
-    <line x1="454" y1="134" x2="454" y2="616" stroke="#CBD5E1" stroke-width="1"/>
-    <line x1="610" y1="134" x2="610" y2="616" stroke="#16325C" stroke-width="2"/>
+    
+    <line x1="154" y1="134" x2="154" y2="616" stroke="#334559" stroke-width="1.5" />
+    <line x1="304" y1="134" x2="304" y2="616" stroke="#D5DCE3" stroke-width="1" />
+    <line x1="454" y1="134" x2="454" y2="616" stroke="#D5DCE3" stroke-width="1" />
+    <line x1="610" y1="134" x2="610" y2="616" stroke="#334559" stroke-width="2" />
   </g>
 
-  <!-- Right Top: Force Diagram (ratio 1.78 -> 420x236) -->
+  
   <g id="p04-force-fig">
-    <rect x="808" y="134" width="436" height="284" fill="#FFFFFF" stroke="#16325C" stroke-width="2"/>
-    <rect x="808" y="134" width="436" height="28" fill="#16325C"/>
-    <use data-icon="tabler-outline/layers-intersect" x="819" y="139" width="18" height="18" fill="#FFFFFF" stroke-width="2"/>
-    <text x="844" y="153" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">粉笔偏心夹持与受力几何（v3 示意图）</text>
-    <image href="../images/fig_v3_force.png" x="816" y="170" width="420" height="236" preserveAspectRatio="xMidYMid meet"/>
+    <rect x="808" y="134" width="436" height="284" fill="#FFFFFF" stroke="#334559" stroke-width="2" />
+    <rect x="808" y="134" width="436" height="28" fill="#334559" />
+    <use data-icon="tabler-outline/layers-intersect" x="819" y="139" width="18" height="18" fill="#FFFFFF" stroke-width="2" />
+    <text x="844" y="153" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">v4r4 实验装置 3D 装配总览（对应 4-DOF 模型）</text>
+    <image href="../images/cad_v4r4_overview.png" x="815" y="176" width="422" height="200" preserveAspectRatio="xMidYMid meet" />
+    <rect x="809" y="386" width="434" height="31" fill="#F3F5F8" />
+    <line x1="808" y1="386" x2="1244" y2="386" stroke="#D5DCE3" stroke-width="1" />
+    <text x="1026" y="406" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#566170">三轴正交片簧夹持 + G2a 圆锥粉笔 + 线性滑台（v4r4 3D 建模）</text>
   </g>
 
-  <!-- Right Bottom: 3 Boundary Events Distinction -->
+  
   <g id="p04-boundary-events">
-    <rect x="808" y="434" width="436" height="182" fill="#EEF3FA" stroke="#16325C" stroke-width="2"/>
-    <rect x="808" y="434" width="436" height="28" fill="#C0392B"/>
-    <use data-icon="tabler-outline/math-function" x="819" y="439" width="18" height="18" fill="#FFFFFF" stroke-width="2"/>
+    <rect x="808" y="434" width="436" height="182" fill="#F3F5F8" stroke="#334559" stroke-width="2" />
+    <rect x="808" y="434" width="436" height="28" fill="#9E534F" />
+    <use data-icon="tabler-outline/math-function" x="819" y="439" width="18" height="18" fill="#FFFFFF" stroke-width="2" />
     <text x="844" y="453" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">必须严格区分的三类边界事件</text>
 
-    <rect x="822" y="474" width="128" height="84" fill="#FFFFFF" stroke="#16325C" stroke-width="1"/>
-    <text x="886" y="500" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#16325C">N = 0</text>
-    <text x="886" y="522" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1E293B">法向卸载</text>
-    <text x="886" y="544" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#475569">接触力先归零</text>
+    <rect x="822" y="474" width="128" height="84" fill="#FFFFFF" stroke="#334559" stroke-width="1" />
+    <text x="886" y="500" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#334559">N = 0</text>
+    <text x="886" y="522" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2B3440">法向卸载</text>
+    <text x="886" y="544" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#566170">接触力先归零</text>
 
-    <rect x="962" y="474" width="128" height="84" fill="#FFFFFF" stroke="#16325C" stroke-width="1"/>
-    <text x="1026" y="500" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#C0392B">δ &lt; 0</text>
-    <text x="1026" y="522" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1E293B">几何开缝</text>
-    <text x="1026" y="544" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#475569">真实离面腾空</text>
+    <rect x="962" y="474" width="128" height="84" fill="#FFFFFF" stroke="#334559" stroke-width="1" />
+    <text x="1026" y="500" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#9E534F">δ &lt; 0</text>
+    <text x="1026" y="522" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2B3440">几何开缝</text>
+    <text x="1026" y="544" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#566170">真实离面腾空</text>
 
-    <rect x="1102" y="474" width="128" height="84" fill="#FFFFFF" stroke="#16325C" stroke-width="1"/>
-    <text x="1166" y="500" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#2E6DA4">v = 0</text>
-    <text x="1166" y="522" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1E293B">停滑 / 回划</text>
-    <text x="1166" y="544" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#475569">相对滑速过零</text>
+    <rect x="1102" y="474" width="128" height="84" fill="#FFFFFF" stroke="#334559" stroke-width="1" />
+    <text x="1166" y="500" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="bold" fill="#54738C">v = 0</text>
+    <text x="1166" y="522" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2B3440">停滑 / 回划</text>
+    <text x="1166" y="544" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#566170">相对滑速过零</text>
 
-    <text x="1026" y="592" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#C0392B">警示：回弹阶段 N 可先于 δ 归零，图像空白不等价于 N = 0！</text>
+    <text x="1026" y="592" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#9E534F">警示：回弹阶段 N 可先于 δ 归零，图像空白不等价于 N = 0！</text>
   </g>
 
-  <!-- Bottom Strip -->
+  
   <g id="p04-takeaway">
-    <rect x="36" y="632" width="1208" height="48" fill="#EEF3FA" stroke="#16325C" stroke-width="1.5"/>
-    <rect x="36" y="632" width="8" height="48" fill="#16325C"/>
-    <text x="58" y="661" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#1E293B">
-      <tspan font-weight="bold" fill="#16325C">4-DOF 升级本质：</tspan>耦合夹持端 (x, y, θ) 与粉笔 1 阶 Euler–Bernoulli 弯曲模态，配真实随动质量矩阵 (mₓ, mᵧ, I) 与实测圆锥刚度，支撑后续 P0/P1 全部定量审计。
+    <rect x="36" y="632" width="1208" height="48" fill="#F3F5F8" stroke="#334559" stroke-width="1.5" />
+    <rect x="36" y="632" width="8" height="48" fill="#334559" />
+    <text x="58" y="661" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#2B3440">
+      <tspan font-weight="bold" fill="#334559">4-DOF 升级本质：</tspan>耦合夹持端 (x, y, θ) 与粉笔 1 阶 Euler–Bernoulli 弯曲模态，配真实随动质量矩阵 (mₓ, mᵧ, I) 与实测圆锥刚度，支撑后续 P0/P1 全部定量审计。
     </text>
   </g>
 
-  <!-- Footer -->
+  
   <g id="p04-footer">
-    <line x1="36" y1="690" x2="1244" y2="690" stroke="#16325C" stroke-width="1"/>
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#64748B">粉笔虚线（Chalk Trick）最终汇报初版 · develop @ 96d2d3e</text>
-    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#64748B">来源：v3 完整推导 · P0 修订版汇报 · V4 全量重算对照(2026-12-05)</text>
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#334559" stroke-width="1" />
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">粉笔虚线（Chalk Trick）最终汇报初版 · develop @ 96d2d3e</text>
+    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">来源：v3 完整推导 · P0 修订版汇报 · V4 全量重算对照 · v4r4 3D 装配建模</text>
   </g>
 </svg>

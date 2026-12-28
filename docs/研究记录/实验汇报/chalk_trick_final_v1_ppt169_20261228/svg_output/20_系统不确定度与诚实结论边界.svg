@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg-canvas">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="1280" height="5" fill="#334559"/>
+  </g>
+
+  <!-- Masthead -->
+  <g id="p18-header">
+    <rect x="36" y="13" width="84" height="24" fill="#334559"/>
+    <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 08</text>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#334559">不确定度预算、最终结论边界与核心资产</text>
+    <rect x="1086" y="13" width="82" height="24" fill="#4E7A66"/>
+    <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">已完成</text>
+    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#334559" stroke-width="1.5"/>
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#334559">20 / 22</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#334559" stroke-width="2"/>
+  </g>
+
+  <!-- Assertion Title -->
+  <g id="p18-title">
+    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#334559">四条已确立结论构筑坚固底座，四项实测结论待阶段 B–E 落地</text>
+    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#566170">把已经严格证成的理论/仿真/工程证据与尚未执行的实验室结论彻底切分，坦诚划定适用边界。</text>
+    <line x1="36" y1="116" x2="1244" y2="116" stroke="#D5DCE3" stroke-width="1"/>
+  </g>
+
+  <!-- Left: Systematic Uncertainty Sources Table -->
+  <g id="p18-uncertainty-table">
+    <rect x="36" y="134" width="648" height="466" fill="#FFFFFF" stroke="#334559" stroke-width="2"/>
+    <rect x="36" y="134" width="648" height="32" fill="#334559"/>
+    <use data-icon="tabler-outline/scale" x="48" y="141" width="18" height="18" fill="#FFFFFF" stroke-width="2"/>
+    <text x="74" y="155" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">表 8.1 · 系统误差与不确定度来源汇总（框架完成 · 数值待填）</text>
+
+    <!-- Header -->
+    <rect x="37" y="167" width="646" height="36" fill="#E8ECF1"/>
+    <line x1="36" y1="203" x2="684" y2="203" stroke="#334559" stroke-width="1.5"/>
+    <text x="50" y="190" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#334559">误差来源</text>
+    <text x="294" y="190" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#334559">当前认知与控制手段</text>
+    <text x="504" y="190" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#334559">主要影响方向</text>
+    <text x="630" y="190" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#9E534F">实测量化值</text>
+
+    <line x1="176" y1="166" x2="176" y2="600" stroke="#D5DCE3" stroke-width="1"/>
+    <line x1="422" y1="166" x2="422" y2="600" stroke="#D5DCE3" stroke-width="1"/>
+    <line x1="582" y1="166" x2="582" y2="600" stroke="#D5DCE3" stroke-width="1"/>
+
+    <!-- Row 1 -->
+    <line x1="36" y1="282" x2="684" y2="282" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="50" y="236" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#334559">
+      <tspan x="50" dy="0">片簧厚度 / 轮廓</tspan>
+      <tspan x="50" dy="20">与热熔装配公差</tspan>
+    </text>
+    <text x="188" y="236" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">
+      <tspan x="188" dy="0">S06 五点测厚配对，装机后</tspan>
+      <tspan x="188" dy="20">用 E3 实测刚度替代标称值</tspan>
+    </text>
+    <text x="502" y="246" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#566170">偏移 fₙ 与下沉</text>
+    <text x="633" y="246" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
+
+    <!-- Row 2 -->
+    <rect x="37" y="283" width="646" height="78" fill="#F3F5F8"/>
+    <line x1="36" y1="361" x2="684" y2="361" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="50" y="316" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#334559">
+      <tspan x="50" dy="0">书写过程</tspan>
+      <tspan x="50" dy="20">粉笔磨损</tspan>
+    </text>
+    <text x="188" y="316" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">
+      <tspan x="188" dy="0">单次短程划线 + 每次前后</tspan>
+      <tspan x="188" dy="20">复测伸出长度与接触角</tspan>
+    </text>
+    <text x="502" y="326" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#566170">漂移 L, θ₀, 刚度</text>
+    <text x="633" y="326" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
+
+    <!-- Row 3 -->
+    <line x1="36" y1="440" x2="684" y2="440" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="50" y="395" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#334559">
+      <tspan x="50" dy="0">温湿度与</tspan>
+      <tspan x="50" dy="20">板面粉尘积累</tspan>
+    </text>
+    <text x="188" y="395" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">
+      <tspan x="188" dy="0">同步记录温湿度，每试次</tspan>
+      <tspan x="188" dy="20">执行统一清板标准化规程</tspan>
+    </text>
+    <text x="502" y="405" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#566170">漂移 μₛ, μₖ, vₛ</text>
+    <text x="633" y="405" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
+
+    <!-- Row 4 -->
+    <rect x="37" y="441" width="646" height="78" fill="#F3F5F8"/>
+    <line x1="36" y1="519" x2="684" y2="519" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="50" y="474" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#334559">
+      <tspan x="50" dy="0">光学尺标非共面</tspan>
+      <tspan x="50" dy="20">与镜头畸变</tspan>
+    </text>
+    <text x="188" y="474" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">
+      <tspan x="188" dy="0">同平面多点尺标 + 空板背景</tspan>
+      <tspan x="188" dy="20">+ 灰卡多曝光线性响应标定</tspan>
+    </text>
+    <text x="502" y="484" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#566170">偏置 λ 与强度比</text>
+    <text x="633" y="484" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
+
+    <!-- Row 5 -->
+    <text x="50" y="553" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#334559">
+      <tspan x="50" dy="0">接触刚度 kₙ、阻尼</tspan>
+      <tspan x="50" dy="20">与初始内态假设</tspan>
+    </text>
+    <text x="188" y="553" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">
+      <tspan x="188" dy="0">联合拟合报告相关性与</tspan>
+      <tspan x="188" dy="20">95% CI（配合 S-01/S-06）</tspan>
+    </text>
+    <text x="502" y="563" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#566170">脉冲峰与阈值</text>
+    <text x="633" y="563" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
+  </g>
+
+  <!-- Right Top: 4 Established Conclusions -->
+  <g id="p18-done-conclusions">
+    <rect x="704" y="134" width="540" height="252" fill="#F3F5F8" stroke="#4E7A66" stroke-width="2"/>
+    <rect x="704" y="134" width="540" height="32" fill="#4E7A66"/>
+    <use data-icon="tabler-outline/circle-check" x="716" y="141" width="18" height="18" fill="#FFFFFF" stroke-width="2"/>
+    <text x="742" y="155" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">已确立的四条核心结论（理论 / 数值 / 工程）</text>
+
+    <text x="722" y="192" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
+      <tspan x="722" dy="0"><tspan font-weight="bold" fill="#4E7A66">01</tspan>  建立 4-DOF 弯曲 + 八点单边接触 + 归一化刷毛 v4 模型；</tspan>
+      <tspan x="722" dy="22">      五类工况能量闭合 &lt;=2.7×10⁻⁵，去平滑后周期仍稳健 (4.756 ms)。</tspan>
+      <tspan x="722" dy="30"><tspan font-weight="bold" fill="#4E7A66">02</tspan>  揭示双稳共存 (0.21–0.65 m/s) 与保接触 45.0% 有限扰动起振，</tspan>
+      <tspan x="722" dy="22">      撤除“亚临界 Hopf”，明确 S0 消融比例依赖顺序差分路径。</tspan>
+      <tspan x="722" dy="30"><tspan font-weight="bold" fill="#4E7A66">03</tspan>  识别路线 A 的 <tspan font-weight="bold" fill="#9E534F">0.75 g 红线</tspan>，反转至路线 B + G2a 圆锥粉笔；</tspan>
+      <tspan x="722" dy="22">      Plan B 定制件降本至 <tspan font-weight="bold">¥118–187</tspan>，提前排掉三大采集隐雷。</tspan>
+      <tspan x="722" dy="30"><tspan font-weight="bold" fill="#4E7A66">04</tspan>  建成零 UT 先验检峰（倍频 90.63%→0.52%）与冻结裁判管线</tspan>
+      <tspan x="722" dy="22">      （预演误差 &lt;5%），全仓 <tspan font-weight="bold">51 项</tspan>回归断言全部通过。</tspan>
+    </text>
+  </g>
+
+  <!-- Right Bottom: 4 Pending Empirical Conclusions -->
+  <g id="p18-pending-conclusions">
+    <rect x="704" y="402" width="540" height="198" fill="#F7F8FA" stroke="#9E534F" stroke-width="2" stroke-dasharray="8,4"/>
+    <rect x="704" y="402" width="540" height="32" fill="#9E534F"/>
+    <use data-icon="tabler-outline/alert-triangle" x="716" y="409" width="18" height="18" fill="#FFFFFF" stroke-width="2"/>
+    <text x="742" y="423" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">待实测落地的四项核心定量结论（阶段 B–E）</text>
+
+    <text x="722" y="462" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#566170">
+      <tspan x="722" dy="0"><tspan font-weight="bold" fill="#9E534F">[待填 1]</tspan>  M1 vs M2 沉积机制实测裁决结果（E-05）</tspan>
+      <tspan x="722" dy="32"><tspan font-weight="bold" fill="#9E534F">[待填 2]</tspan>  受控虚线周期与停滑/卸载/开缝三事件相位判别（E-06）</tspan>
+      <tspan x="722" dy="32"><tspan font-weight="bold" fill="#9E534F">[待填 3]</tspan>  冻结参数整笔留出预测精度、相图覆盖与 SVD 评级（E-07）</tspan>
+      <tspan x="722" dy="32"><tspan font-weight="bold" fill="#9E534F">[待填 4]</tspan>  跨材料普遍性与痕迹盲反演定量误差及失效边界（E-08）</tspan>
+    </text>
+  </g>
+
+  <!-- Bottom Reference Index Strip -->
+  <g id="p18-refs">
+    <rect x="36" y="616" width="1208" height="62" fill="#FFFFFF" stroke="#334559" stroke-width="1.5"/>
+    <rect x="36" y="616" width="142" height="62" fill="#334559"/>
+    <text x="107" y="644" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">REFERENCES &amp;</text>
+    <text x="107" y="662" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">KEY REPORTS</text>
+    <text x="194" y="642" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">
+      <tspan x="194" dy="0"><tspan font-weight="bold">理论与文献：</tspan>Rabinowicz (1956) · IPT (2023) · Dieterich / Ruina &amp; LuGre · Leine (2002) · Champneys &amp; Várkonyi (2016) · v3 推导与 v4 能量重推报告</tspan>
+      <tspan x="194" dy="22"><tspan font-weight="bold">审计与报告：</tspan>12-14 严谨性评审(15 项) · 12-15 P0 修订版阶段汇报 · 12-15 Beamer 阶段汇报 · 12-28 Plan B 手册 · 最终汇报报告大纲</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="p18-footer">
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#334559" stroke-width="1"/>
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">粉笔虚线（Chalk Trick）最终汇报初版 · develop @ 96d2d3e</text>
+    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">对应大纲 §8.1–8.3 · 诚实区分已证成结论与待补实验</text>
+  </g>
+</svg>

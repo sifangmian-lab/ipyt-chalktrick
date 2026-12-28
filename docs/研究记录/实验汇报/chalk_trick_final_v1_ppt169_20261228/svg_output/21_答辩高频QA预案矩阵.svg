@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg-canvas">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="1280" height="5" fill="#334559"/>
+  </g>
+
+  <!-- Masthead -->
+  <g id="p19-header">
+    <rect x="36" y="13" width="84" height="24" fill="#334559"/>
+    <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 09</text>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#334559">答辩 Q&amp;A 高频尖锐问题预案矩阵</text>
+    <rect x="1086" y="13" width="82" height="24" fill="#4E7A66"/>
+    <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">已完成</text>
+    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#334559" stroke-width="1.5"/>
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#334559">21 / 22</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#334559" stroke-width="2"/>
+  </g>
+
+  <!-- Assertion Title -->
+  <g id="p19-title">
+    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#334559">预判评委 8 项尖锐追问，每题均配一句话答复与证据锚点</text>
+    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#566170">按“问题 → 核心口径 → 跳转页码/审计报告”排布，答辩提问环节可快速定位回应。</text>
+    <line x1="36" y1="116" x2="1244" y2="116" stroke="#D5DCE3" stroke-width="1"/>
+  </g>
+
+  <!-- 2x4 Brutalist Labeled Cards -->
+  <g id="p19-qa-left">
+    <!-- Q1 -->
+    <rect x="36" y="134" width="594" height="122" fill="#F3F5F8" stroke="#334559" stroke-width="2"/>
+    <rect x="36" y="134" width="52" height="30" fill="#334559"/>
+    <text x="62" y="154" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">Q1</text>
+    <text x="100" y="154" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#334559">为什么不用简单的 1D 弹簧—滑块模型？</text>
+    <text x="518" y="154" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#54738C">→ 见 P04 / P05</text>
+    <rect x="48" y="172" width="570" height="72" fill="#FFFFFF" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="62" y="198" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
+      <tspan x="62" dy="0">1D 模型无法描述倾斜几何造成的法向—切向力矩耦合、</tspan>
+      <tspan x="62" dy="22">有限圆角接触及粉笔弯曲对脉冲载荷与离面腾空的调制。</tspan>
+    </text>
+
+    <!-- Q2 -->
+    <rect x="36" y="272" width="594" height="122" fill="#FFFFFF" stroke="#334559" stroke-width="2"/>
+    <rect x="36" y="272" width="52" height="30" fill="#54738C"/>
+    <text x="62" y="292" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">Q2</text>
+    <text x="100" y="292" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#334559">虚线是纯黏滑还是离面 sprag-slip？</text>
+    <text x="518" y="292" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#9E534F">→ 待填 P17</text>
+    <rect x="48" y="310" width="570" height="72" fill="#F7F8FA" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="62" y="336" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
+      <tspan x="62" dy="0">模型给出含离面与再撞的周期轨道（去平滑仍稳健），但真实</tspan>
+      <tspan x="62" dy="22">体系中卸载、开缝与停滑的先后须由 <tspan fill="#9E534F" font-weight="bold">960 fps 实测</tspan> 判定。</tspan>
+    </text>
+
+    <!-- Q3 -->
+    <rect x="36" y="410" width="594" height="122" fill="#F3F5F8" stroke="#334559" stroke-width="2"/>
+    <rect x="36" y="410" width="52" height="30" fill="#334559"/>
+    <text x="62" y="430" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">Q3</text>
+    <text x="100" y="430" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#334559">粉笔弯曲是不是起振的必要条件？</text>
+    <text x="518" y="430" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#54738C">→ 见 P11</text>
+    <rect x="48" y="448" width="570" height="72" fill="#FFFFFF" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="62" y="474" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
+      <tspan x="62" dy="0">不是；S0 顺序消融中弯曲仅占 <tspan font-weight="bold">9.8%</tspan>（依赖顺序差分路径），</tspan>
+      <tspan x="62" dy="22">且 0.4895 m/s 锁弯对照仍维持 <tspan font-weight="bold">3.821 ms</tspan> 周期跳跃。</tspan>
+    </text>
+
+    <!-- Q4 -->
+    <rect x="36" y="548" width="594" height="122" fill="#FFFFFF" stroke="#334559" stroke-width="2"/>
+    <rect x="36" y="548" width="52" height="30" fill="#54738C"/>
+    <text x="62" y="568" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">Q4</text>
+    <text x="100" y="568" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#334559">周期跳跃是不是平滑参数造出的假象？</text>
+    <text x="518" y="568" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#54738C">→ 见 P10</text>
+    <rect x="48" y="586" width="570" height="72" fill="#F3F5F8" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="62" y="612" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
+      <tspan x="62" dy="0">不是；rational 确实会扭曲极低速摩擦（1.269 → 0.390），</tspan>
+      <tspan x="62" dy="22">但拆除平滑后（hermite / step）虚线仍保持 <tspan font-weight="bold" fill="#4E7A66">4.756 ms</tspan>。</tspan>
+    </text>
+  </g>
+
+  <g id="p19-qa-right">
+    <!-- Q5 -->
+    <rect x="650" y="134" width="594" height="122" fill="#F8F1F0" stroke="#9E534F" stroke-width="2"/>
+    <rect x="650" y="134" width="52" height="30" fill="#9E534F"/>
+    <text x="676" y="154" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">Q5</text>
+    <text x="714" y="154" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#9E534F">为什么从高速路线 A 改道低速路线 B？</text>
+    <text x="1132" y="154" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#9E534F">→ 见 P12 / P13</text>
+    <rect x="662" y="172" width="570" height="72" fill="#FFFFFF" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="676" y="198" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
+      <tspan x="676" dy="0">0.60 s 积分暴露路线 A 质量红线仅 <tspan font-weight="bold" fill="#9E534F">0.75 g</tspan>（实重超 20×，0/192）；</tspan>
+      <tspan x="676" dy="22">路线 B 借低速负斜率与圆锥粉笔背实重打出 ~2.1–2.2 mm 虚线。</tspan>
+    </text>
+
+    <!-- Q6 -->
+    <rect x="650" y="272" width="594" height="122" fill="#F3F5F8" stroke="#334559" stroke-width="2"/>
+    <rect x="650" y="272" width="52" height="30" fill="#334559"/>
+    <text x="676" y="292" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">Q6</text>
+    <text x="714" y="292" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#334559">自动数点有没有用力学答案作弊或倍频？</text>
+    <text x="1132" y="292" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#54738C">→ 见 P15</text>
+    <rect x="662" y="310" width="570" height="72" fill="#FFFFFF" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="676" y="336" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
+      <tspan x="676" dy="0">零 UT 先验；ACF+FFT 共识波长将 512 组盲测 &lt;2.42 mm</tspan>
+      <tspan x="676" dy="22">倍频率由 <tspan font-weight="bold">90.63% → 0.52%</tspan>，并复核手绘三笔画无漏峰。</tspan>
+    </text>
+
+    <!-- Q7 -->
+    <rect x="650" y="410" width="594" height="122" fill="#FFFFFF" stroke="#334559" stroke-width="2"/>
+    <rect x="650" y="410" width="52" height="30" fill="#54738C"/>
+    <text x="676" y="430" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">Q7</text>
+    <text x="714" y="430" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#334559">为什么不能直接拿虚线照片判 M1/M2？</text>
+    <text x="1132" y="430" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#54738C">→ 见 P06 / P16</text>
+    <rect x="662" y="448" width="570" height="72" fill="#F3F5F8" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="676" y="474" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
+      <tspan x="676" dy="0">同一轨迹下 M1/M2 合成照片点距一致、归一化剖面差仅</tspan>
+      <tspan x="676" dy="22"><tspan font-weight="bold" fill="#9E534F">3.53%–4.06%</tspan>，须靠锁止稳滑扫速测力与沉积对照破简并。</tspan>
+    </text>
+
+    <!-- Q8 -->
+    <rect x="650" y="548" width="594" height="122" fill="#F3F5F8" stroke="#334559" stroke-width="2"/>
+    <rect x="650" y="548" width="52" height="30" fill="#334559"/>
+    <text x="676" y="568" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">Q8</text>
+    <text x="714" y="568" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#334559">哪些参数存在测不准或结构简并？</text>
+    <text x="1132" y="568" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#54738C">→ 见 P15 / P18</text>
+    <rect x="662" y="586" width="570" height="72" fill="#FFFFFF" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="676" y="612" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
+      <tspan x="676" dy="0">SVD 预演提前标出两对零空间：缺灰卡时的乘积耦合与</tspan>
+      <tspan x="676" dy="22">缺独立 PSF 时的特征长度简并；实测谱待 <tspan fill="#9E534F" font-weight="bold">E-07 / S-06</tspan> 填入。</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="p19-footer">
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#334559" stroke-width="1"/>
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">粉笔虚线（Chalk Trick）最终汇报初版 · develop @ 96d2d3e</text>
+    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">对应大纲 §9 答辩 Q&amp;A 预案 · 完整备份图见仓库 simulations/ 与 experiments/</text>
+  </g>
+</svg>

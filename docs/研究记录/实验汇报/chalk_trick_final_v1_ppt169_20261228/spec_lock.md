@@ -11,19 +11,19 @@
 
 ## colors
 - bg: #FFFFFF
-- secondary_bg: #EEF3FA
-- block_shade: #E2E9F3
-- primary: #16325C
-- accent: #C0392B
-- secondary_accent: #2E6DA4
-- text: #1E293B
-- text_secondary: #475569
-- text_muted: #64748B
-- border: #16325C
-- grid: #CBD5E1
-- success: #15803D
-- warning_bg: #FDECEC
-- pending_bg: #F8FAFC
+- secondary_bg: #F3F5F8
+- block_shade: #E8ECF1
+- primary: #334559
+- accent: #9E534F
+- secondary_accent: #54738C
+- text: #2B3440
+- text_secondary: #566170
+- text_muted: #747F8D
+- border: #334559
+- grid: #D5DCE3
+- success: #4E7A66
+- warning_bg: #F8F1F0
+- pending_bg: #F7F8FA
 
 ## typography
 - font_family: Arial, "Microsoft YaHei", "PingFang SC", sans-serif
@@ -75,9 +75,9 @@
 - P07: dense
 - P08: dense
 - P09: dense
-- P10: breathing
+- P10: dense
 - P11: dense
-- P12: dense
+- P12: breathing
 - P13: dense
 - P14: dense
 - P15: dense
@@ -85,19 +85,21 @@
 - P17: dense
 - P18: dense
 - P19: dense
-- P20: anchor
+- P20: dense
+- P21: dense
+- P22: anchor
 
 ## page_charts
 - P02: pipeline_with_stages
 - P04: comparison_table
 - P07: kpi_cards
-- P09: horizontal_bar_chart
-- P14: basic_table
+- P11: horizontal_bar_chart
 - P16: basic_table
-- P17: basic_table
 - P18: basic_table
-- P19: labeled_card
-- P20: project_schedule_table
+- P19: basic_table
+- P20: basic_table
+- P21: labeled_card
+- P22: project_schedule_table
 
 ## forbidden
 - Mixing icon libraries

@@ -10,11 +10,11 @@
 | ---- | ----- |
 | **Project Name** | chalk_trick_final_v1 |
 | **Canvas Format** | PPT 16:9 (1280×720) |
-| **Page Count** | 20（对应 12 min IYPT/CUPT 标准答辩主线，完整覆盖大纲第 1–10 部分） |
+| **Page Count** | 22（由初版 20 页按批注拆分旧 P08/P09 扩展为 22 页，对应 12 min IYPT/CUPT 标准答辩主线，完整覆盖大纲第 1–10 部分） |
 | **Design Style** | `custom`（严谨学术，并生动展示研究过程） + `brutalist`（粗野主义报刊网格、硬直角、重分割线） |
 | **Target Audience** | IYPT/CUPT 评委专家、物理竞赛指导教师与课题组评审（学术答辩，严格区分已验证结果与待补实验留空） |
 | **Use Case** | 最终汇报初版 PPTX（12 分钟标准答辩；第 5–7 部分未完成物理实验与待补数值计算严格留空并标注验收门槛） |
-| **Created Date** | 2026-12-28 |
+| **Created Date** | 2026-12-28（v1.1 修订：2026-12-29） |
 | **Source Structure** | 用户自主编写大纲 [粉笔虚线_最终汇报报告大纲_2026-12-28.md](../粉笔虚线_最终汇报报告大纲_2026-12-28.md)（已复制至 `sources/`），完整保留 8 章逻辑顺序与四条严谨性口径 |
 
 ---
@@ -42,24 +42,24 @@
 
 ### Color Scheme
 
-> 基于用户确认的「学术深蓝 · 答辩标准」六色核心方案派生完整中性与语义色阶；全稿严格锁定以下 14 个色值。
+> v1.1 按用户批注全套统一降低饱和度（柔和石板蓝、暗砖红、低饱和灰绿），保持白底 `#FFFFFF` 以适配实验/仿真白底图；全稿严格锁定以下 14 个色值。
 
 | Role | HEX | Purpose |
 | ---- | --- | ------- |
 | **Background (`bg`)** | `#FFFFFF` | 主画布底色、数据图与公式衬底 |
-| **Secondary bg (`secondary_bg`)** | `#EEF3FA` | 报刊信息栏、表格斑马纹、核心摘要块 |
-| **Block shade (`block_shade`)** | `#E2E9F3` | 次级硬分割区、侧栏表头底、对照底块 |
-| **Primary (`primary`)** | `#16325C` | 报头主规则、主边框、一级标题、主数据与导航印章 |
-| **Accent (`accent`)** | `#C0392B` | 稀缺朱红高亮：`0.75 g` 红线、硬件陷阱、SVD 零空间、`[待补实验]` 印章 |
-| **Secondary accent (`secondary_accent`)** | `#2E6DA4` | 工程对比、次级数据系列、`[探索初测]` 标签、高亮框 |
-| **Body text (`text`)** | `#1E293B` | 正文主文字（与白底对比度 >12:1） |
-| **Secondary text (`text_secondary`)** | `#475569` | 图注、表注、次级说明 |
-| **Muted text (`text_muted`)** | `#64748B` | 页脚、编号、来源出处、占位提示 |
-| **Border/divider (`border`)** | `#16325C` | 硬直角框线、栏间粗分隔线 |
-| **Grid hairline (`grid`)** | `#CBD5E1` | 表格内部细网格线、刻度参考线 |
-| **Success (`success`)** | `#15803D` | `[已完成]` 印章、回归 `[PASS]` 状态 |
-| **Warning bg (`warning_bg`)** | `#FDECEC` | 警示条与红线底衬（极低面积使用） |
-| **Pending bg (`pending_bg`)** | `#F8FAFC` | `[待补实验]` / `[待补计算]` 虚线占位槽位底色 |
+| **Secondary bg (`secondary_bg`)** | `#F3F5F8` | 报刊信息栏、表格斑马纹、核心摘要块 |
+| **Block shade (`block_shade`)** | `#E8ECF1` | 次级硬分割区、侧栏表头底、对照底块 |
+| **Primary (`primary`)** | `#334559` | 柔和石板蓝：报头主规则、主边框、一级标题、主数据与导航印章 |
+| **Accent (`accent`)** | `#9E534F` | 暗砖红高亮：`0.75 g` 红线、硬件陷阱、SVD 零空间、`[待补实验]` 印章 |
+| **Secondary accent (`secondary_accent`)** | `#54738C` | 灰蓝：工程对比、次级数据系列、`[探索初测]` 标签、高亮框 |
+| **Body text (`text`)** | `#2B3440` | 正文主文字（与白底对比度 >11:1） |
+| **Secondary text (`text_secondary`)** | `#566170` | 图注、表注、次级说明 |
+| **Muted text (`text_muted`)** | `#747F8D` | 页脚、编号、来源出处、占位提示 |
+| **Border/divider (`border`)** | `#334559` | 硬直角框线、栏间粗分隔线 |
+| **Grid hairline (`grid`)** | `#D5DCE3` | 表格内部细网格线、刻度参考线 |
+| **Success (`success`)** | `#4E7A66` | 低饱和灰绿：`[已完成]` 印章、回归 `[PASS]` 状态 |
+| **Warning bg (`warning_bg`)** | `#F8F1F0` | 警示条与红线底衬（极低面积使用） |
+| **Pending bg (`pending_bg`)** | `#F7F8FA` | `[待补实验]` / `[待补计算]` 虚线占位槽位底色 |
 
 ---
 
@@ -226,7 +226,9 @@ Catalog read: 71 templates
 
 ---
 
-## IX. Content Outline (20 Slides · 12 min IYPT/CUPT Defense)
+## IX. Content Outline (22 Slides · v1.1 Revision, 12 min IYPT/CUPT Defense)
+
+> v1.1 修订（2026-12-29）落实全部 11 条用户批注：全套低饱和度配色重算并重渲染 6 张公式 PNG；P01 缩短主标题并移除副标题；P03 / P06 大幅提高图表占比；P04 替换为仓库 `cad_v4r4_overview.png` 3D 装配总览图；旧 P08 拆分为新 P08（保接触起振吸引域）与新 P09（滞回双稳与撤除 Hopf）；旧 P09 拆分为新 P10（P0-2 接触平滑排雷）与新 P11（S0 顺序差分消融与弯曲必要性）；原 P10–P20 顺延为 P12–P22 并同步更新页码与交叉引用。
 
 ### Cover
 #### Slide 01 - 封面｜粉笔虚线（Chalk Trick）最终汇报初版
