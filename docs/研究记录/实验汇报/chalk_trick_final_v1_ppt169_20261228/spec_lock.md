@@ -11,12 +11,12 @@
 
 ## colors
 - bg: #FFFFFF
-- secondary_bg: #F3F6F8
-- block_shade: #E6ECF0
-- primary: #1F2933
+- secondary_bg: #EEF4F7
+- block_shade: #E4EDF2
+- primary: #2E6B8A
 - accent: #C05227
-- secondary_accent: #146E9E
-- text: #1F2933
+- secondary_accent: #2E6B8A
+- text: #3D4B57
 - text_secondary: #5C6F7E
 - text_muted: #7A8B99
 - border: #CFD8DF

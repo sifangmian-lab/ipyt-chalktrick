@@ -1,58 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
   <g id="bg-canvas">
     <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
-    <rect x="0" y="0" width="1280" height="5" fill="#1F2933" />
+    <rect x="0" y="0" width="1280" height="5" fill="#2E6B8A" />
   </g>
 
   <g id="p03-header">
-    <rect x="36" y="13" width="84" height="24" fill="#1F2933" />
+    <rect x="36" y="13" width="84" height="24" fill="#2E6B8A" />
     <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 01</text>
-    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">早期探索性观测与测量陷阱暴露</text>
-    <rect x="1086" y="13" width="82" height="24" fill="#146E9E" />
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">早期探索性观测与测量陷阱暴露</text>
+    <rect x="1086" y="13" width="82" height="24" fill="#2E6B8A" />
     <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">探索初测</text>
     <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
-    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">03 / 22</text>
-    <line x1="36" y1="45" x2="1244" y2="45" stroke="#1F2933" stroke-width="2" />
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">03 / 22</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#2E6B8A" stroke-width="1.5" />
   </g>
 
   <g id="p03-title">
-    <text x="36" y="80" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#1F2933">早期初测引出数量级线索，更率先暴露四类致命测量陷阱</text>
+    <text x="36" y="80" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#2E6B8A">早期初测引出数量级线索，更率先暴露四类致命测量陷阱</text>
     <text x="36" y="104" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#5C6F7E">严正界定：以下均为早期口述或无同步手绘预实验，不可替代受控实验结论，但直接指导仪器与检峰设计。</text>
     <line x1="36" y1="114" x2="1244" y2="114" stroke="#DDE4EA" stroke-width="1" />
   </g>
 
   <g id="p03-figures">
     <rect x="36" y="124" width="678" height="354" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
-    <rect x="36" y="124" width="678" height="26" fill="#E6ECF0" />
-    <line x1="36" y1="150" x2="714" y2="150" stroke="#1F2933" stroke-width="1.5" />
-    <text x="48" y="142" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">FIG A · 2026-10-29 手绘配对录音与笔痕脉冲对照（exp-audio-marks · 非恒速仅作可行性线索）</text>
+    <rect x="36" y="124" width="678" height="26" fill="#E4EDF2" />
+    <line x1="36" y1="150" x2="714" y2="150" stroke="#2E6B8A" stroke-width="1.5" />
+    <text x="48" y="142" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">FIG A · 2026-10-29 手绘配对录音与笔痕脉冲对照（exp-audio-marks · 非恒速仅作可行性线索）</text>
     <image href="../images/exp_audio_marks.png" x="59" y="156" width="632" height="316" preserveAspectRatio="xMidYMid meet" />
 
     <rect x="730" y="124" width="514" height="354" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
-    <rect x="730" y="124" width="514" height="26" fill="#E6ECF0" />
-    <line x1="730" y1="150" x2="1244" y2="150" stroke="#1F2933" stroke-width="1.5" />
-    <text x="742" y="142" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">FIG B · E6 三笔画跨曝光剖面（14.48 px/mm, n=3）</text>
+    <rect x="730" y="124" width="514" height="26" fill="#E4EDF2" />
+    <line x1="730" y1="150" x2="1244" y2="150" stroke="#2E6B8A" stroke-width="1.5" />
+    <text x="742" y="142" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">FIG B · E6 三笔画跨曝光剖面（14.48 px/mm, n=3）</text>
     <image href="../images/exp_e6_profiles.png" x="750" y="156" width="474" height="316" preserveAspectRatio="xMidYMid meet" />
   </g>
 
   <g id="p03-summary-cards">
-    <rect x="36" y="490" width="291" height="126" fill="#F3F6F8" />
-    <rect x="36" y="490" width="291" height="5" fill="#146E9E" />
-    <use data-icon="tabler-outline/microscope" x="48" y="504" width="18" height="18" fill="#1F2933" stroke-width="2" />
-    <text x="72" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">1. E1 斜面静摩擦初测</text>
-    <text x="48" y="544" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">
+    <rect x="36" y="490" width="291" height="126" fill="#EEF4F7" />
+    <rect x="36" y="490" width="291" height="5" fill="#2E6B8A" />
+    <use data-icon="tabler-outline/microscope" x="48" y="504" width="18" height="18" fill="#2E6B8A" stroke-width="2" />
+    <text x="72" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">1. E1 斜面静摩擦初测</text>
+    <text x="48" y="544" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">
       <tspan x="48" dy="0">板长 60.0 cm，临界高 33.9–34.0 cm</tspan>
-      <tspan x="48" dy="20">夹逼 μₛ：<tspan font-weight="bold" fill="#1F2933">[0.6848, 0.6878]</tspan></tspan>
+      <tspan x="48" dy="20">夹逼 μₛ：<tspan font-weight="bold" fill="#2E6B8A">[0.6848, 0.6878]</tspan></tspan>
       <tspan x="48" dy="22" font-size="11" fill="#C05227">缺量具 CI → 待受控复测与老化</tspan>
     </text>
 
     <rect x="341" y="490" width="291" height="126" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
-    <rect x="341" y="490" width="291" height="5" fill="#1F2933" />
-    <use data-icon="tabler-outline/ruler-measure" x="353" y="504" width="18" height="18" fill="#1F2933" stroke-width="2" />
-    <text x="377" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">2. 粉笔实测为圆锥台</text>
-    <text x="353" y="544" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">
+    <rect x="341" y="490" width="291" height="5" fill="#2E6B8A" />
+    <use data-icon="tabler-outline/ruler-measure" x="353" y="504" width="18" height="18" fill="#2E6B8A" stroke-width="2" />
+    <text x="377" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">2. 粉笔实测为圆锥台</text>
+    <text x="353" y="544" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">
       <tspan x="353" dy="0">10.845 → 8.185 mm，L = 78.54 mm</tspan>
-      <tspan x="353" dy="20">抗弯刚度达名义 Ø7 圆柱 <tspan font-weight="bold" fill="#1F2933">8.44×</tspan></tspan>
+      <tspan x="353" dy="20">抗弯刚度达名义 Ø7 圆柱 <tspan font-weight="bold" fill="#2E6B8A">8.44×</tspan></tspan>
       <tspan x="353" dy="22" font-size="11" fill="#5C6F7E">直接推动后续 G2a 圆锥建模</tspan>
     </text>
 
@@ -60,20 +60,20 @@
     <rect x="646" y="490" width="291" height="5" fill="#C05227" />
     <use data-icon="tabler-outline/volume" x="658" y="504" width="18" height="18" fill="#C05227" stroke-width="2" />
     <text x="682" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#C05227">3. 配对录音与高亮饱和</text>
-    <text x="658" y="544" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">
+    <text x="658" y="544" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">
       <tspan x="658" dy="0">29# 50.6 Hz / 30# 102.6 Hz 声峰</tspan>
       <tspan x="658" dy="20">灰度 &gt;=250 占 <tspan font-weight="bold" fill="#C05227">31%–36%</tspan></tspan>
       <tspan x="658" dy="22" font-size="11" fill="#C05227">积分与宽度相关 0.91–0.99（截断）</tspan>
     </text>
 
-    <rect x="951" y="490" width="293" height="126" fill="#F3F6F8" />
-    <rect x="951" y="490" width="293" height="5" fill="#146E9E" />
-    <use data-icon="tabler-outline/alert-triangle" x="963" y="504" width="18" height="18" fill="#146E9E" stroke-width="2" />
-    <text x="987" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">4. E6 算法敏感大于曝光</text>
-    <text x="963" y="544" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">
+    <rect x="951" y="490" width="293" height="126" fill="#EEF4F7" />
+    <rect x="951" y="490" width="293" height="5" fill="#2E6B8A" />
+    <use data-icon="tabler-outline/alert-triangle" x="963" y="504" width="18" height="18" fill="#2E6B8A" stroke-width="2" />
+    <text x="987" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">4. E6 算法敏感大于曝光</text>
+    <text x="963" y="544" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">
       <tspan x="963" dy="0">14.48 px/mm，仅 <tspan font-weight="bold">3 笔画</tspan> / 50 短痕</tspan>
       <tspan x="963" dy="20">阈值 2.43 / 基线 4.24 &gt;&gt; 曝光 0.42 px</tspan>
-      <tspan x="963" dy="22" font-size="11" fill="#146E9E">催生灰卡线性标定与盲测检峰</tspan>
+      <tspan x="963" dy="22" font-size="11" fill="#2E6B8A">催生灰卡线性标定与盲测检峰</tspan>
     </text>
   </g>
 
@@ -86,8 +86,8 @@
   </g>
 
   <g id="p03-footer">
-    <line x1="36" y1="690" x2="1244" y2="690" stroke="#1F2933" stroke-width="1" />
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.2 · develop @ 96d2d3e</text>
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.3 · develop @ 96d2d3e</text>
     <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：E1 斜面静摩擦(10-29) · 粉笔实测 · E5E6 · E6-20261113-profiles</text>
   </g>
 </svg>

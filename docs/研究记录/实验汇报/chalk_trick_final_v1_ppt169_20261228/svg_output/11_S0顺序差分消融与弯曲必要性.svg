@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
   <g id="bg-canvas">
     <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
-    <rect x="0" y="0" width="1280" height="5" fill="#1F2933" />
+    <rect x="0" y="0" width="1280" height="5" fill="#2E6B8A" />
   </g>
 
   <g id="p11-header">
-    <rect x="36" y="13" width="84" height="24" fill="#1F2933" />
+    <rect x="36" y="13" width="84" height="24" fill="#2E6B8A" />
     <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 03</text>
-    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">S0 顺序差分消融与粉笔弯曲必要性检验</text>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">S0 顺序差分消融与粉笔弯曲必要性检验</text>
     <rect x="1086" y="13" width="82" height="24" fill="#2A8278" />
     <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">已完成</text>
     <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
-    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">11 / 22</text>
-    <line x1="36" y1="45" x2="1244" y2="45" stroke="#1F2933" stroke-width="2" />
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">11 / 22</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#2E6B8A" stroke-width="1.5" />
   </g>
 
   <g id="p11-title">
-    <text x="36" y="80" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#1F2933">S0 消融揭示弯曲模态并非起振必要条件（仅占顺序差分 9.8%）</text>
+    <text x="36" y="80" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#2E6B8A">S0 消融揭示弯曲模态并非起振必要条件（仅占顺序差分 9.8%）</text>
     <text x="36" y="104" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#5C6F7E">单痕基准首停提前 -47.9%（2.3636 → 1.2315 ms），0.4895 m/s 锁弯对照仍维持 3.821 ms 周期跳跃。</text>
     <line x1="36" y1="114" x2="1244" y2="114" stroke="#DDE4EA" stroke-width="1" />
   </g>
 
   <g id="chartArea">
     <rect x="36" y="130" width="604" height="326" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
-    <rect x="36" y="130" width="604" height="28" fill="#E6ECF0" />
-    <use data-icon="tabler-outline/chart-bar" x="48" y="135" width="18" height="18" fill="#1F2933" stroke-width="2" />
-    <text x="74" y="149" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">S0 首停提前 -47.9%（2.3636 → 1.2315 ms）顺序差分拆解</text>
+    <rect x="36" y="130" width="604" height="28" fill="#E4EDF2" />
+    <use data-icon="tabler-outline/chart-bar" x="48" y="135" width="18" height="18" fill="#2E6B8A" stroke-width="2" />
+    <text x="74" y="149" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">S0 首停提前 -47.9%（2.3636 → 1.2315 ms）顺序差分拆解</text>
 
-    <line x1="186" y1="186" x2="186" y2="394" stroke="#1F2933" stroke-width="2" />
+    <line x1="186" y1="186" x2="186" y2="394" stroke="#2E6B8A" stroke-width="1.5" />
     <line x1="258" y1="186" x2="258" y2="394" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
     <line x1="330" y1="186" x2="330" y2="394" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
     <line x1="402" y1="186" x2="402" y2="394" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
     <line x1="474" y1="186" x2="474" y2="394" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
     <line x1="546" y1="186" x2="546" y2="394" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
-    <line x1="186" y1="394" x2="546" y2="394" stroke="#1F2933" stroke-width="2" />
+    <line x1="186" y1="394" x2="546" y2="394" stroke="#2E6B8A" stroke-width="1.5" />
 
     <text x="186" y="416" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">0%</text>
     <text x="258" y="416" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">20%</text>
@@ -42,15 +42,15 @@
     <text x="474" y="416" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">80%</text>
     <text x="546" y="416" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">100%</text>
 
-    <text x="176" y="232" text-anchor="end" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">有限半径八点接触</text>
-    <rect x="186" y="208" width="265" height="36" fill="#E6ECF0" />
-    <text x="462" y="232" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#1F2933">73.5%</text>
+    <text x="176" y="232" text-anchor="end" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">有限半径八点接触</text>
+    <rect x="186" y="208" width="265" height="36" fill="#E4EDF2" />
+    <text x="462" y="232" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#2E6B8A">73.5%</text>
 
-    <text x="176" y="298" text-anchor="end" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">归一化刷毛内态</text>
-    <rect x="186" y="274" width="60" height="36" fill="#146E9E" />
-    <text x="256" y="298" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#146E9E">16.7%</text>
+    <text x="176" y="298" text-anchor="end" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">归一化刷毛内态</text>
+    <rect x="186" y="274" width="60" height="36" fill="#2E6B8A" />
+    <text x="256" y="298" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#2E6B8A">16.7%</text>
 
-    <text x="176" y="364" text-anchor="end" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">1 阶弯曲模态</text>
+    <text x="176" y="364" text-anchor="end" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">1 阶弯曲模态</text>
     <rect x="186" y="340" width="35" height="36" fill="#C05227" />
     <text x="231" y="364" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#C05227">9.8%（非必要条件）</text>
 
@@ -61,14 +61,14 @@
     <rect x="36" y="468" width="604" height="82" fill="#F9EFEA" />
     <rect x="36" y="468" width="8" height="82" fill="#C05227" />
     <text x="56" y="494" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#C05227">严谨性红线 #3（顺序差分路径依赖声明）</text>
-    <text x="56" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">以上比例依赖顺序差分路径且存在交叉交互项，绝不可表述为独立因果贡献率；</text>
-    <text x="56" y="538" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">且在 <tspan font-weight="bold">0.4895 m/s</tspan> 锁弯对照下仍维持 <tspan font-weight="bold" fill="#C05227">3.821 ms</tspan> 周期跳跃（vs 柔性 3.918 ms）。</text>
+    <text x="56" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">以上比例依赖顺序差分路径且存在交叉交互项，绝不可表述为独立因果贡献率；</text>
+    <text x="56" y="538" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">且在 <tspan font-weight="bold">0.4895 m/s</tspan> 锁弯对照下仍维持 <tspan font-weight="bold" fill="#C05227">3.821 ms</tspan> 周期跳跃（vs 柔性 3.918 ms）。</text>
   </g>
 
   <g id="p11-s0-figure">
     <rect x="656" y="130" width="588" height="420" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
-    <rect x="656" y="130" width="588" height="28" fill="#E6ECF0" />
-    <text x="670" y="149" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">FIG B · S0 单痕基准 v4 vs v3（首停 2.3636 → 1.2315 ms）</text>
+    <rect x="656" y="130" width="588" height="28" fill="#E4EDF2" />
+    <text x="670" y="149" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">FIG B · S0 单痕基准 v4 vs v3（首停 2.3636 → 1.2315 ms）</text>
     <image href="../images/fig_v4_s0.png" x="670" y="166" width="560" height="371" preserveAspectRatio="xMidYMid meet" />
   </g>
 
@@ -87,8 +87,8 @@
   </g>
 
   <g id="p11-footer">
-    <line x1="36" y1="690" x2="1244" y2="690" stroke="#1F2933" stroke-width="1" />
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.2 · develop @ 96d2d3e</text>
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.3 · develop @ 96d2d3e</text>
     <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：V4 全量重算 fig01 · 12-14 严谨性专项评审（红线 #3）</text>
   </g>
 </svg>

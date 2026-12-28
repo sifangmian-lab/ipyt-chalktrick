@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
   <g id="bg-canvas">
     <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
-    <rect x="0" y="0" width="1280" height="5" fill="#1F2933" />
+    <rect x="0" y="0" width="1280" height="5" fill="#2E6B8A" />
   </g>
 
   <g id="p10-header">
-    <rect x="36" y="13" width="84" height="24" fill="#1F2933" />
+    <rect x="36" y="13" width="84" height="24" fill="#2E6B8A" />
     <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 03</text>
-    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">接触平滑排雷（P0-2 审计）：拆隐患而不失核心结论</text>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">接触平滑排雷（P0-2 审计）：拆隐患而不失核心结论</text>
     <rect x="1086" y="13" width="82" height="24" fill="#2A8278" />
     <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">已完成</text>
     <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
-    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">10 / 22</text>
-    <line x1="36" y1="45" x2="1244" y2="45" stroke="#1F2933" stroke-width="2" />
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">10 / 22</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#2E6B8A" stroke-width="1.5" />
   </g>
 
   <g id="p10-title">
-    <text x="36" y="80" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#1F2933">周期虚线不是平滑假象：拆掉 rational 后周期仅偏移 +0.40%</text>
+    <text x="36" y="80" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#2E6B8A">周期虚线不是平滑假象：拆掉 rational 后周期仅偏移 +0.40%</text>
     <text x="36" y="104" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#5C6F7E">P0-2 审计如实暴露了有理平滑在极低速锁止区的倒挂隐患，同时验证了周期跳跃的物理稳健性。</text>
     <line x1="36" y1="114" x2="1244" y2="114" stroke="#DDE4EA" stroke-width="1" />
   </g>
@@ -43,10 +43,10 @@
   </g>
     <text x="86" y="520" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#C05227">隐患排雷：rational 扭曲极低速摩擦</text>
     <text x="58" y="556" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="bold" fill="#C05227">1.269 → 0.390（倒挂）</text>
-    <text x="58" y="586" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1F2933">锁止 E2 参数下，rational 平滑掩盖了低速负斜率黏滑失稳；</text>
+    <text x="58" y="586" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#3D4B57">锁止 E2 参数下，rational 平滑掩盖了低速负斜率黏滑失稳；</text>
     <text x="58" y="608" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#5C6F7E">后续锁止判别与路线 B 计算已统一切换为 hermite / step（A=1）。</text>
 
-    <rect x="650" y="488" width="594" height="136" fill="#F3F6F8" />
+    <rect x="650" y="488" width="594" height="136" fill="#EEF4F7" />
     <rect x="650" y="488" width="8" height="136" fill="#2A8278" />
     
   <g transform="translate(672.0, 504.0) scale(0.8333333333333334)" fill="none" stroke="#2A8278" stroke-width="2">
@@ -55,21 +55,21 @@
   </g>
     <text x="700" y="520" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#2A8278">稳健验证：去平滑后周期虚线仍在</text>
     <text x="672" y="556" font-family="Consolas, 'Courier New', monospace" font-size="22" font-weight="bold" fill="#2A8278">4.737 → 4.756 ms (+0.40%)</text>
-    <text x="672" y="586" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1F2933">彻底拆除平滑（采用 hermite 或硬阶跃 step，接触期 A=1）后，</text>
+    <text x="672" y="586" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#3D4B57">彻底拆除平滑（采用 hermite 或硬阶跃 step，接触期 A=1）后，</text>
     <text x="672" y="608" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#5C6F7E">名义周期跳跃与滞回结构依然稳健保留，排除数值假象。</text>
   </g>
 
   <g id="p10-takeaway">
-    <rect x="36" y="636" width="1208" height="44" fill="#F3F6F8" />
-    <rect x="36" y="636" width="8" height="44" fill="#1F2933" />
-    <text x="58" y="663" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1F2933">
-      <tspan font-weight="bold" fill="#1F2933">答辩价值（对应 Q4）：</tspan>主动坦白并修复极低速平滑隐患，同时以 +0.40% 周期偏移证明粉笔虚线周期轨道并非数值正则化人为制造。
+    <rect x="36" y="636" width="1208" height="44" fill="#EEF4F7" />
+    <rect x="36" y="636" width="8" height="44" fill="#2E6B8A" />
+    <text x="58" y="663" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#3D4B57">
+      <tspan font-weight="bold" fill="#2E6B8A">答辩价值（对应 Q4）：</tspan>主动坦白并修复极低速平滑隐患，同时以 +0.40% 周期偏移证明粉笔虚线周期轨道并非数值正则化人为制造。
     </text>
   </g>
 
   <g id="p10-footer">
-    <line x1="36" y1="690" x2="1244" y2="690" stroke="#1F2933" stroke-width="1" />
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.2 · develop @ 96d2d3e</text>
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.3 · develop @ 96d2d3e</text>
     <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：V4-P0 能量收支与接触摩擦审计(2026-12-15) fig1</text>
   </g>
 </svg>

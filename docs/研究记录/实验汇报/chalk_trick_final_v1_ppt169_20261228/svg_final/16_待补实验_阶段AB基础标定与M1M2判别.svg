@@ -8,17 +8,17 @@
   <g id="p14-header">
     <rect x="36" y="13" width="84" height="24" fill="#C05227" />
     <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 05</text>
-    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">基础标定与 M1 / M2 沉积机制判别实测（阶段 A–B）</text>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">基础标定与 M1 / M2 沉积机制判别实测（阶段 A–B）</text>
     <rect x="1086" y="13" width="82" height="24" fill="#C05227" />
     <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">待补实验</text>
     <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
-    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">16 / 22</text>
-    <line x1="36" y1="45" x2="1244" y2="45" stroke="#1F2933" stroke-width="2" />
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">16 / 22</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#2E6B8A" stroke-width="1.5" />
   </g>
 
   
   <g id="p14-title">
-    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#1F2933">阶段 A–B 基础标定与机制判别框架（严格留空待实测）</text>
+    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#2E6B8A">阶段 A–B 基础标定与机制判别框架（严格留空待实测）</text>
     <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#C05227" font-weight="bold">诚实声明：本页全部实测槽位均未执行物理测量，严禁将 P2 合成预演数据充当真实实验结果。</text>
     <line x1="36" y1="116" x2="1244" y2="116" stroke="#DDE4EA" stroke-width="1" />
   </g>
@@ -26,9 +26,9 @@
   
   <g id="p14-e3-table">
     <rect x="36" y="132" width="648" height="480" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
-    <rect x="36" y="132" width="648" height="32" fill="#E6ECF0" />
+    <rect x="36" y="132" width="648" height="32" fill="#E4EDF2" />
     
-  <g transform="translate(48.0, 139.0) scale(0.75)" fill="none" stroke="#1F2933" stroke-width="2">
+  <g transform="translate(48.0, 139.0) scale(0.75)" fill="none" stroke="#2E6B8A" stroke-width="2">
     <path d="M19.875 12c.621 0 1.125 .512 1.125 1.143v5.714c0 .631 -.504 1.143 -1.125 1.143h-15.875a1 1 0 0 1 -1 -1v-5.857c0 -.631 .504 -1.143 1.125 -1.143h15.75" />
     <path d="M9 12v2" />
     <path d="M6 12v3" />
@@ -39,15 +39,15 @@
     <path d="M3 5h18" />
     <path d="M21 3v4" />
   </g>
-    <text x="74" y="153" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">表 5.1 · 装置柔度、广义质量与粉笔材料标定（E3）</text>
+    <text x="74" y="153" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">表 5.1 · 装置柔度、广义质量与粉笔材料标定（E3）</text>
 
     
-    <rect x="37" y="165" width="646" height="36" fill="#E6ECF0" />
-    <line x1="36" y1="201" x2="684" y2="201" stroke="#1F2933" stroke-width="1.5" />
-    <text x="50" y="188" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">标定量</text>
-    <text x="242" y="188" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">Plan B 标称值</text>
+    <rect x="37" y="165" width="646" height="36" fill="#E4EDF2" />
+    <line x1="36" y1="201" x2="684" y2="201" stroke="#2E6B8A" stroke-width="1.5" />
+    <text x="50" y="188" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">标定量</text>
+    <text x="242" y="188" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">Plan B 标称值</text>
     <text x="380" y="188" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#C05227">实测均值 ± u</text>
-    <text x="562" y="188" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">标定方法与重复</text>
+    <text x="562" y="188" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">标定方法与重复</text>
 
     
     <line x1="176" y1="164" x2="176" y2="612" stroke="#DDE4EA" stroke-width="1" />
@@ -56,63 +56,63 @@
 
     
     <line x1="36" y1="259" x2="684" y2="259" stroke="#DDE4EA" stroke-width="1" />
-    <text x="50" y="235" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1F2933">kₓ (N/m)</text>
+    <text x="50" y="235" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">kₓ (N/m)</text>
     <text x="242" y="235" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#5C6F7E">144.29</text>
     <rect x="318" y="216" width="124" height="28" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="4,3" />
     <text x="380" y="235" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
-    <text x="466" y="235" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">锁 Y/θ 水平挂砝码 (n=___)</text>
+    <text x="466" y="235" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">锁 Y/θ 水平挂砝码 (n=___)</text>
 
     
-    <rect x="37" y="260" width="646" height="57" fill="#F3F6F8" />
+    <rect x="37" y="260" width="646" height="57" fill="#EEF4F7" />
     <line x1="36" y1="317" x2="684" y2="317" stroke="#DDE4EA" stroke-width="1" />
-    <text x="50" y="294" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1F2933">kᵧ (N/m)</text>
+    <text x="50" y="294" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">kᵧ (N/m)</text>
     <text x="242" y="294" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#5C6F7E">4728.0</text>
     <rect x="318" y="275" width="124" height="28" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="4,3" />
     <text x="380" y="294" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
-    <text x="466" y="294" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">锁 X/θ 竖直挂砝码测沉</text>
+    <text x="466" y="294" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">锁 X/θ 竖直挂砝码测沉</text>
 
     
     <line x1="36" y1="375" x2="684" y2="375" stroke="#DDE4EA" stroke-width="1" />
-    <text x="50" y="352" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1F2933">kθ (N·m/rad)</text>
+    <text x="50" y="352" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">kθ (N·m/rad)</text>
     <text x="242" y="352" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#5C6F7E">0.05539</text>
     <rect x="318" y="333" width="124" height="28" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="4,3" />
     <text x="380" y="352" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
-    <text x="466" y="352" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">锁 X/Y 已知力臂挂砝码</text>
+    <text x="466" y="352" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">锁 X/Y 已知力臂挂砝码</text>
 
     
-    <rect x="37" y="376" width="646" height="57" fill="#F3F6F8" />
+    <rect x="37" y="376" width="646" height="57" fill="#EEF4F7" />
     <line x1="36" y1="433" x2="684" y2="433" stroke="#DDE4EA" stroke-width="1" />
-    <text x="50" y="410" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1F2933">阻尼比 ζₓ,ζᵧ,ζθ</text>
+    <text x="50" y="410" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">阻尼比 ζₓ,ζᵧ,ζθ</text>
     <text x="242" y="410" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#5C6F7E">—</text>
     <rect x="318" y="391" width="124" height="28" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="4,3" />
     <text x="380" y="410" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
-    <text x="466" y="410" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">自由敲击衰减指数拟合</text>
+    <text x="466" y="410" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">自由敲击衰减指数拟合</text>
 
     
     <line x1="36" y1="491" x2="684" y2="491" stroke="#DDE4EA" stroke-width="1" />
-    <text x="50" y="468" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#1F2933">mₓ / mᵧ (g)</text>
+    <text x="50" y="468" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">mₓ / mᵧ (g)</text>
     <text x="242" y="468" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#5C6F7E">63.78 / 115.53</text>
     <rect x="318" y="449" width="124" height="28" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="4,3" />
     <text x="380" y="468" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
-    <text x="466" y="468" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">精密天平分件实称</text>
+    <text x="466" y="468" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">精密天平分件实称</text>
 
     
-    <rect x="37" y="492" width="646" height="57" fill="#F3F6F8" />
+    <rect x="37" y="492" width="646" height="57" fill="#EEF4F7" />
     <line x1="36" y1="549" x2="684" y2="549" stroke="#DDE4EA" stroke-width="1" />
-    <text x="50" y="526" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#1F2933">夹头惯量 I (kg·m²)</text>
+    <text x="50" y="526" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#2E6B8A">夹头惯量 I (kg·m²)</text>
     <text x="242" y="526" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#5C6F7E">6.900×10⁻⁶</text>
     <rect x="318" y="507" width="124" height="28" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="4,3" />
     <text x="380" y="526" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
-    <text x="466" y="526" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">几何称重核算 / 扭摆法</text>
+    <text x="466" y="526" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">几何称重核算 / 扭摆法</text>
 
     
-    <text x="50" y="576" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">粉笔几何与模量 E</text>
+    <text x="50" y="576" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">粉笔几何与模量 E</text>
     <text x="50" y="596" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">大/小径·长·质量·E</text>
     <text x="242" y="576" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#5C6F7E">10.845/8.185 mm</text>
     <text x="242" y="596" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#5C6F7E">L=78.54 mm</text>
     <rect x="318" y="567" width="124" height="28" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="4,3" />
     <text x="380" y="586" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
-    <text x="466" y="586" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">千分尺·天平·三点弯曲测 E</text>
+    <text x="466" y="586" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">千分尺·天平·三点弯曲测 E</text>
   </g>
 
   
@@ -127,13 +127,13 @@
   </g>
     <text x="742" y="153" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#C05227">表 5.3 · 沉积机制实测判别（同步 E2 + E6-B）</text>
 
-    <rect x="705" y="165" width="538" height="32" fill="#E6ECF0" />
-    <line x1="704" y1="197" x2="1244" y2="197" stroke="#1F2933" stroke-width="1.5" />
-    <text x="718" y="186" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#1F2933">判别指标</text>
-    <text x="896" y="186" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#1F2933">M1 预测</text>
-    <text x="996" y="186" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#1F2933">M2 预测</text>
+    <rect x="705" y="165" width="538" height="32" fill="#E4EDF2" />
+    <line x1="704" y1="197" x2="1244" y2="197" stroke="#2E6B8A" stroke-width="1.5" />
+    <text x="718" y="186" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#2E6B8A">判别指标</text>
+    <text x="896" y="186" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#2E6B8A">M1 预测</text>
+    <text x="996" y="186" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#2E6B8A">M2 预测</text>
     <text x="1110" y="186" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#C05227">实测 ± 95%CI</text>
-    <text x="1202" y="186" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#1F2933">裁决</text>
+    <text x="1202" y="186" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#2E6B8A">裁决</text>
 
     <line x1="850" y1="164" x2="850" y2="328" stroke="#DDE4EA" stroke-width="1" />
     <line x1="942" y1="164" x2="942" y2="328" stroke="#DDE4EA" stroke-width="1" />
@@ -141,21 +141,21 @@
     <line x1="1170" y1="164" x2="1170" y2="328" stroke="#DDE4EA" stroke-width="1" />
 
     <line x1="704" y1="242" x2="1244" y2="242" stroke="#DDE4EA" stroke-width="1" />
-    <text x="718" y="218" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">恒载 5 vs 50 mm/s</text>
+    <text x="718" y="218" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">恒载 5 vs 50 mm/s</text>
     <text x="718" y="234" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#5C6F7E">归一化沉积比 R5/50</text>
-    <text x="896" y="224" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#146E9E">~ 1.0</text>
+    <text x="896" y="224" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">~ 1.0</text>
     <text x="996" y="224" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#C05227">[代 μ̂(U)]</text>
     <text x="1110" y="224" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#C05227">[待填]</text>
     <text x="1207" y="224" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#C05227">[待填]</text>
 
     <line x1="704" y1="285" x2="1244" y2="285" stroke="#DDE4EA" stroke-width="1" />
-    <text x="718" y="268" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">零初载起笔形态</text>
+    <text x="718" y="268" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">零初载起笔形态</text>
     <text x="896" y="268" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#5C6F7E">[待填]</text>
-    <text x="996" y="268" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#1F2933">s² 爬坡</text>
+    <text x="996" y="268" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#3D4B57">s² 爬坡</text>
     <text x="1110" y="268" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#C05227">[待填]</text>
     <text x="1207" y="268" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#C05227">[待填]</text>
 
-    <text x="718" y="311" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">独立笔画 / 批次</text>
+    <text x="718" y="311" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">独立笔画 / 批次</text>
     <text x="896" y="311" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#7A8B99">—</text>
     <text x="996" y="311" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#7A8B99">—</text>
     <text x="1110" y="311" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#C05227">[待填]</text>
@@ -168,25 +168,25 @@
     <rect x="720" y="358" width="94" height="22" fill="#C05227" />
     <text x="767" y="373" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#FFFFFF">PENDING E-04/05</text>
     <text x="828" y="374" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#C05227">[待填：图 5.1 E1 静摩擦老化 &amp; 图 5.2 E2 扫速曲线]</text>
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="13" x="720" y="406">• 须注明温湿度、样品批次、接触次数与独立重复数（&gt;=3 次）</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="13" x="720" y="428">• 5 / 10 / 20 / 50 mm/s × &gt;=3 档载荷，附 hermite 拟合 (μₖ, vₛ) 与 95% CI</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="13" x="720" y="450">• 附零初载起笔/阶跃瞬态与独立力偶对照核查式 7 残差（表 5.2）</text><rect x="704" y="486" width="540" height="126" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="6,4" />
+    <text font-size="13" fill="#5C6F7E" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="720" y="406">• 须注明温湿度、样品批次、接触次数与独立重复数（&gt;=3 次）</text><text font-size="13" fill="#5C6F7E" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="720" y="428">• 5 / 10 / 20 / 50 mm/s × &gt;=3 档载荷，附 hermite 拟合 (μₖ, vₛ) 与 95% CI</text><text font-size="13" fill="#5C6F7E" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="720" y="450">• 附零初载起笔/阶跃瞬态与独立力偶对照核查式 7 残差（表 5.2）</text><rect x="704" y="486" width="540" height="126" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="6,4" />
     <rect x="720" y="500" width="94" height="22" fill="#C05227" />
     <text x="767" y="515" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#FFFFFF">PENDING E-05</text>
     <text x="828" y="516" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#C05227">[待填：图 5.3 E2 + E6-B 恒载 5 vs 50 mm/s 实测图]</text>
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="13" x="720" y="548">• 复用 analyze-e2e6-sync 稳滑截窗与漂移率检测</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="13" x="720" y="570">• 调用 p2-holdout-pipeline --real-data-dir 自动输出三态判别：</text><text font-family="Consolas, 'Courier New', monospace" fill="#1F2933" font-size="12" x="720" y="592">support-M2  /  support-M1  /  indistinguishable</text></g>
+    <text font-size="13" fill="#5C6F7E" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="720" y="548">• 复用 analyze-e2e6-sync 稳滑截窗与漂移率检测</text><text font-size="13" fill="#5C6F7E" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="720" y="570">• 调用 p2-holdout-pipeline --real-data-dir 自动输出三态判别：</text><text font-size="12" fill="#3D4B57" font-family="Consolas, 'Courier New', monospace" x="720" y="592">support-M2  /  support-M1  /  indistinguishable</text></g>
 
   
   <g id="p14-prereq">
-    <rect x="36" y="630" width="1208" height="50" fill="#F3F6F8" />
-    <rect x="36" y="630" width="8" height="50" fill="#1F2933" />
-    <text x="58" y="660" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#1F2933">
-      <tspan font-weight="bold" fill="#1F2933">前置依赖与验收门槛：</tspan>先完成 <tspan font-weight="bold">E-01 装机称重</tspan> 与 <tspan font-weight="bold">E-03 ADS1256 + 灰卡标定</tspan>；完成 E-02/E-04/E-05 后即刻冻结参数，触发 S-04 回代重算。
+    <rect x="36" y="630" width="1208" height="50" fill="#EEF4F7" />
+    <rect x="36" y="630" width="8" height="50" fill="#2E6B8A" />
+    <text x="58" y="660" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57">
+      <tspan font-weight="bold" fill="#2E6B8A">前置依赖与验收门槛：</tspan>先完成 <tspan font-weight="bold">E-01 装机称重</tspan> 与 <tspan font-weight="bold">E-03 ADS1256 + 灰卡标定</tspan>；完成 E-02/E-04/E-05 后即刻冻结参数，触发 S-04 回代重算。
     </text>
   </g>
 
   
   <g id="p14-footer">
-    <line x1="36" y1="690" x2="1244" y2="690" stroke="#1F2933" stroke-width="1" />
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.2 · develop @ 96d2d3e</text>
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.3 · develop @ 96d2d3e</text>
     <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">对应大纲 §5.1–5.3 · 任务 E-02 / E-04 / E-05（严禁预填合成数据）</text>
   </g>
 </svg>

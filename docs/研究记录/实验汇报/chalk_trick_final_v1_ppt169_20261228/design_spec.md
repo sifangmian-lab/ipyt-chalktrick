@@ -42,17 +42,17 @@
 
 ### Color Scheme
 
-> v1.2 按用户批注将全套配色直接对齐 15 幅统一风格科学图表与 `exp_audio_marks.png` 参考色系（`#146E9E` 海洋蓝 / `#C05227` 陶土橙红 / `#2A8278` 灰青绿 / `#1F2933` 炭墨黑 / `#DDE4EA` 细网格），显著减少彩色边框与冗余套框，并将卡片暗色顶条改为浅灰蓝/浅暖底轻量标题条。
+> v1.3 按用户批注彻底去除深黑（`#1F2933`）与高饱和深蓝（`#146E9E`）色块，改为清爽浅钢蓝学术风（主色 `#2E6B8A`、正文深石板灰 `#3D4B57`、浅底 `#EEF4F7 / #E4EDF2`、保持陶土橙 `#C05227` 与灰青绿 `#2A8278` 语义点缀），并移除 `P01` 封面装饰短条、`λ` 标号及顶底厚横条。
 
 | Role | HEX | Purpose |
 | ---- | --- | ------- |
 | **Background (`bg`)** | `#FFFFFF` | 主画布底色、数据图与公式衬底 |
-| **Secondary bg (`secondary_bg`)** | `#F3F6F8` | 无框轻量信息栏、表格斑马纹、核心摘要块 |
-| **Block shade (`block_shade`)** | `#E6ECF0` | 轻量卡片表头底、对照底块（对齐图表 `C_BG_MUTED`） |
-| **Primary (`primary`)** | `#1F2933` | 炭墨黑：主标题、报头细规则、中性锚点（对齐图表 `C_INK`） |
-| **Accent (`accent`)** | `#C05227` | 陶土橙红：红线、硬件陷阱、SVD 零空间、`[待补实验]` 标识（对齐图表 `C_TERRA`） |
-| **Secondary accent (`secondary_accent`)** | `#146E9E` | 海洋蓝：副标题、工程对比、次级数据系列、`[探索初测]` 标签（对齐图表 `C_BLUE`） |
-| **Body text (`text`)** | `#1F2933` | 正文主文字（对齐图表 `C_INK`） |
+| **Secondary bg (`secondary_bg`)** | `#EEF4F7` | 浅钢蓝雾底：无框信息栏、表格斑马纹 |
+| **Block shade (`block_shade`)** | `#E4EDF2` | 轻量卡片表头底、对照底块 |
+| **Primary (`primary`)** | `#2E6B8A` | 清爽浅钢蓝：标题、装饰条、徽章、线框与结构分割 |
+| **Accent (`accent`)** | `#C05227` | 陶土橙红：红线、硬件陷阱、SVD 零空间、`[待补实验]` 标识 |
+| **Secondary accent (`secondary_accent`)** | `#2E6B8A` | 清爽浅钢蓝（与主色统一，减少色彩割裂） |
+| **Body text (`text`)** | `#3D4B57` | 深石板灰：正文主文字（零纯黑） |
 | **Secondary text (`text_secondary`)** | `#5C6F7E` | 图注、表注、次级说明（对齐图表 `C_SLATE`） |
 | **Muted text (`text_muted`)** | `#7A8B99` | 页脚、编号、来源出处、占位提示（对齐图表 `C_GRAY_MID`） |
 | **Border/divider (`border`)** | `#CFD8DF` | 中性极细边框（对齐图表 `C_LEG_EDGE`） |
