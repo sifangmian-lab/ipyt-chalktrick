@@ -640,6 +640,80 @@ def test_cad_v4r3_heatset_audit():
     )
 
 
+# ---------------- 13. chalk-apparatus-v4r4 发厂就绪级 (严格R12 DXF + COMSOL校准 + 3D修复) 回归 ----------------
+def test_cad_v4r4_vendor_ready_audit():
+    cad_dir = ROOT / "assets" / "实验装置" / "chalk-apparatus-v4r4"
+    audit = json.loads((cad_dir / "dfm_audit_report.json").read_text(encoding="utf-8"))
+    dyn = json.loads((cad_dir / "v4r4_dynamics_crosscheck.json").read_text(encoding="utf-8"))
+    pkg_dir = cad_dir / "vendor_packages"
+
+    vpg = audit["vendor_process_groups"]
+    hs = audit["heatset_insert_14_checks"]
+    rem = audit["v4r4_cad_remediation_checks"]
+    coax = audit["coaxiality_and_bolt_head_checks"]
+    corr = audit["h03_extraction_corridor_checks"]
+    cs = audit["comsol_spring_verification"]
+    dxfs = audit["laser_etch_dxf_checks"]
+
+    dxf_ok = (
+        len(dxfs) == 9
+        and all(
+            d["strict_r12_no_insunits"]
+            and d["has_ltype_layer0_blocks"]
+            and d["crlf_only"]
+            and d["closed"]
+            and d["vol_rel_err"] < 1e-6
+            and d["freecad_import_dxf_rel_err"] < 1e-6
+            for d in dxfs
+        )
+    )
+    cs_ok = (
+        len(cs) == 6
+        and all(abs(v["error_pct"]) < 1.0 for v in cs.values())
+        and all(abs(cs[k]["error_pct"]) < 0.5 for k in ("S02", "S04", "S06"))
+    )
+    hs_ok = len(hs) == 4 and sum(v["qty"] for v in hs.values()) == 14 and all(v["passed"] for v in hs.values())
+    rem_ok = all(v["passed"] for v in rem.values()) and not rem["P02_floating_fins_eliminated"]["any_fin_present"]
+    coax_ok = all(v["m3_misaligned"] == 0 and v["m4_misaligned"] == 0 and v["head_and_hexkey_hits"] == 0 for v in coax.values())
+    corr_ok = len(corr) == 3 and all(v["clear"] and v["max_interference_mm3"] < 1e-3 for v in corr.values())
+    asm_ok = all(v["hits"] == 0 for v in audit["assembly_checks"].values())
+    zips_ok = (
+        (pkg_dir / "chalk-apparatus-v4r4_发厂包_路线B首件金属件_直发版.zip").is_file()
+        and (pkg_dir / "chalk-apparatus-v4r4_发厂包_全量金属件含路线A备用.zip").is_file()
+    )
+
+    check(
+        "CAD v4r4 发厂就绪级(9严格R12 DXF/COMSOL±0.5%/P02无飞边/P01深孔/0.80导唇/3轴拔插零撞/双发厂包)",
+        audit["passed"]
+        and audit["critical_defects"] == 0
+        and audit["high_defects"] == 0
+        and len(vpg["01_heatset_petg_pa12"]) == 5
+        and len(vpg["02_mjf_pa12"]) == 5
+        and len(vpg["03_sla_tough_resin"]) == 3
+        and len(vpg["optional_3d_backup"]) == 3
+        and dxf_ok
+        and cs_ok
+        and hs_ok
+        and rem_ok
+        and coax_ok
+        and corr_ok
+        and asm_ok
+        and zips_ok,
+        f"S02/S04/S06_err={cs['S02']['error_pct']:+.2f}%/{cs['S04']['error_pct']:+.2f}%/{cs['S06']['error_pct']:+.2f}%, lip={rem['P03_P04A_cross_pad_lips']['min_measured_lip_mm']}mm",
+    )
+
+    c0 = dyn["cases"][0]
+    check(
+        "CAD v4r4 真实广义质量×COMSOL校准刚度动力学闭环 (3工况status=2/首件盲测<2%/全<5%/闭合<1e-4)",
+        dyn["passed"]
+        and c0["case_id"] == "G2a_routeB_S02_m5deg_primary"
+        and c0["pitch_rel_err"] < 0.02
+        and all(c["status"] == 2 and c["visible_blank"] and c["pitch_rel_err"] < 0.05 for c in dyn["cases"])
+        and all(c["mech_closure_rel_err"] < 1e-4 and c["iface_closure_rel_err"] < 1e-4 for c in dyn["cases"]),
+        f"m5_pitch={c0['blind_pitch_mm']}mm (err={c0['pitch_rel_err']}), blank={c0['blank_fraction_5pct']}",
+    )
+
+
 if __name__ == "__main__":
     print("=" * 68)
     print("回归测试：v1 / v2 / v3 / v4 基准、P0/P1/P2/CAD-v4 专项审计与 I(ξ) 后处理")
@@ -656,6 +730,7 @@ if __name__ == "__main__":
     test_cad_v4_audit()
     test_cad_v4r2_dfm_audit()
     test_cad_v4r3_heatset_audit()
+    test_cad_v4r4_vendor_ready_audit()
     print("-" * 68)
     if FAIL:
         print(f"结果：{len(FAIL)} 项失败 -> {FAIL}")

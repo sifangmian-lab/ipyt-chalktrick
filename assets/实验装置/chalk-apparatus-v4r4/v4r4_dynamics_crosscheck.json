@@ -1,0 +1,68 @@
+{
+  "cad_mass_and_stiffness_inputs": {
+    "stage_mass_x_kg": 0.06172,
+    "stage_mass_y_kg": 0.11291,
+    "clamp_inertia_G2a_kg_m2": 6.4933e-06,
+    "clamp_inertia_7mm_kg_m2": 6.5113e-06,
+    "kx_n_m": 219.606,
+    "ky_n_m": 6175.627,
+    "kt_n_m_rad": 0.05539
+  },
+  "cases": [
+    {
+      "case_id": "G2a_routeB_S02_m5deg_primary",
+      "description": "v4r4 首件主推工况：G2a圆锥 + SUS301-EH 路线B(S04/S06, COMSOL校准) + S02 (U=0.14 m/s, θ=-5°, N0=0.35 N)",
+      "status": 2,
+      "cycles": 15,
+      "period_ms": 15.0094,
+      "period_cv": 0.0392,
+      "max_gap_um": 107.71,
+      "max_normal_n": 3.713,
+      "expected_ut_mm": 2.1013,
+      "blind_pitch_mm": 2.075,
+      "acf_pitch_mm": 2.1049,
+      "pitch_rel_err": 0.0125,
+      "blank_fraction_5pct": 0.823,
+      "visible_blank": true,
+      "mech_closure_rel_err": 2.336e-07,
+      "iface_closure_rel_err": 3.487e-06
+    },
+    {
+      "case_id": "G2a_routeB_S02_m10deg_check",
+      "description": "v4r4 G2a圆锥大点距对照：U=0.14 m/s, θ=-10°, N0=0.35 N",
+      "status": 2,
+      "cycles": 16,
+      "period_ms": 15.1375,
+      "period_cv": 0.0353,
+      "max_gap_um": 139.58,
+      "max_normal_n": 4.043,
+      "expected_ut_mm": 2.1192,
+      "blind_pitch_mm": 2.1,
+      "acf_pitch_mm": 2.1023,
+      "pitch_rel_err": 0.0091,
+      "blank_fraction_5pct": 0.8445,
+      "visible_blank": true,
+      "mech_closure_rel_err": 1.089e-07,
+      "iface_closure_rel_err": 6.536e-06
+    },
+    {
+      "case_id": "Cyl7mm_routeB_S02_m22p5deg",
+      "description": "v4r4 Ø7mm标准圆柱对照：U=0.14 m/s, θ=-22.5°, N0=0.65 N",
+      "status": 2,
+      "cycles": 96,
+      "period_ms": 2.5824,
+      "period_cv": 0.0131,
+      "max_gap_um": 60.02,
+      "max_normal_n": 4.6,
+      "expected_ut_mm": 0.3615,
+      "blind_pitch_mm": 0.375,
+      "acf_pitch_mm": 0.3629,
+      "pitch_rel_err": 0.0372,
+      "blank_fraction_5pct": 0.2427,
+      "visible_blank": true,
+      "mech_closure_rel_err": 1.254e-05,
+      "iface_closure_rel_err": 1.504e-05
+    }
+  ],
+  "passed": true
+}
