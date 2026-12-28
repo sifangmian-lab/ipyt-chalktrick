@@ -90,12 +90,15 @@ def build_spec_txt(out_path: Path, comsol_map: dict[str, dict]) -> None:
         "  chalk-apparatus-v4r4 金属件加工工艺与公差说明单（发厂必读 · 2026-12-28）",
         "==========================================================================",
         "",
-        "【图纸格式与单位】",
+        "【图纸格式、排版总图与单位】",
         "1. 全部 .dxf / .step 均采用毫米(mm)、1:1 比例。",
-        "2. .dxf 为严格 AutoCAD R12 (AC1009) 单一闭合多段线(POLYLINE+圆弧凸度)，无 $INSUNITS，",
-        "   含完整 LTYPE/LAYER 0/BLOCKS 段与 CRLF 换行，可直接用 AutoCAD / CAXA / CAM 打开。",
-        "   图层：CUT_OUTER(白)=外轮廓，CUT_HOLES(红)=内孔。",
-        "3. 同目录同名 .step (AP214) 与 .dxf 几何误差 < 1e-12，若贵司偏好三维可直接导 STEP。",
+        "2. 压缩包根目录提供合并《排版总图_*.dxf》（严格 AutoCAD R12 AC1009 / ANSI_936 GBK / gbcbig.shx，",
+        "   无 $INSUNITS，CRLF），已按材质+厚度分青框并按实际下单数量排齐（片簧水平放置满足沿 X 轧向）：",
+        "   - SHEET_FRAME(青框) = 材质厚度分组外框，不切割；",
+        "   - CUT_OUTER / CUT_HOLES(全部白线) = 切穿外轮廓与内部通孔（保留分层便于 CAM 先切内孔）；",
+        "   - MATERIAL_LABEL(白字) = 青框正下方材质与厚度标注，不切割。",
+        "   【请直接按根目录排版总图加工，切勿与子目录单件复核文件重复下单/重复切割！】",
+        "3. 子目录同名 .dxf 与 .step (AP214) 几何误差 < 1e-12，仅作三维/单件复核。",
         "",
         "【强制工艺与验收红线】",
         "1. 材质与硬态：S01~S06 必须为 SUS301-EH 全硬不锈钢弹簧带（HV>=430，屈服>=1150 MPa），",
@@ -166,7 +169,7 @@ def md_to_pdf(pdf_path: Path, comsol_map: dict[str, dict]) -> None:
   <div class="hdr">
     <div>
       <h1>chalk-apparatus-v4r4 金属件加工工艺与公差说明单（发厂直用版）</h1>
-      <div class="sub">单位：mm（1:1） ｜ DXF 格式：严格 AutoCAD R12 (AC1009) 闭合 POLYLINE，无 $INSUNITS ｜ 图层：CUT_OUTER(白)=外轮廓，CUT_HOLES(红)=内孔 ｜ 同名 .step (AP214) 可直接复核</div>
+      <div class="sub">单位：mm（1:1） ｜ 根目录提供按材质+厚度分框的合并《排版总图_*.dxf》（严格 R12 AC1009 / ANSI_936）：<b>青框</b>=分组框(不切)，<b>全白线</b>=切穿外轮廓与通孔，<b>白字</b>=材质标注(不切) ｜ <b>请勿与单件目录重复切割</b></div>
     </div>
     <div class="badge">2026-12-28 · 发厂定稿</div>
   </div>
@@ -265,11 +268,22 @@ def md_to_pdf(pdf_path: Path, comsol_map: dict[str, dict]) -> None:
         raise FileNotFoundError(f"未找到 Microsoft Edge: {EDGE_EXE}")
 
 
-def pack_zip(zip_path: Path, blade_stems: list[str], plate_stems: list[str], blade_arc_dir: str, comsol_map: dict[str, dict], spec_txt: Path, spec_pdf: Path, bom_name: str) -> None:
+def pack_zip(
+    zip_path: Path,
+    nested_dxf: Path,
+    blade_stems: list[str],
+    plate_stems: list[str],
+    blade_arc_dir: str,
+    comsol_map: dict[str, dict],
+    spec_txt: Path,
+    spec_pdf: Path,
+    bom_name: str,
+) -> None:
     with tempfile.TemporaryDirectory() as td:
         bom_p = Path(td) / bom_name
         build_bom_csv(bom_p, blade_stems, plate_stems, comsol_map)
         with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+            zf.write(nested_dxf, arcname=nested_dxf.name)
             zf.write(spec_txt, arcname="加工工艺与公差说明单_必读.txt")
             zf.write(spec_pdf, arcname="加工工艺与公差说明单_可打印版.pdf")
             zf.write(bom_p, arcname=bom_name)
@@ -283,6 +297,15 @@ def pack_zip(zip_path: Path, blade_stems: list[str], plate_stems: list[str], bla
 
 def main() -> None:
     OUT_PKG.mkdir(parents=True, exist_ok=True)
+    import sys as _sys
+    if str(CAD_DIR) not in _sys.path:
+        _sys.path.insert(0, str(CAD_DIR))
+    import build_nested_layout_dxf_v4r4 as nested_builder
+
+    nested_out = nested_builder.build_all()
+    nested_b: Path = nested_out["route_b_dxf"]
+    nested_all: Path = nested_out["all_dxf"]
+
     comsol_map = load_comsol_map()
     spec_txt = OUT_PKG / "加工工艺与公差说明单_必读.txt"
     spec_pdf = OUT_PKG / "加工工艺与公差说明单_可打印版.pdf"
@@ -291,8 +314,8 @@ def main() -> None:
 
     z_b = OUT_PKG / "chalk-apparatus-v4r4_发厂包_路线B首件金属件_直发版.zip"
     z_all = OUT_PKG / "chalk-apparatus-v4r4_发厂包_全量金属件含路线A备用.zip"
-    pack_zip(z_b, ROUTE_B_BLADES, PLATES_ALL, "04_etch_edm_sus301_blades_routeB", comsol_map, spec_txt, spec_pdf, "BOM_路线B首件金属件下单表.csv")
-    pack_zip(z_all, ALL_BLADES, PLATES_ALL, "04_etch_edm_sus301_blades", comsol_map, spec_txt, spec_pdf, "BOM_全量金属件含路线A备用下单表.csv")
+    pack_zip(z_b, nested_b, ROUTE_B_BLADES, PLATES_ALL, "04_etch_edm_sus301_blades_routeB", comsol_map, spec_txt, spec_pdf, "BOM_路线B首件金属件下单表.csv")
+    pack_zip(z_all, nested_all, ALL_BLADES, PLATES_ALL, "04_etch_edm_sus301_blades", comsol_map, spec_txt, spec_pdf, "BOM_全量金属件含路线A备用下单表.csv")
 
     for zp in (z_b, z_all):
         with zipfile.ZipFile(zp, "r") as zf:

@@ -682,8 +682,45 @@ def test_cad_v4r4_vendor_ready_audit():
         and (pkg_dir / "chalk-apparatus-v4r4_发厂包_全量金属件含路线A备用.zip").is_file()
     )
 
+    import zipfile as _zf
+
+    nested_specs = [
+        ("chalk-apparatus-v4r4_排版总图_路线B首件金属件.dxf", "chalk-apparatus-v4r4_发厂包_路线B首件金属件_直发版.zip", 4, 48, 98),
+        ("chalk-apparatus-v4r4_排版总图_全量金属件含路线A备用.dxf", "chalk-apparatus-v4r4_发厂包_全量金属件含路线A备用.zip", 6, 62, 142),
+    ]
+    nested_ok = True
+    for dxf_name, zip_name, exp_frames, exp_parts, exp_holes in nested_specs:
+        dxf_p = pkg_dir / dxf_name
+        zip_p = pkg_dir / zip_name
+        if not dxf_p.is_file() or not zip_p.is_file():
+            nested_ok = False
+            break
+        raw_b = dxf_p.read_bytes()
+        crlf_n = raw_b.count(b"\r\n")
+        if crlf_n == 0 or raw_b.count(b"\n") != crlf_n or raw_b.count(b"\r") != crlf_n:
+            nested_ok = False
+            break
+        lines = raw_b.decode("gbk").splitlines()
+        if "$INSUNITS" in lines or "AC1009" not in lines or "ANSI_936" not in lines:
+            nested_ok = False
+            break
+        n_fr = n_pt = n_hl = 0
+        for idx in range(0, len(lines) - 3, 2):
+            if lines[idx] == "0" and lines[idx + 1] == "POLYLINE" and lines[idx + 2] == "8":
+                if lines[idx + 3] == "SHEET_FRAME":
+                    n_fr += 1
+                elif lines[idx + 3] == "CUT_OUTER":
+                    n_pt += 1
+            elif lines[idx] == "0" and lines[idx + 1] == "CIRCLE" and lines[idx + 2] == "8" and lines[idx + 3] == "CUT_HOLES":
+                n_hl += 1
+        with _zf.ZipFile(zip_p, "r") as zf_in:
+            in_zip = dxf_name in zf_in.namelist()
+        if (n_fr, n_pt, n_hl) != (exp_frames, exp_parts, exp_holes) or not in_zip:
+            nested_ok = False
+            break
+
     check(
-        "CAD v4r4 发厂就绪级(9严格R12 DXF/COMSOL±0.5%/P02无飞边/P01深孔/0.80导唇/3轴拔插零撞/双发厂包)",
+        "CAD v4r4 发厂就绪级(9严格R12 DXF/COMSOL±0.5%/P02无飞边/P01深孔/0.80导唇/3轴拔插零撞/双排版总图&发厂包)",
         audit["passed"]
         and audit["critical_defects"] == 0
         and audit["high_defects"] == 0
@@ -698,8 +735,9 @@ def test_cad_v4r4_vendor_ready_audit():
         and coax_ok
         and corr_ok
         and asm_ok
-        and zips_ok,
-        f"S02/S04/S06_err={cs['S02']['error_pct']:+.2f}%/{cs['S04']['error_pct']:+.2f}%/{cs['S06']['error_pct']:+.2f}%, lip={rem['P03_P04A_cross_pad_lips']['min_measured_lip_mm']}mm",
+        and zips_ok
+        and nested_ok,
+        f"S02/S04/S06_err={cs['S02']['error_pct']:+.2f}%/{cs['S04']['error_pct']:+.2f}%/{cs['S06']['error_pct']:+.2f}%, lip={rem['P03_P04A_cross_pad_lips']['min_measured_lip_mm']}mm, nested_ok={nested_ok}",
     )
 
     c0 = dyn["cases"][0]
