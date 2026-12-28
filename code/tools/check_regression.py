@@ -752,6 +752,103 @@ def test_cad_v4r4_vendor_ready_audit():
     )
 
 
+def test_cad_v4r4_budget_100rmb_package():
+    import zipfile as _zf
+    import pymupdf
+
+    bdir = ROOT / "assets" / "实验装置" / "chalk-apparatus-v4r4" / "budget_100rmb"
+    guide_md = ROOT / "docs" / "实验指导" / "chalk-apparatus-v4r4_百元极限降本制作与下单方案_2026-12-28.md"
+    dyn_p = bdir / "budget_100rmb_dynamics_crosscheck.json"
+    pdf_p = bdir / "v4r4_百元版_片簧1比1裁剪冲孔纸模_A4实际大小打印.pdf"
+    csv_p = bdir / "BOM_百元极限降本采购清单.csv"
+    png1_p = bdir / "views_budget_01_diy_template_preview.png"
+    png2_p = bdir / "views_budget_02_minimal_wire_edm_dxf.png"
+    files_ok = all(p.is_file() and p.stat().st_size > 0 for p in (guide_md, dyn_p, pdf_p, csv_p, png1_p, png2_p))
+
+    pdf_ok = False
+    pdf_dim_txt = "missing"
+    if pdf_p.is_file():
+        doc = pymupdf.open(pdf_p)
+        w_mm = doc[0].rect.width * 25.4 / 72.0
+        h_mm = doc[0].rect.height * 25.4 / 72.0
+        pdf_ok = doc.page_count == 1 and abs(w_mm - 297.0) <= 1.0 and abs(h_mm - 210.0) <= 1.0
+        pdf_dim_txt = f"{w_mm:.1f}x{h_mm:.1f}mm({doc.page_count}p)"
+        doc.close()
+
+    dxf_specs = [
+        ("v4r4_百元版_极简仅S06快走丝叠切_6片.dxf", 1, 6, 12),
+        ("v4r4_百元版_精简三组片簧快走丝叠切_11片.dxf", 2, 11, 32),
+    ]
+    dxf_ok = True
+    for dxf_name, exp_fr, exp_pt, exp_hl in dxf_specs:
+        dp = bdir / dxf_name
+        if not dp.is_file():
+            dxf_ok = False
+            break
+        raw_b = dp.read_bytes()
+        crlf_n = raw_b.count(b"\r\n")
+        if crlf_n == 0 or raw_b.count(b"\n") != crlf_n or raw_b.count(b"\r") != crlf_n:
+            dxf_ok = False
+            break
+        lines = raw_b.decode("gbk").splitlines()
+        if "$INSUNITS" in lines or "AC1009" not in lines or "ANSI_936" not in lines:
+            dxf_ok = False
+            break
+        n_fr = n_pt = n_hl = 0
+        for idx in range(0, len(lines) - 3, 2):
+            if lines[idx] == "0" and lines[idx + 1] == "POLYLINE" and lines[idx + 2] == "8":
+                if lines[idx + 3] == "SHEET_FRAME":
+                    n_fr += 1
+                elif lines[idx + 3] == "CUT_OUTER":
+                    n_pt += 1
+            elif lines[idx] == "0" and lines[idx + 1] == "CIRCLE" and lines[idx + 2] == "8" and lines[idx + 3] == "CUT_HOLES":
+                n_hl += 1
+        if (n_fr, n_pt, n_hl) != (exp_fr, exp_pt, exp_hl):
+            dxf_ok = False
+            break
+
+    zip_specs = [
+        ("01_FDM自打包_PETG_含P05P06P07塑料压板垫片.zip", 12),
+        ("02_嘉立创SLA外发精件包_仅3种4件_约35元.zip", 7),
+        ("03_快走丝极简片簧发厂包_备选升级.zip", 9),
+    ]
+    zips_ok = True
+    for zn, exp_cnt in zip_specs:
+        zp = bdir / zn
+        if not zp.is_file():
+            zips_ok = False
+            break
+        with _zf.ZipFile(zp, "r") as zf_in:
+            infos = [i for i in zf_in.infolist() if not i.is_dir()]
+            if zf_in.testzip() is not None or len(infos) != exp_cnt or any(i.file_size <= 0 for i in infos):
+                zips_ok = False
+                break
+
+    dyn = json.loads(dyn_p.read_text(encoding="utf-8"))
+    primary_ids = {"TrackA_DIY_G2a_m5deg", "TrackB_S06EDM_G2a_m5deg", "TrackC_3BladeEDM_G2a_m5deg"}
+    prim = [c for c in dyn["cases"] if c["case_id"] in primary_ids]
+    dyn_ok = (
+        bool(dyn["passed"])
+        and len(prim) == 3
+        and all(
+            c["status"] == 2
+            and c["visible_blank"]
+            and c["blank_fraction_5pct"] > 0.50
+            and c["pitch_rel_err"] is not None
+            and c["pitch_rel_err"] < 0.05
+            and c["mech_closure_rel_err"] < 1e-4
+            and c["iface_closure_rel_err"] < 1e-4
+            for c in prim
+        )
+    )
+    ca = next(c for c in prim if c["case_id"] == "TrackA_DIY_G2a_m5deg")
+    check(
+        "CAD v4r4 百元极限降本包 (1:1纸模PDF/2极简R12 DXF/3直用ZIP/A-B-C三轨-5°动力学闭环)",
+        files_ok and pdf_ok and dxf_ok and zips_ok and dyn_ok,
+        f"pdf={pdf_dim_txt}, TrackA_pitch={ca['blind_pitch_mm']}mm(err={ca['pitch_rel_err']},b5={ca['blank_fraction_5pct']}), dxf={dxf_ok}, zips={zips_ok}",
+    )
+
+
 if __name__ == "__main__":
     print("=" * 68)
     print("回归测试：v1 / v2 / v3 / v4 基准、P0/P1/P2/CAD-v4 专项审计与 I(ξ) 后处理")
@@ -769,6 +866,7 @@ if __name__ == "__main__":
     test_cad_v4r2_dfm_audit()
     test_cad_v4r3_heatset_audit()
     test_cad_v4r4_vendor_ready_audit()
+    test_cad_v4r4_budget_100rmb_package()
     print("-" * 68)
     if FAIL:
         print(f"结果：{len(FAIL)} 项失败 -> {FAIL}")

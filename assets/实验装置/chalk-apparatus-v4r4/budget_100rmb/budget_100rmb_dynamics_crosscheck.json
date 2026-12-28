@@ -1,0 +1,180 @@
+{
+  "model_basis": "chalk-apparatus-v4r4 (zero CAD edit) + budget material substitution",
+  "solver_settings": {
+    "horizon_s": 0.6,
+    "settled_from_s": 0.35,
+    "max_step_s": 8e-06,
+    "rtol": 1e-07
+  },
+  "component_masses_g": {
+    "P01_PETG_solid": 50.55,
+    "P02_PETG_80pct": 33.68,
+    "P03_PETG_80pct": 21.37,
+    "P04A_SLA": 10.31,
+    "P04B_SLA": 4.91,
+    "P04C_SLA": 1.38,
+    "P04D_SLA": 2.12,
+    "P05_raw_PETG": 0.56,
+    "P05_with_2xM3_washer": 0.86,
+    "P06_raw_PETG": 0.18,
+    "P06_with_1xM3_washer": 0.33,
+    "clamp_total_with_hw_g": 27.15
+  },
+  "generalized_mass": {
+    "stage_mass_x_kg": 0.06438,
+    "stage_mass_y_kg": 0.11612,
+    "clamp_inertia_G2a_kg_m2": 6.9e-06,
+    "clamp_inertia_7mm_kg_m2": 6.918e-06,
+    "gravity_sag_mm": {
+      "TrackA_B_ky4728": 0.2675,
+      "TrackC_ky6176": 0.2048
+    },
+    "suspended_resonance_hz": {
+      "suspended_total_mass_g": 185.93,
+      "with_10N_beam_k50kNm": 82.53,
+      "with_P10B_PETG_bypass": 273.2
+    }
+  },
+  "track_stiffness": {
+    "TrackA_DIY_rect": {
+      "kx_n_m": 147.75,
+      "ky_n_m": 4728.0,
+      "ky_12p7_feeler_n_m": 5003.8,
+      "kt_formula_n_m_rad": 0.06808,
+      "kt_scaled_from_v4r4_n_m_rad": 0.06809,
+      "kt_used_n_m_rad": 0.06808
+    },
+    "TrackB_S06_EDM": {
+      "kx_n_m": 144.287,
+      "ky_n_m": 4728.0,
+      "kt_n_m_rad": 0.05539
+    },
+    "TrackC_3Blade_EDM": {
+      "kx_n_m": 219.606,
+      "ky_n_m": 6175.627,
+      "kt_n_m_rad": 0.05539
+    }
+  },
+  "trackA_stress_and_safety": {
+    "X_0p12x24_at_3p5mm_MPa": 107.7,
+    "X_safety_factor": 10.67,
+    "Y_0p50x12_at_2p0mm_MPa": 236.4,
+    "Y_0p50x12_at_2p5mm_lim_MPa": 295.5,
+    "Y_safety_factor_at_2p0mm": 4.86,
+    "Y_safety_factor_at_2p5mm": 3.89,
+    "Y_force_at_2p0mm_N": 9.46,
+    "theta_0p12x9_at_6p0deg_MPa": 165.0,
+    "theta_0p12x9_at_8p8deg_lim_MPa": 242.1,
+    "theta_safety_factor_at_6p0deg": 6.97,
+    "theta_safety_factor_at_8p8deg": 4.75
+  },
+  "cases": [
+    {
+      "case_id": "TrackA_DIY_G2a_m5deg",
+      "description": "主推 A 轨（纯 DIY 矩形 0.12 mm X/θ + 12×0.50 mm 免孔 Y）· G2a @ -5°",
+      "kx_n_m": 147.75,
+      "ky_n_m": 4728.0,
+      "kt_n_m_rad": 0.06808,
+      "status": 2,
+      "cycles": 16,
+      "period_ms": 15.4045,
+      "period_cv": 0.0451,
+      "max_gap_um": 108.62,
+      "max_normal_n": 3.934,
+      "expected_ut_mm": 2.1566,
+      "blind_pitch_mm": 2.1625,
+      "acf_pitch_mm": 2.1708,
+      "pitch_rel_err": 0.0027,
+      "blank_fraction_5pct": 0.8287,
+      "visible_blank": true,
+      "mech_closure_rel_err": 3.186e-07,
+      "iface_closure_rel_err": 3.33e-06
+    },
+    {
+      "case_id": "TrackA_DIY_G2a_m10deg",
+      "description": "对照 A 轨 · G2a @ -10°（检验大倾角周期稳定性）",
+      "kx_n_m": 147.75,
+      "ky_n_m": 4728.0,
+      "kt_n_m_rad": 0.06808,
+      "status": 2,
+      "cycles": 15,
+      "period_ms": 15.3388,
+      "period_cv": 0.0472,
+      "max_gap_um": 135.61,
+      "max_normal_n": 4.167,
+      "expected_ut_mm": 2.1474,
+      "blind_pitch_mm": 2.175,
+      "acf_pitch_mm": 2.1433,
+      "pitch_rel_err": 0.0128,
+      "blank_fraction_5pct": 0.8439,
+      "visible_blank": true,
+      "mech_closure_rel_err": 2.911e-07,
+      "iface_closure_rel_err": 5.908e-06
+    },
+    {
+      "case_id": "TrackA_DIY_Cyl7mm_m22p5deg",
+      "description": "对照 A 轨 · Ø7 mm 圆柱粉笔 @ -22.5° (N0=0.65 N)",
+      "kx_n_m": 147.75,
+      "ky_n_m": 4728.0,
+      "kt_n_m_rad": 0.06808,
+      "status": 2,
+      "cycles": 96,
+      "period_ms": 2.5893,
+      "period_cv": 0.0146,
+      "max_gap_um": 60.64,
+      "max_normal_n": 4.589,
+      "expected_ut_mm": 0.3625,
+      "blind_pitch_mm": 0.375,
+      "acf_pitch_mm": 0.3666,
+      "pitch_rel_err": 0.0345,
+      "blank_fraction_5pct": 0.2529,
+      "visible_blank": true,
+      "mech_closure_rel_err": 1.18e-05,
+      "iface_closure_rel_err": 1.369e-05
+    },
+    {
+      "case_id": "TrackB_S06EDM_G2a_m5deg",
+      "description": "备选 B 轨（12×0.15 X + 12×0.50 Y + S06 快走丝）· G2a @ -5°",
+      "kx_n_m": 144.287,
+      "ky_n_m": 4728.0,
+      "kt_n_m_rad": 0.05539,
+      "status": 2,
+      "cycles": 15,
+      "period_ms": 15.7416,
+      "period_cv": 0.0416,
+      "max_gap_um": 111.57,
+      "max_normal_n": 3.761,
+      "expected_ut_mm": 2.2038,
+      "blind_pitch_mm": 2.175,
+      "acf_pitch_mm": 2.2169,
+      "pitch_rel_err": 0.0131,
+      "blank_fraction_5pct": 0.8318,
+      "visible_blank": true,
+      "mech_closure_rel_err": 6.204e-08,
+      "iface_closure_rel_err": 3.3e-06
+    },
+    {
+      "case_id": "TrackC_3BladeEDM_G2a_m5deg",
+      "description": "备选 C 轨（精简三组快走丝 S04/S06/S02 + 塑料压板）· G2a @ -5°",
+      "kx_n_m": 219.606,
+      "ky_n_m": 6175.627,
+      "kt_n_m_rad": 0.05539,
+      "status": 2,
+      "cycles": 15,
+      "period_ms": 15.3631,
+      "period_cv": 0.0361,
+      "max_gap_um": 112.08,
+      "max_normal_n": 3.769,
+      "expected_ut_mm": 2.1508,
+      "blind_pitch_mm": 2.125,
+      "acf_pitch_mm": 2.1468,
+      "pitch_rel_err": 0.012,
+      "blank_fraction_5pct": 0.8258,
+      "visible_blank": true,
+      "mech_closure_rel_err": 1.645e-07,
+      "iface_closure_rel_err": 3.446e-06
+    }
+  ],
+  "primary_cases_passed": true,
+  "passed": true
+}
