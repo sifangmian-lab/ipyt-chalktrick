@@ -11,19 +11,19 @@
 
 ## colors
 - bg: #FFFFFF
-- secondary_bg: #F3F5F8
-- block_shade: #E8ECF1
-- primary: #334559
-- accent: #9E534F
-- secondary_accent: #54738C
-- text: #2B3440
-- text_secondary: #566170
-- text_muted: #747F8D
-- border: #334559
-- grid: #D5DCE3
-- success: #4E7A66
-- warning_bg: #F8F1F0
-- pending_bg: #F7F8FA
+- secondary_bg: #F3F6F8
+- block_shade: #E6ECF0
+- primary: #1F2933
+- accent: #C05227
+- secondary_accent: #146E9E
+- text: #1F2933
+- text_secondary: #5C6F7E
+- text_muted: #7A8B99
+- border: #CFD8DF
+- grid: #DDE4EA
+- success: #2A8278
+- warning_bg: #F9EFEA
+- pending_bg: #F7F9FA
 
 ## typography
 - font_family: Arial, "Microsoft YaHei", "PingFang SC", sans-serif

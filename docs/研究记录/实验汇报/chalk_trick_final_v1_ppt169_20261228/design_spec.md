@@ -42,24 +42,24 @@
 
 ### Color Scheme
 
-> v1.1 按用户批注全套统一降低饱和度（柔和石板蓝、暗砖红、低饱和灰绿），保持白底 `#FFFFFF` 以适配实验/仿真白底图；全稿严格锁定以下 14 个色值。
+> v1.2 按用户批注将全套配色直接对齐 15 幅统一风格科学图表与 `exp_audio_marks.png` 参考色系（`#146E9E` 海洋蓝 / `#C05227` 陶土橙红 / `#2A8278` 灰青绿 / `#1F2933` 炭墨黑 / `#DDE4EA` 细网格），显著减少彩色边框与冗余套框，并将卡片暗色顶条改为浅灰蓝/浅暖底轻量标题条。
 
 | Role | HEX | Purpose |
 | ---- | --- | ------- |
 | **Background (`bg`)** | `#FFFFFF` | 主画布底色、数据图与公式衬底 |
-| **Secondary bg (`secondary_bg`)** | `#F3F5F8` | 报刊信息栏、表格斑马纹、核心摘要块 |
-| **Block shade (`block_shade`)** | `#E8ECF1` | 次级硬分割区、侧栏表头底、对照底块 |
-| **Primary (`primary`)** | `#334559` | 柔和石板蓝：报头主规则、主边框、一级标题、主数据与导航印章 |
-| **Accent (`accent`)** | `#9E534F` | 暗砖红高亮：`0.75 g` 红线、硬件陷阱、SVD 零空间、`[待补实验]` 印章 |
-| **Secondary accent (`secondary_accent`)** | `#54738C` | 灰蓝：工程对比、次级数据系列、`[探索初测]` 标签、高亮框 |
-| **Body text (`text`)** | `#2B3440` | 正文主文字（与白底对比度 >11:1） |
-| **Secondary text (`text_secondary`)** | `#566170` | 图注、表注、次级说明 |
-| **Muted text (`text_muted`)** | `#747F8D` | 页脚、编号、来源出处、占位提示 |
-| **Border/divider (`border`)** | `#334559` | 硬直角框线、栏间粗分隔线 |
-| **Grid hairline (`grid`)** | `#D5DCE3` | 表格内部细网格线、刻度参考线 |
-| **Success (`success`)** | `#4E7A66` | 低饱和灰绿：`[已完成]` 印章、回归 `[PASS]` 状态 |
-| **Warning bg (`warning_bg`)** | `#F8F1F0` | 警示条与红线底衬（极低面积使用） |
-| **Pending bg (`pending_bg`)** | `#F7F8FA` | `[待补实验]` / `[待补计算]` 虚线占位槽位底色 |
+| **Secondary bg (`secondary_bg`)** | `#F3F6F8` | 无框轻量信息栏、表格斑马纹、核心摘要块 |
+| **Block shade (`block_shade`)** | `#E6ECF0` | 轻量卡片表头底、对照底块（对齐图表 `C_BG_MUTED`） |
+| **Primary (`primary`)** | `#1F2933` | 炭墨黑：主标题、报头细规则、中性锚点（对齐图表 `C_INK`） |
+| **Accent (`accent`)** | `#C05227` | 陶土橙红：红线、硬件陷阱、SVD 零空间、`[待补实验]` 标识（对齐图表 `C_TERRA`） |
+| **Secondary accent (`secondary_accent`)** | `#146E9E` | 海洋蓝：副标题、工程对比、次级数据系列、`[探索初测]` 标签（对齐图表 `C_BLUE`） |
+| **Body text (`text`)** | `#1F2933` | 正文主文字（对齐图表 `C_INK`） |
+| **Secondary text (`text_secondary`)** | `#5C6F7E` | 图注、表注、次级说明（对齐图表 `C_SLATE`） |
+| **Muted text (`text_muted`)** | `#7A8B99` | 页脚、编号、来源出处、占位提示（对齐图表 `C_GRAY_MID`） |
+| **Border/divider (`border`)** | `#CFD8DF` | 中性极细边框（对齐图表 `C_LEG_EDGE`） |
+| **Grid hairline (`grid`)** | `#DDE4EA` | 表格内部细网格线、极浅图像框线（对齐图表 `C_GRID`） |
+| **Success (`success`)** | `#2A8278` | 灰青绿：`[已完成]` 印章、回归 `[PASS]` 状态（对齐图表 `C_TEAL`） |
+| **Warning bg (`warning_bg`)** | `#F9EFEA` | 浅陶土底衬（警示与红线块，极低面积使用） |
+| **Pending bg (`pending_bg`)** | `#F7F9FA` | `[待补实验]` / `[待补计算]` 虚线占位槽位底色 |
 
 ---
 

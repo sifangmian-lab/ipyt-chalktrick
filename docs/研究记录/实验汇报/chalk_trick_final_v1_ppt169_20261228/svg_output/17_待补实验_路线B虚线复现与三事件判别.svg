@@ -1,118 +1,118 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
   <g id="bg-canvas">
-    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
-    <rect x="0" y="0" width="1280" height="5" fill="#9E534F"/>
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="0" width="1280" height="5" fill="#C05227" />
   </g>
 
-  <!-- Masthead -->
+  
   <g id="p15-header">
-    <rect x="36" y="13" width="84" height="24" fill="#9E534F"/>
+    <rect x="36" y="13" width="84" height="24" fill="#C05227" />
     <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 06</text>
-    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#334559">受控虚线复现：路线 B 主窗口与三类边界事件</text>
-    <rect x="1086" y="13" width="82" height="24" fill="#9E534F"/>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">受控虚线复现：路线 B 主窗口与三类边界事件</text>
+    <rect x="1086" y="13" width="82" height="24" fill="#C05227" />
     <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">待补实验</text>
-    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#334559" stroke-width="1.5"/>
-    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#334559">17 / 22</text>
-    <line x1="36" y1="45" x2="1244" y2="45" stroke="#334559" stroke-width="2"/>
+    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">17 / 22</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#1F2933" stroke-width="2" />
   </g>
 
-  <!-- Assertion Title -->
+  
   <g id="p15-title">
-    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#334559">主窗口受控复现槽位：用慢动作与声学直接定位三事件</text>
-    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#566170">正面回应“纯黏滑 vs 离面 sprag-slip”文献争议——以下全部实测图与相位表严格留空，待 E-06 完成填入。</text>
-    <line x1="36" y1="116" x2="1244" y2="116" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#1F2933">主窗口受控复现槽位：用慢动作与声学直接定位三事件</text>
+    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#5C6F7E">正面回应“纯黏滑 vs 离面 sprag-slip”文献争议——以下全部实测图与相位表严格留空，待 E-06 完成填入。</text>
+    <line x1="36" y1="116" x2="1244" y2="116" stroke="#DDE4EA" stroke-width="1" />
   </g>
 
-  <!-- Top Strip: Operating Point + Formula 005 -->
+  
   <g id="p15-op-point">
-    <rect x="36" y="132" width="746" height="88" fill="#F3F5F8" stroke="#334559" stroke-width="2"/>
-    <rect x="36" y="132" width="746" height="26" fill="#334559"/>
-    <text x="50" y="150" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">LOCKED BENCHMARK OPERATING POINT · 路线 B 主窗口首测工况</text>
-    <text x="52" y="182" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#334559">G2a 圆锥粉笔 @ θ₀ = -5°   |   N₀ = 0.35 N (LZ40 Δy ~ 0.074 mm)   |   U = 0.14 m/s</text>
-    <text x="52" y="206" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#566170">仿真参考锚点（待实测验证）：周期 ~15.7 ms · 盲测点距 ~2.18 mm · 5% 干净空白 ~83.1%（Plan B）</text>
+    <rect x="36" y="132" width="746" height="88" fill="#F3F6F8" />
+    <rect x="36" y="132" width="746" height="26" fill="#E6ECF0" />
+    <text x="50" y="150" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">LOCKED BENCHMARK OPERATING POINT · 路线 B 主窗口首测工况</text>
+    <text x="52" y="182" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#1F2933">G2a 圆锥粉笔 @ θ₀ = -5°   |   N₀ = 0.35 N (LZ40 Δy ~ 0.074 mm)   |   U = 0.14 m/s</text>
+    <text x="52" y="206" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#5C6F7E">仿真参考锚点（待实测验证）：周期 ~15.7 ms · 盲测点距 ~2.18 mm · 5% 干净空白 ~83.1%（Plan B）</text>
 
-    <!-- Formula 005 box (ratio 6.32 -> 398x63) -->
-    <rect x="802" y="132" width="442" height="88" fill="#FFFFFF" stroke="#334559" stroke-width="2"/>
-    <rect x="802" y="132" width="442" height="22" fill="#54738C"/>
-    <text x="814" y="147" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#FFFFFF">CORE VERIFICATION RELATIONS</text>
-    <image href="../images/formula_005.png" x="836" y="158" width="373" height="59" preserveAspectRatio="xMidYMid meet"/>
+    
+    <rect x="802" y="132" width="442" height="88" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="802" y="132" width="442" height="22" fill="#F3F6F8" />
+    <text x="814" y="147" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#146E9E">CORE VERIFICATION RELATIONS</text>
+    <image href="../images/formula_005.png" x="836" y="158" width="373" height="59" preserveAspectRatio="xMidYMid meet" />
   </g>
 
-  <!-- 2 Large Upper Dashed Evidence Bays -->
+  
   <g id="p15-bays-top">
-    <!-- Bay 6.1 -->
-    <rect x="36" y="238" width="594" height="224" fill="#F7F8FA" stroke="#9E534F" stroke-width="2" stroke-dasharray="8,4"/>
-    <rect x="36" y="238" width="594" height="32" fill="#9E534F"/>
-    <use data-icon="tabler-outline/camera" x="48" y="245" width="18" height="18" fill="#FFFFFF" stroke-width="2"/>
-    <text x="74" y="259" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#FFFFFF">图 6.1 · [待填] 高清虚线实拍 + 零先验盲测强度剖面</text>
+    
+    <rect x="36" y="238" width="594" height="224" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="8,4" />
+    <rect x="36" y="238" width="594" height="32" fill="#F9EFEA" />
+    <use data-icon="tabler-outline/camera" x="48" y="245" width="18" height="18" fill="#C05227" stroke-width="2" />
+    <text x="74" y="259" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#C05227">图 6.1 · [待填] 高清虚线实拍 + 零先验盲测强度剖面</text>
 
-    <text x="333" y="346" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="22" font-weight="bold" fill="#9E534F">[ 待补实验 · E-06 ]</text>
-    <text x="333" y="376" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#566170">调用 peak-detection 盲测输出（严禁填入 UT 先验）</text>
-    <text x="333" y="404" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#747F8D">须标注：点距 λ  |  痕长  |  5% 空白占比  |  ACF/FFT 共识波长</text>
-    <text x="333" y="438" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#334559">验收：同平面多点尺标 + 灰卡线性响应曲线已锁定</text>
+    <text x="333" y="346" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="22" font-weight="bold" fill="#C05227">[ 待补实验 · E-06 ]</text>
+    <text x="333" y="376" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#5C6F7E">调用 peak-detection 盲测输出（严禁填入 UT 先验）</text>
+    <text x="333" y="404" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#7A8B99">须标注：点距 λ  |  痕长  |  5% 空白占比  |  ACF/FFT 共识波长</text>
+    <text x="333" y="438" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">验收：同平面多点尺标 + 灰卡线性响应曲线已锁定</text>
 
-    <!-- Bay 6.2 -->
-    <rect x="650" y="238" width="594" height="224" fill="#F7F8FA" stroke="#9E534F" stroke-width="2" stroke-dasharray="8,4"/>
-    <rect x="650" y="238" width="594" height="32" fill="#9E534F"/>
-    <use data-icon="tabler-outline/volume" x="662" y="245" width="18" height="18" fill="#FFFFFF" stroke-width="2"/>
-    <text x="688" y="259" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#FFFFFF">图 6.2 · [待填] 960 fps 侧视轨迹 + 48 kHz 声脉冲对齐</text>
+    
+    <rect x="650" y="238" width="594" height="224" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="8,4" />
+    <rect x="650" y="238" width="594" height="32" fill="#F9EFEA" />
+    <use data-icon="tabler-outline/volume" x="662" y="245" width="18" height="18" fill="#C05227" stroke-width="2" />
+    <text x="688" y="259" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#C05227">图 6.2 · [待填] 960 fps 侧视轨迹 + 48 kHz 声脉冲对齐</text>
 
-    <text x="947" y="346" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="22" font-weight="bold" fill="#9E534F">[ 待补实验 · E-06 ]</text>
-    <text x="947" y="376" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#566170">提取二维笔尖轨迹 (xₜ, yₜ) 与声学撞击峰逐周期对齐</text>
-    <text x="947" y="404" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#747F8D">直接检验：λ = U · Tₒₛc  （15.7 ms × 0.14 m/s ~ 2.2 mm）</text>
-    <text x="947" y="438" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#334559">注意：档位 2 使用 P10B 刚性旁路，不悬吊 10 N 平行梁</text>
+    <text x="947" y="346" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="22" font-weight="bold" fill="#C05227">[ 待补实验 · E-06 ]</text>
+    <text x="947" y="376" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#5C6F7E">提取二维笔尖轨迹 (xₜ, yₜ) 与声学撞击峰逐周期对齐</text>
+    <text x="947" y="404" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#7A8B99">直接检验：λ = U · Tₒₛc  （15.7 ms × 0.14 m/s ~ 2.2 mm）</text>
+    <text x="947" y="438" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">注意：档位 2 使用 P10B 刚性旁路，不悬吊 10 N 平行梁</text>
   </g>
 
-  <!-- Bottom Full-Width Table Slot: Table 6.1 Three Boundary Events -->
+  
   <g id="p15-table-slot">
-    <rect x="36" y="480" width="1208" height="198" fill="#FFFFFF" stroke="#334559" stroke-width="2"/>
-    <rect x="36" y="480" width="1208" height="30" fill="#334559"/>
-    <use data-icon="tabler-outline/flask" x="48" y="486" width="18" height="18" fill="#FFFFFF" stroke-width="2"/>
-    <text x="74" y="500" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">表 6.1 · [待填] 逐周期三类边界事件时间定位与相位关系（回应纯黏滑 vs sprag-slip 争议）</text>
+    <rect x="36" y="480" width="1208" height="198" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="36" y="480" width="1208" height="30" fill="#E6ECF0" />
+    <use data-icon="tabler-outline/flask" x="48" y="486" width="18" height="18" fill="#1F2933" stroke-width="2" />
+    <text x="74" y="500" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">表 6.1 · [待填] 逐周期三类边界事件时间定位与相位关系（回应纯黏滑 vs sprag-slip 争议）</text>
 
-    <!-- Header -->
-    <rect x="37" y="511" width="1206" height="32" fill="#E8ECF1"/>
-    <line x1="36" y1="543" x2="1244" y2="543" stroke="#334559" stroke-width="1.5"/>
-    <text x="52" y="532" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#334559">边界事件类别</text>
-    <text x="310" y="532" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#334559">直接观测量 / 判定手段</text>
-    <text x="570" y="532" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#9E534F">实测存在性</text>
-    <text x="780" y="532" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#9E534F">周期内相对相位</text>
-    <text x="1060" y="532" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#334559">物理判决意义</text>
+    
+    <rect x="37" y="511" width="1206" height="32" fill="#E6ECF0" />
+    <line x1="36" y1="543" x2="1244" y2="543" stroke="#1F2933" stroke-width="1.5" />
+    <text x="52" y="532" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">边界事件类别</text>
+    <text x="310" y="532" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">直接观测量 / 判定手段</text>
+    <text x="570" y="532" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#C05227">实测存在性</text>
+    <text x="780" y="532" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#C05227">周期内相对相位</text>
+    <text x="1060" y="532" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">物理判决意义</text>
 
-    <line x1="210" y1="510" x2="210" y2="678" stroke="#D5DCE3" stroke-width="1"/>
-    <line x1="428" y1="510" x2="428" y2="678" stroke="#D5DCE3" stroke-width="1"/>
-    <line x1="700" y1="510" x2="700" y2="678" stroke="#D5DCE3" stroke-width="1"/>
-    <line x1="870" y1="510" x2="870" y2="678" stroke="#D5DCE3" stroke-width="1"/>
+    <line x1="210" y1="510" x2="210" y2="678" stroke="#DDE4EA" stroke-width="1" />
+    <line x1="428" y1="510" x2="428" y2="678" stroke="#DDE4EA" stroke-width="1" />
+    <line x1="700" y1="510" x2="700" y2="678" stroke="#DDE4EA" stroke-width="1" />
+    <line x1="870" y1="510" x2="870" y2="678" stroke="#DDE4EA" stroke-width="1" />
 
-    <!-- Row 1 -->
-    <line x1="36" y1="588" x2="1244" y2="588" stroke="#D5DCE3" stroke-width="1"/>
-    <text x="52" y="571" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#54738C">v = 0 · 停滑 / 回划</text>
-    <text x="319" y="571" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">960 fps 笔尖 xₜ(t) 零速平台</text>
-    <text x="564" y="571" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填：是 / 否]</text>
-    <text x="785" y="571" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填：t/T]</text>
-    <text x="1057" y="571" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">判断切向黏滑是否实际发生</text>
+    
+    <line x1="36" y1="588" x2="1244" y2="588" stroke="#DDE4EA" stroke-width="1" />
+    <text x="52" y="571" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#146E9E">v = 0 · 停滑 / 回划</text>
+    <text x="319" y="571" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">960 fps 笔尖 xₜ(t) 零速平台</text>
+    <text x="564" y="571" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填：是 / 否]</text>
+    <text x="785" y="571" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填：t/T]</text>
+    <text x="1057" y="571" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">判断切向黏滑是否实际发生</text>
 
-    <!-- Row 2 -->
-    <rect x="37" y="589" width="1206" height="44" fill="#F3F5F8"/>
-    <line x1="36" y1="633" x2="1244" y2="633" stroke="#D5DCE3" stroke-width="1"/>
-    <text x="52" y="616" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#334559">N = 0 · 法向卸载</text>
-    <text x="319" y="616" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">声脉冲消失段 + 光学中断</text>
-    <text x="564" y="616" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填：间接约束]</text>
-    <text x="785" y="616" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填：t/T]</text>
-    <text x="1057" y="616" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">区分贴板零压与真实腾空</text>
+    
+    <rect x="37" y="589" width="1206" height="44" fill="#F3F6F8" />
+    <line x1="36" y1="633" x2="1244" y2="633" stroke="#DDE4EA" stroke-width="1" />
+    <text x="52" y="616" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#1F2933">N = 0 · 法向卸载</text>
+    <text x="319" y="616" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">声脉冲消失段 + 光学中断</text>
+    <text x="564" y="616" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填：间接约束]</text>
+    <text x="785" y="616" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填：t/T]</text>
+    <text x="1057" y="616" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">区分贴板零压与真实腾空</text>
 
-    <!-- Row 3 -->
-    <text x="52" y="661" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#9E534F">δ &lt; 0 · 几何开缝</text>
-    <text x="319" y="661" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">960 fps 侧视缝隙与再撞声峰</text>
-    <text x="564" y="661" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填：是 / 否]</text>
-    <text x="785" y="661" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填：t/T]</text>
-    <text x="1057" y="661" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#2B3440">检验离面碰撞 sprag-slip 机制</text>
+    
+    <text x="52" y="661" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#C05227">δ &lt; 0 · 几何开缝</text>
+    <text x="319" y="661" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">960 fps 侧视缝隙与再撞声峰</text>
+    <text x="564" y="661" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填：是 / 否]</text>
+    <text x="785" y="661" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填：t/T]</text>
+    <text x="1057" y="661" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#1F2933">检验离面碰撞 sprag-slip 机制</text>
   </g>
 
-  <!-- Footer -->
+  
   <g id="p15-footer">
-    <line x1="36" y1="690" x2="1244" y2="690" stroke="#334559" stroke-width="1"/>
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">粉笔虚线（Chalk Trick）最终汇报初版 · develop @ 96d2d3e</text>
-    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">对应大纲 §6.1 · 任务 E-06（前置：E-01, E-02）</text>
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#1F2933" stroke-width="1" />
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.2 · develop @ 96d2d3e</text>
+    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">对应大纲 §6.1 · 任务 E-06（前置：E-01, E-02）</text>
   </g>
 </svg>

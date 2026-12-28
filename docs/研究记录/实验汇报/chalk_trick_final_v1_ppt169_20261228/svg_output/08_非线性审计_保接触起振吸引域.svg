@@ -1,78 +1,77 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
   <g id="bg-canvas">
-    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
-    <rect x="0" y="0" width="1280" height="5" fill="#334559"/>
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="0" width="1280" height="5" fill="#1F2933" />
   </g>
 
   <g id="p08-header">
-    <rect x="36" y="13" width="84" height="24" fill="#334559"/>
+    <rect x="36" y="13" width="84" height="24" fill="#1F2933" />
     <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 03</text>
-    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#334559">非线性审计（1/2）：保接触二维起振吸引域（P0-3）</text>
-    <rect x="1086" y="13" width="82" height="24" fill="#4E7A66"/>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">非线性审计（1/2）：保接触二维起振吸引域（P0-3）</text>
+    <rect x="1086" y="13" width="82" height="24" fill="#2A8278" />
     <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">已完成</text>
-    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#334559" stroke-width="1.5"/>
-    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#334559">08 / 22</text>
-    <line x1="36" y1="45" x2="1244" y2="45" stroke="#334559" stroke-width="2"/>
+    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">08 / 22</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#1F2933" stroke-width="2" />
   </g>
 
   <g id="p08-title">
-    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#334559">保接触二维网格仍有 45.0% 起振：初始离板非必要亦非充分</text>
-    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#566170">P0-3 审计纠偏早期“微扰即起振”假设，在严格贴板初始条件下完整描绘了二维有限扰动吸引域。</text>
-    <line x1="36" y1="116" x2="1244" y2="116" stroke="#D5DCE3" stroke-width="1"/>
+    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#1F2933">保接触二维网格仍有 45.0% 起振：初始离板非必要亦非充分</text>
+    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#5C6F7E">P0-3 审计纠偏早期“微扰即起振”假设，在严格贴板初始条件下完整描绘了二维有限扰动吸引域。</text>
+    <line x1="36" y1="116" x2="1244" y2="116" stroke="#DDE4EA" stroke-width="1" />
   </g>
 
   <g id="p08-basin-fig">
-    <rect x="36" y="130" width="760" height="548" fill="#FFFFFF" stroke="#334559" stroke-width="2"/>
-    <rect x="36" y="130" width="760" height="28" fill="#334559"/>
-    <use data-icon="tabler-outline/git-branch" x="48" y="135" width="18" height="18" fill="#FFFFFF" stroke-width="2"/>
-    <text x="74" y="149" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">FIG A · 保接触二维起振吸引域（g₀ = -3.46 μm，25×25 网格）</text>
+    <rect x="36" y="130" width="760" height="548" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="36" y="130" width="760" height="28" fill="#E6ECF0" />
+    <use data-icon="tabler-outline/git-branch" x="48" y="135" width="18" height="18" fill="#1F2933" stroke-width="2" />
+    <text x="74" y="149" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">FIG A · 保接触二维起振吸引域（g₀ = -3.46 μm，25×25 网格）</text>
 
-    <image href="../images/fig_p0_basin.png" x="62" y="166" width="700" height="500" preserveAspectRatio="xMidYMid meet"/>
-    <rect x="62" y="166" width="700" height="500" fill="none" stroke="#D5DCE3" stroke-width="1"/>
-    <rect x="426" y="226" width="266" height="180" fill="none" stroke="#9E534F" stroke-width="2.5" stroke-dasharray="6,4"/>
-    <rect x="426" y="198" width="196" height="28" fill="#9E534F"/>
-    <text x="524" y="217" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">281 / 625 (45.0%) 起振</text>
+    <image href="../images/fig_p0_basin.png" x="62" y="166" width="700" height="500" preserveAspectRatio="xMidYMid meet" />
+    <rect x="97" y="430" width="308" height="210" fill="none" stroke="#C05227" stroke-width="2" stroke-dasharray="6,4" />
+    <rect x="343" y="405" width="128" height="22" fill="#C05227" />
+    <text x="407" y="420" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#FFFFFF">281/625 (45.0%)</text>
   </g>
 
   <g id="p08-analysis">
-    <rect x="814" y="130" width="430" height="116" fill="#F8F1F0" stroke="#9E534F" stroke-width="2"/>
-    <rect x="814" y="130" width="8" height="116" fill="#9E534F"/>
-    <use data-icon="tabler-outline/alert-triangle" x="836" y="146" width="20" height="20" fill="#9E534F" stroke-width="2"/>
-    <text x="864" y="162" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#9E534F">审计纠偏：原微扰实为大幅抬离</text>
-    <text x="836" y="192" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
-      <tspan x="836" dy="0">早期 +5.0 mrad 倾角扰动实为 <tspan font-weight="bold" fill="#9E534F">+119.17 μm</tspan></tspan>
+    <rect x="814" y="130" width="430" height="116" fill="#F9EFEA" />
+    <rect x="814" y="130" width="8" height="116" fill="#C05227" />
+    <use data-icon="tabler-outline/alert-triangle" x="836" y="146" width="20" height="20" fill="#C05227" stroke-width="2" />
+    <text x="864" y="162" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#C05227">审计纠偏：原微扰实为大幅抬离</text>
+    <text x="836" y="192" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1F2933">
+      <tspan x="836" dy="0">早期 +5.0 mrad 倾角扰动实为 <tspan font-weight="bold" fill="#C05227">+119.17 μm</tspan></tspan>
       <tspan x="836" dy="22">初始抬离板面，达几何开缝阈值 3.46 μm 的 <tspan font-weight="bold">35×</tspan>。</tspan>
     </text>
 
-    <rect x="814" y="262" width="430" height="124" fill="#F3F5F8" stroke="#334559" stroke-width="2"/>
-    <rect x="814" y="262" width="8" height="124" fill="#334559"/>
-    <text x="836" y="290" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#54738C">CONTACT-KEPT THRESHOLD (g₀ = -3.46 μm)</text>
-    <text x="836" y="324" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="22" font-weight="bold" fill="#334559">Δθ &gt;= +8.488 mrad</text>
-    <text x="836" y="352" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#2B3440">或初速 vᵧ₀ &gt;= +0.1275 m/s</text>
-    <text x="836" y="374" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#566170">25×25 保接触二维网格共 281 / 625 (45.0%) 起振</text>
+    <rect x="814" y="262" width="430" height="124" fill="#F3F6F8" />
+    <rect x="814" y="262" width="8" height="124" fill="#1F2933" />
+    <text x="836" y="290" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#146E9E">CONTACT-KEPT THRESHOLD (g₀ = -3.46 μm)</text>
+    <text x="836" y="324" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="22" font-weight="bold" fill="#1F2933">Δθ &gt;= +8.488 mrad</text>
+    <text x="836" y="352" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#1F2933">或初速 vᵧ₀ &gt;= +0.1275 m/s</text>
+    <text x="836" y="374" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#5C6F7E">25×25 保接触二维网格共 281 / 625 (45.0%) 起振</text>
 
-    <rect x="814" y="402" width="430" height="118" fill="#FFFFFF" stroke="#54738C" stroke-width="2"/>
-    <rect x="814" y="402" width="8" height="118" fill="#54738C"/>
-    <use data-icon="tabler-outline/microscope" x="836" y="418" width="20" height="20" fill="#54738C" stroke-width="2"/>
-    <text x="864" y="434" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#334559">冷启动与平滑升速对照</text>
-    <text x="836" y="464" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#2B3440">
-      <tspan x="836" dy="0">• 冷启动 / 平滑升速：<tspan font-weight="bold" fill="#4E7A66">14 / 14 组</tspan> 全部保持稳滑</tspan>
+    <rect x="814" y="402" width="430" height="118" fill="#F3F6F8" />
+    <rect x="814" y="402" width="5" height="118" fill="#146E9E" />
+    <use data-icon="tabler-outline/microscope" x="836" y="418" width="20" height="20" fill="#146E9E" stroke-width="2" />
+    <text x="864" y="434" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#1F2933">冷启动与平滑升速对照</text>
+    <text x="836" y="464" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" fill="#1F2933">
+      <tspan x="836" dy="0">• 冷启动 / 平滑升速：<tspan font-weight="bold" fill="#2A8278">14 / 14 组</tspan> 全部保持稳滑</tspan>
       <tspan x="836" dy="24">• 核心结论：初始离板既非充分条件，也非必要条件</tspan>
     </text>
 
-    <rect x="814" y="536" width="430" height="142" fill="#F7F8FA" stroke="#9E534F" stroke-width="1.5" stroke-dasharray="6,4"/>
-    <rect x="832" y="554" width="128" height="24" fill="#9E534F"/>
+    <rect x="814" y="536" width="430" height="142" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="6,4" />
+    <rect x="832" y="554" width="128" height="24" fill="#C05227" />
     <text x="896" y="570" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#FFFFFF">PENDING S-03</text>
-    <text x="832" y="606" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#9E534F">[待填：路线 B 实体质量吸引域重算]</text>
-    <text x="832" y="632" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#566170">
+    <text x="832" y="606" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#C05227">[待填：路线 B 实体质量吸引域重算]</text>
+    <text x="832" y="632" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#5C6F7E">
       <tspan x="832" dy="0">当前图为高速基准构型；路线 B + 实体随动质量</tspan>
       <tspan x="832" dy="20">+ G2a 圆锥粉笔构型重算可先用标称值启动。</tspan>
     </text>
   </g>
 
   <g id="p08-footer">
-    <line x1="36" y1="690" x2="1244" y2="690" stroke="#334559" stroke-width="1"/>
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.1 · develop @ 96d2d3e</text>
-    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">来源：V4-P0 起振吸引域与分岔审计(2026-12-15) fig1</text>
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#1F2933" stroke-width="1" />
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.2 · develop @ 96d2d3e</text>
+    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：V4-P0 起振吸引域与分岔审计(2026-12-15) fig1</text>
   </g>
 </svg>

@@ -1,55 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
   <g id="bg-canvas">
     <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
-    <rect x="0" y="0" width="1280" height="5" fill="#9E534F" />
+    <rect x="0" y="0" width="1280" height="5" fill="#C05227" />
   </g>
 
   
   <g id="p16-header">
-    <rect x="36" y="13" width="84" height="24" fill="#9E534F" />
+    <rect x="36" y="13" width="84" height="24" fill="#C05227" />
     <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 06</text>
-    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#334559">参数扫描、联合相图、滞回与整笔留出预测（阶段 C–E）</text>
-    <rect x="1086" y="13" width="82" height="24" fill="#9E534F" />
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">参数扫描、联合相图、滞回与整笔留出预测（阶段 C–E）</text>
+    <rect x="1086" y="13" width="82" height="24" fill="#C05227" />
     <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">待补实验</text>
-    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#334559" stroke-width="1.5" />
-    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#334559">18 / 22</text>
-    <line x1="36" y1="45" x2="1244" y2="45" stroke="#334559" stroke-width="2" />
+    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">18 / 22</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#1F2933" stroke-width="2" />
   </g>
 
   
   <g id="p16-title">
-    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#334559">整笔留出闭卷检验槽位：先冻结参数，再公开全部对照</text>
-    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#566170">按整条笔画或实验日划分标定组与留出组，严禁逐条调参；本页所有实测散点与 S-04 回代相图当前均严格留空。</text>
-    <line x1="36" y1="116" x2="1244" y2="116" stroke="#D5DCE3" stroke-width="1" />
+    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#1F2933">整笔留出闭卷检验槽位：先冻结参数，再公开全部对照</text>
+    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#5C6F7E">按整条笔画或实验日划分标定组与留出组，严禁逐条调参；本页所有实测散点与 S-04 回代相图当前均严格留空。</text>
+    <line x1="36" y1="116" x2="1244" y2="116" stroke="#DDE4EA" stroke-width="1" />
   </g>
 
   
   <g id="p16-scan-bays">
     
-    <rect x="36" y="134" width="388" height="218" fill="#F7F8FA" stroke="#9E534F" stroke-width="1.5" stroke-dasharray="6,4" />
-    <rect x="36" y="134" width="388" height="28" fill="#334559" />
+    <rect x="36" y="134" width="388" height="218" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="6,4" />
+    <rect x="36" y="134" width="388" height="28" fill="#E6ECF0" />
     
-  <g transform="translate(48.0, 139.0) scale(0.75)" fill="none" stroke="#FFFFFF" stroke-width="2">
+  <g transform="translate(48.0, 139.0) scale(0.75)" fill="none" stroke="#1F2933" stroke-width="2">
     <path d="M4 19l16 0" />
     <path d="M4 15l4 -6l4 2l4 -5l4 4" />
   </g>
-    <text x="74" y="153" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">图 6.3 · 单因素扫描（待填）</text>
-    <text x="230" y="232" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17" font-weight="bold" fill="#9E534F">[ 待补实验 E-07 + S-04 ]</text>
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="54" y="268">• 分别扫描 U、θ₀、N₀、L、几何与片簧刚度</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="54" y="290">• 实测散点（含独立重复误差棒）叠</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="54" y="310">  加 S-04 实测参数回代后的理论曲线</text><rect x="446" y="134" width="388" height="218" fill="#F7F8FA" stroke="#9E534F" stroke-width="1.5" stroke-dasharray="6,4" />
-    <rect x="446" y="134" width="388" height="28" fill="#54738C" />
+    <text x="74" y="153" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">图 6.3 · 单因素扫描（待填）</text>
+    <text x="230" y="232" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17" font-weight="bold" fill="#C05227">[ 待补实验 E-07 + S-04 ]</text>
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="54" y="268">• 分别扫描 U、θ₀、N₀、L、几何与片簧刚度</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="54" y="290">• 实测散点（含独立重复误差棒）叠</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="54" y="310">  加 S-04 实测参数回代后的理论曲线</text><rect x="446" y="134" width="388" height="218" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="6,4" />
+    <rect x="446" y="134" width="388" height="28" fill="#F3F6F8" />
     
-  <g transform="translate(458.0, 139.0) scale(0.75)" fill="none" stroke="#FFFFFF" stroke-width="2">
+  <g transform="translate(458.0, 139.0) scale(0.75)" fill="none" stroke="#146E9E" stroke-width="2">
     <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6" />
     <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10" />
     <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14" />
     <path d="M4 20h14" />
   </g>
-    <text x="484" y="153" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">图 6.4 · (U, θ₀, N₀) 联合相图</text>
-    <text x="640" y="232" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17" font-weight="bold" fill="#9E534F">[ 待补实验 E-07 + S-04 ]</text>
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="464" y="268">• 标注四类状态区：规整虚线 / 调制交替</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="464" y="290">  连续稳滑 / 不可行区</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="464" y="310">• 叠加实测回代理论相界，评估覆盖率</text><rect x="856" y="134" width="388" height="218" fill="#F7F8FA" stroke="#9E534F" stroke-width="1.5" stroke-dasharray="6,4" />
-    <rect x="856" y="134" width="388" height="28" fill="#9E534F" />
+    <text x="484" y="153" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#146E9E">图 6.4 · (U, θ₀, N₀) 联合相图</text>
+    <text x="640" y="232" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17" font-weight="bold" fill="#C05227">[ 待补实验 E-07 + S-04 ]</text>
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="464" y="268">• 标注四类状态区：规整虚线 / 调制交替</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="464" y="290">  连续稳滑 / 不可行区</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="464" y="310">• 叠加实测回代理论相界，评估覆盖率</text><rect x="856" y="134" width="388" height="218" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="6,4" />
+    <rect x="856" y="134" width="388" height="28" fill="#F9EFEA" />
     
-  <g transform="translate(868.0, 139.0) scale(0.75)" fill="none" stroke="#FFFFFF" stroke-width="2">
+  <g transform="translate(868.0, 139.0) scale(0.75)" fill="none" stroke="#C05227" stroke-width="2">
     <path d="M5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
     <path d="M5 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
     <path d="M15 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
@@ -57,85 +57,85 @@
     <path d="M9 18h6a2 2 0 0 0 2 -2v-5" />
     <path d="M14 14l3 -3l3 3" />
   </g>
-    <text x="894" y="153" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">图 6.5 · 滞回与起振阈值（待填）</text>
-    <text x="1050" y="232" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17" font-weight="bold" fill="#9E534F">[ 待补实验 E-07 ]</text>
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="874" y="268">• 升速 vs 降速扫描检验双稳共存带</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="874" y="290">• 主动扰动起振阈值实测记录</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="874" y="310">• 与 S-03 路线 B 吸引域预报直接对照</text></g>
+    <text x="894" y="153" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#C05227">图 6.5 · 滞回与起振阈值（待填）</text>
+    <text x="1050" y="232" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17" font-weight="bold" fill="#C05227">[ 待补实验 E-07 ]</text>
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="874" y="268">• 升速 vs 降速扫描检验双稳共存带</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="874" y="290">• 主动扰动起振阈值实测记录</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="874" y="310">• 与 S-03 路线 B 吸引域预报直接对照</text></g>
 
   
   <g id="p16-holdout-table">
-    <rect x="36" y="370" width="760" height="308" fill="#FFFFFF" stroke="#334559" stroke-width="2" />
-    <rect x="36" y="370" width="760" height="32" fill="#334559" />
+    <rect x="36" y="370" width="760" height="308" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="36" y="370" width="760" height="32" fill="#E6ECF0" />
     
-  <g transform="translate(48.0, 377.0) scale(0.75)" fill="none" stroke="#FFFFFF" stroke-width="2">
+  <g transform="translate(48.0, 377.0) scale(0.75)" fill="none" stroke="#1F2933" stroke-width="2">
     <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" />
     <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" />
     <path d="M8 11v-4a4 4 0 1 1 8 0v4" />
   </g>
-    <text x="74" y="391" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">冻结参数整笔留出正向预测表（严禁逐条调参，保留失败工况）</text>
+    <text x="74" y="391" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#1F2933">冻结参数整笔留出正向预测表（严禁逐条调参，保留失败工况）</text>
 
     
-    <rect x="37" y="403" width="758" height="36" fill="#E8ECF1" />
-    <line x1="36" y1="439" x2="796" y2="439" stroke="#334559" stroke-width="1.5" />
-    <text x="50" y="426" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#334559">留出工况（未参与拟合）</text>
-    <text x="276" y="426" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#334559">实测 T / 点距 λ</text>
-    <text x="410" y="426" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#334559">冻结预测值</text>
-    <text x="520" y="426" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#334559">相对误差</text>
-    <text x="680" y="426" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#334559">NRMSE / 异常备注</text>
+    <rect x="37" y="403" width="758" height="36" fill="#E6ECF0" />
+    <line x1="36" y1="439" x2="796" y2="439" stroke="#1F2933" stroke-width="1.5" />
+    <text x="50" y="426" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#1F2933">留出工况（未参与拟合）</text>
+    <text x="276" y="426" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#1F2933">实测 T / 点距 λ</text>
+    <text x="410" y="426" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#1F2933">冻结预测值</text>
+    <text x="520" y="426" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#1F2933">相对误差</text>
+    <text x="680" y="426" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#1F2933">NRMSE / 异常备注</text>
 
-    <line x1="210" y1="402" x2="210" y2="678" stroke="#D5DCE3" stroke-width="1" />
-    <line x1="342" y1="402" x2="342" y2="678" stroke="#D5DCE3" stroke-width="1" />
-    <line x1="472" y1="402" x2="472" y2="678" stroke="#D5DCE3" stroke-width="1" />
-    <line x1="572" y1="402" x2="572" y2="678" stroke="#D5DCE3" stroke-width="1" />
-
-    
-    <line x1="36" y1="498" x2="796" y2="498" stroke="#D5DCE3" stroke-width="1" />
-    <text x="50" y="474" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#334559">[待填：留出组 1]</text>
-    <text x="276" y="474" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
-    <text x="410" y="474" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
-    <text x="522" y="474" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
-    <text x="684" y="474" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">独立笔画 / 跨日测试</text>
+    <line x1="210" y1="402" x2="210" y2="678" stroke="#DDE4EA" stroke-width="1" />
+    <line x1="342" y1="402" x2="342" y2="678" stroke="#DDE4EA" stroke-width="1" />
+    <line x1="472" y1="402" x2="472" y2="678" stroke="#DDE4EA" stroke-width="1" />
+    <line x1="572" y1="402" x2="572" y2="678" stroke="#DDE4EA" stroke-width="1" />
 
     
-    <rect x="37" y="499" width="758" height="58" fill="#F3F5F8" />
-    <line x1="36" y1="557" x2="796" y2="557" stroke="#D5DCE3" stroke-width="1" />
-    <text x="50" y="533" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#334559">[待填：留出组 2]</text>
-    <text x="276" y="533" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
-    <text x="410" y="533" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
-    <text x="522" y="533" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
-    <text x="684" y="533" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">新速度或新倾角外推</text>
+    <line x1="36" y1="498" x2="796" y2="498" stroke="#DDE4EA" stroke-width="1" />
+    <text x="50" y="474" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">[待填：留出组 1]</text>
+    <text x="276" y="474" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
+    <text x="410" y="474" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
+    <text x="522" y="474" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
+    <text x="684" y="474" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">独立笔画 / 跨日测试</text>
 
     
-    <line x1="36" y1="617" x2="796" y2="617" stroke="#D5DCE3" stroke-width="1" />
-    <text x="50" y="593" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#54738C">高载稳滑负对照</text>
-    <text x="276" y="593" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#566170">不振荡（稳滑）</text>
-    <text x="410" y="593" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
-    <text x="522" y="593" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#747F8D">—</text>
-    <text x="684" y="593" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#566170">如实记录非振荡对照</text>
+    <rect x="37" y="499" width="758" height="58" fill="#F3F6F8" />
+    <line x1="36" y1="557" x2="796" y2="557" stroke="#DDE4EA" stroke-width="1" />
+    <text x="50" y="533" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#1F2933">[待填：留出组 2]</text>
+    <text x="276" y="533" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
+    <text x="410" y="533" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
+    <text x="522" y="533" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
+    <text x="684" y="533" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">新速度或新倾角外推</text>
 
     
-    <rect x="37" y="618" width="758" height="59" fill="#F8F1F0" />
-    <text x="50" y="652" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#9E534F">模型偏离 / 失效工况</text>
-    <text x="276" y="652" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
-    <text x="410" y="652" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
-    <text x="522" y="652" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#9E534F">[待填]</text>
-    <text x="684" y="652" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" font-weight="bold" fill="#9E534F">禁止剔除失败算例！</text>
+    <line x1="36" y1="617" x2="796" y2="617" stroke="#DDE4EA" stroke-width="1" />
+    <text x="50" y="593" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#146E9E">高载稳滑负对照</text>
+    <text x="276" y="593" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#5C6F7E">不振荡（稳滑）</text>
+    <text x="410" y="593" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
+    <text x="522" y="593" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#7A8B99">—</text>
+    <text x="684" y="593" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#5C6F7E">如实记录非振荡对照</text>
+
+    
+    <rect x="37" y="618" width="758" height="59" fill="#F9EFEA" />
+    <text x="50" y="652" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#C05227">模型偏离 / 失效工况</text>
+    <text x="276" y="652" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
+    <text x="410" y="652" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
+    <text x="522" y="652" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C05227">[待填]</text>
+    <text x="684" y="652" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" font-weight="bold" fill="#C05227">禁止剔除失败算例！</text>
   </g>
 
   
   <g id="p16-right-slots">
-    <rect x="816" y="370" width="428" height="172" fill="#F7F8FA" stroke="#9E534F" stroke-width="1.5" stroke-dasharray="6,4" />
-    <rect x="816" y="370" width="428" height="28" fill="#9E534F" />
-    <text x="830" y="389" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">图 6.6 · [待填] 实测 SVD 奇异值谱 (S-06)</text>
-    <text x="832" y="424" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#334559">四类参数可辨识性最终评级表：</text>
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="832" y="452">• 独立可辨识（报告均值 ± 95% CI）</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="832" y="474">• 仅组合可辨识（明确乘积/比值形式）</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="832" y="496">• 仅给范围 / 当前观测无信息</text><text font-family="Consolas, 'Courier New', monospace" fill="#9E534F" font-size="11" x="832" y="520">待验证预演发现的两对零空间是否被灰卡/PSF 解除</text><rect x="816" y="558" width="428" height="120" fill="#F3F5F8" stroke="#334559" stroke-width="1.5" />
-    <rect x="816" y="558" width="428" height="26" fill="#566170" />
+    <rect x="816" y="370" width="428" height="172" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="6,4" />
+    <rect x="816" y="370" width="428" height="28" fill="#F9EFEA" />
+    <text x="830" y="389" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#C05227">图 6.6 · [待填] 实测 SVD 奇异值谱 (S-06)</text>
+    <text x="832" y="424" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#1F2933">四类参数可辨识性最终评级表：</text>
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="832" y="452">• 独立可辨识（报告均值 ± 95% CI）</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="832" y="474">• 仅组合可辨识（明确乘积/比值形式）</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="832" y="496">• 仅给范围 / 当前观测无信息</text><text font-family="Consolas, 'Courier New', monospace" fill="#C05227" font-size="11" x="832" y="520">待验证预演发现的两对零空间是否被灰卡/PSF 解除</text><rect x="816" y="558" width="428" height="120" fill="#F3F6F8" />
+    <rect x="816" y="558" width="428" height="26" fill="#5C6F7E" />
     <text x="830" y="576" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#FFFFFF">OPTIONAL · 选做拓展 §6.4（视档位 3 硬件）</text>
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#2B3440" font-size="12" x="832" y="608">若具备底座压电 (fₙ &gt;= 633 Hz, 10–20 kS/s) 与</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#2B3440" font-size="12" x="832" y="628">&gt;=2000 fps 硬同步 (&lt;=0.025 ms)，补入机制 A/B 对照；</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#566170" font-size="12" x="832" y="650">否则如实列为研究局限与未来展望。</text></g>
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1F2933" font-size="12" x="832" y="608">若具备底座压电 (fₙ &gt;= 633 Hz, 10–20 kS/s) 与</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#1F2933" font-size="12" x="832" y="628">&gt;=2000 fps 硬同步 (&lt;=0.025 ms)，补入机制 A/B 对照；</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" fill="#5C6F7E" font-size="12" x="832" y="650">否则如实列为研究局限与未来展望。</text></g>
 
   
   <g id="p16-footer">
-    <line x1="36" y1="690" x2="1244" y2="690" stroke="#334559" stroke-width="1" />
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">粉笔虚线（Chalk Trick）最终汇报初版 · develop @ 96d2d3e</text>
-    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#747F8D">对应大纲 §6.2–6.4 · 任务 E-07 / S-03 / S-04 / S-06</text>
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#1F2933" stroke-width="1" />
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.2 · develop @ 96d2d3e</text>
+    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">对应大纲 §6.2–6.4 · 任务 E-07 / S-03 / S-04 / S-06</text>
   </g>
 </svg>
