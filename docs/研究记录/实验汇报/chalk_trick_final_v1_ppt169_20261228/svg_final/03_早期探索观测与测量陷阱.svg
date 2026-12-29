@@ -49,8 +49,8 @@
     <path d="M12 21a6 6 0 0 0 3.715 -10.712" />
   </g>
     <text x="72" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">1. E1 斜面静摩擦初测</text>
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57" x="48" y="544">板长 60.0 cm，临界高 33.9–34.0 cm</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57" x="48" y="564"><tspan>夹逼 μₛ：<tspan font-weight="bold" fill="#2E6B8A">[0.6848, 0.6878]</tspan></tspan>
-      </text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#C05227" x="48" y="586">缺量具 CI → 待受控复测与老化</text><rect x="341" y="490" width="291" height="126" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <text fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" x="48" y="544">板长 60.0 cm，临界高 33.9–34.0 cm</text><text fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" x="48" y="564"><tspan>夹逼 μₛ：<tspan font-weight="bold" fill="#2E6B8A">[0.6848, 0.6878]</tspan></tspan>
+      </text><text fill="#C05227" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" x="48" y="586">缺量具 CI → 待受控复测与老化</text><rect x="341" y="490" width="291" height="126" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
     <rect x="341" y="490" width="291" height="5" fill="#2E6B8A" />
     
   <g transform="translate(353.0, 504.0) scale(0.75)" fill="none" stroke="#2E6B8A" stroke-width="2">
@@ -65,8 +65,8 @@
     <path d="M21 3v4" />
   </g>
     <text x="377" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">2. 粉笔实测为圆锥台</text>
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57" x="353" y="544">10.845 → 8.185 mm，L = 78.54 mm</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57" x="353" y="564"><tspan>抗弯刚度达名义 Ø7 圆柱 <tspan font-weight="bold" fill="#2E6B8A">8.44×</tspan></tspan>
-      </text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#5C6F7E" x="353" y="586">直接推动后续 G2a 圆锥建模</text><rect x="646" y="490" width="291" height="126" fill="#F9EFEA" />
+    <text fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" x="353" y="544">10.845 → 8.185 mm，L = 78.54 mm</text><text fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" x="353" y="564"><tspan>抗弯刚度达名义 Ø7 圆柱 <tspan font-weight="bold" fill="#2E6B8A">8.44×</tspan></tspan>
+      </text><text fill="#5C6F7E" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" x="353" y="586">直接推动后续 G2a 圆锥建模</text><rect x="646" y="490" width="291" height="126" fill="#F9EFEA" />
     <rect x="646" y="490" width="291" height="5" fill="#C05227" />
     
   <g transform="translate(658.0, 504.0) scale(0.75)" fill="none" stroke="#C05227" stroke-width="2">
@@ -75,8 +75,8 @@
     <path d="M6 15h-2a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h2l3.5 -4.5a.8 .8 0 0 1 1.5 .5v14a.8 .8 0 0 1 -1.5 .5l-3.5 -4.5" />
   </g>
     <text x="682" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#C05227">3. 配对录音与高亮饱和</text>
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57" x="658" y="544">29# 50.6 Hz / 30# 102.6 Hz 声峰</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57" x="658" y="564"><tspan>灰度 &gt;=250 占 <tspan font-weight="bold" fill="#C05227">31%–36%</tspan></tspan>
-      </text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#C05227" x="658" y="586">积分与宽度相关 0.91–0.99（截断）</text><rect x="951" y="490" width="293" height="126" fill="#EEF4F7" />
+    <text fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" x="658" y="544">29# 50.6 Hz / 30# 102.6 Hz 声峰</text><text fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" x="658" y="564"><tspan>灰度 &gt;=250 占 <tspan font-weight="bold" fill="#C05227">31%–36%</tspan></tspan>
+      </text><text fill="#C05227" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" x="658" y="586">积分与宽度相关 0.91–0.99（截断）</text><rect x="951" y="490" width="293" height="126" fill="#EEF4F7" />
     <rect x="951" y="490" width="293" height="5" fill="#2E6B8A" />
     
   <g transform="translate(963.0, 504.0) scale(0.75)" fill="none" stroke="#2E6B8A" stroke-width="2">
@@ -85,8 +85,8 @@
     <path d="M12 16h.01" />
   </g>
     <text x="987" y="518" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">4. E6 算法敏感大于曝光</text>
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57" x="963" y="544"><tspan>14.48 px/mm，仅 <tspan font-weight="bold">3 笔画</tspan> / 50 短痕</tspan>
-      </text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57" x="963" y="564">阈值 2.43 / 基线 4.24 &gt;&gt; 曝光 0.42 px</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#2E6B8A" x="963" y="586">催生灰卡线性标定与盲测检峰</text></g>
+    <text fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" x="963" y="544"><tspan>14.48 px/mm，仅 <tspan font-weight="bold">3 笔画</tspan> / 50 短痕</tspan>
+      </text><text fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" x="963" y="564">阈值 2.43 / 基线 4.24 &gt;&gt; 曝光 0.42 px</text><text fill="#2E6B8A" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" x="963" y="586">催生灰卡线性标定与盲测检峰</text></g>
 
   <g id="p03-pending-slot">
     <rect x="36" y="626" width="1208" height="54" fill="#F7F9FA" stroke="#C05227" stroke-width="1" stroke-dasharray="6,4" />
@@ -98,7 +98,7 @@
 
   <g id="p03-footer">
     <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.4 · develop @ 96d2d3e</text>
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.5 · develop @ 96d2d3e</text>
     <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：E1 斜面静摩擦(10-29) · 粉笔实测 · E5E6 · E6-20261113-profiles</text>
   </g>
 </svg>

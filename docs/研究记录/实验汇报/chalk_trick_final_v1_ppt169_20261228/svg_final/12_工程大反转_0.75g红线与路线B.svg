@@ -48,9 +48,9 @@
   </g>
     <text x="580" y="162" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#2E6B8A">REVERSAL → 路线 B + 高刚度 Y 片簧 + 圆锥粉笔 G2a</text>
 
-    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#2E6B8A" x="546" y="204"><tspan>将仿真延拓至 <tspan font-weight="bold">0.60 s</tspan>（排除短窗瞬态误判）后，高速路线 A 彻底失效。</tspan>
-      </text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#2E6B8A" x="546" y="238"><tspan>低速负倾角路线 B（<tspan font-weight="bold" fill="#2E6B8A">0.14 m/s, -5°, 0.35 N</tspan>）借助低速 Stribeck 负斜率</tspan>
-      </text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#2E6B8A" x="546" y="272"><tspan>供能，加载全套实体质量仍在 600 格三维窗中获 <tspan font-weight="bold" fill="#2A8278">52 / 600 规整周期虚线</tspan>。</tspan>
+    <text fill="#2E6B8A" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" x="546" y="204"><tspan>将仿真延拓至 <tspan font-weight="bold">0.60 s</tspan>（排除短窗瞬态误判）后，高速路线 A 彻底失效。</tspan>
+      </text><text fill="#2E6B8A" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" x="546" y="238"><tspan>低速负倾角路线 B（<tspan font-weight="bold" fill="#2E6B8A">0.14 m/s, -5°, 0.35 N</tspan>）借助低速 Stribeck 负斜率</tspan>
+      </text><text fill="#2E6B8A" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" x="546" y="272"><tspan>供能，加载全套实体质量仍在 600 格三维窗中获 <tspan font-weight="bold" fill="#2A8278">52 / 600 规整周期虚线</tspan>。</tspan>
     </text><line x1="546" y1="296" x2="1244" y2="296" stroke="#DDE4EA" stroke-width="1" />
     <text x="546" y="324" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#3D4B57">
       <tspan font-weight="bold" fill="#2E6B8A">S02 降沉：</tspan>1.22 → <tspan font-weight="bold" fill="#2A8278">0.24–0.27 mm</tspan>
@@ -101,7 +101,7 @@
   
   <g id="p10-footer">
     <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.4 · develop @ 96d2d3e</text>
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.5 · develop @ 96d2d3e</text>
     <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：V4-P1 机构质量几何与联合工作窗(2026-12-15) · plan-b-dynamics-crosscheck</text>
   </g>
 </svg>
