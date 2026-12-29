@@ -43,13 +43,13 @@
 
     <rect x="50" y="176" width="258" height="76" fill="#FFFFFF" />
     <text x="62" y="198" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">T1 · 复现与存在条件</text>
-    <text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="62" y="220">受控装置稳定复现，测出</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="62" y="240">U、θ₀、N₀ 与 (kₓ,kᵧ,kθ) 窗口</text><rect x="324" y="176" width="258" height="76" fill="#FFFFFF" />
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="62" y="220">受控装置稳定复现，测出</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="62" y="240">U、θ₀、N₀ 与 (kₓ,kᵧ,kθ) 窗口</text><rect x="324" y="176" width="258" height="76" fill="#FFFFFF" />
     <text x="336" y="198" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">T2 · 周期点序列机理</text>
-    <text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="336" y="220">区分黏滑、卸载、开缝与回划</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="336" y="240">打通力学—沉积—成像链</text><rect x="50" y="266" width="258" height="76" fill="#FFFFFF" />
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="336" y="220">区分黏滑、卸载、开缝与回划</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="336" y="240">打通力学—沉积—成像链</text><rect x="50" y="266" width="258" height="76" fill="#FFFFFF" />
     <text x="62" y="288" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">T3 · 支配参数与可辨识</text>
-    <text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="62" y="310">分离材料、装置与观测参数</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="62" y="330">判别独立辨识与组合简并</text><rect x="324" y="266" width="258" height="76" fill="#FFFFFF" />
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="62" y="310">分离材料、装置与观测参数</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="62" y="330">判别独立辨识与组合简并</text><rect x="324" y="266" width="258" height="76" fill="#FFFFFF" />
     <text x="336" y="288" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">T4 · 普遍性与痕迹反演</text>
-    <text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="336" y="310">跨材料/表面迁移无量纲框架</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="336" y="330">评估由笔痕反推参数的边界</text></g>
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="336" y="310">跨材料/表面迁移无量纲框架</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="336" y="330">评估由笔痕反推参数的边界</text></g>
 
   
   <g id="p02-literature">
@@ -90,7 +90,7 @@
     <rect x="36" y="418" width="218" height="226" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
     <rect x="36" y="418" width="218" height="36" fill="#E4EDF2" />
     <text x="50" y="442" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">01 驱动与夹持</text>
-    <text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="50" y="482">推进速度 U、倾角 θ₀</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="50" y="506">法向预载 N₀ 与三轴刚度</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="50" y="530">实体随动质量 + 粉笔弯曲</text><line x1="50" y1="560" x2="240" y2="560" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="50" y="482">推进速度 U、倾角 θ₀</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="50" y="506">法向预载 N₀ 与三轴刚度</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="50" y="530">实体随动质量 + 粉笔弯曲</text><line x1="50" y1="560" x2="240" y2="560" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
     <rect x="48" y="572" width="194" height="58" fill="#EEF4F7" />
     <text x="145" y="592" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">OUTPUT ARTIFACT</text>
     <text x="145" y="616" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">(x, y, θ, q₁) 4-DOF</text>
@@ -102,7 +102,7 @@
     <rect x="284" y="418" width="218" height="226" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
     <rect x="284" y="418" width="218" height="36" fill="#EEF4F7" />
     <text x="298" y="442" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">02 单边接触摩擦</text>
-    <text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="298" y="482">有限半径八点法向接触</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="298" y="506">归一化刷毛内态 sᵢ</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="298" y="530">严格区分 N=0 / δ&lt;0 / v=0</text><line x1="298" y1="560" x2="488" y2="560" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="298" y="482">有限半径八点法向接触</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="298" y="506">归一化刷毛内态 sᵢ</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="298" y="530">严格区分 N=0 / δ&lt;0 / v=0</text><line x1="298" y1="560" x2="488" y2="560" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
     <rect x="296" y="572" width="194" height="58" fill="#EEF4F7" />
     <text x="393" y="592" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">OUTPUT ARTIFACT</text>
     <text x="393" y="616" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">Nᵢ(t), Rᵢ(t), Pᵢᵣᵣ</text>
@@ -114,7 +114,7 @@
     <rect x="532" y="418" width="218" height="226" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
     <rect x="532" y="418" width="218" height="36" fill="#E4EDF2" />
     <text x="546" y="442" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">03 粉末沉积候选</text>
-    <text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="546" y="482">M1 载荷—滑移型：κN|v|</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="546" y="506">M2 不可逆耗散型：Pᵢᵣᵣ</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="546" y="530">需稳滑扫速测力破简并</text><line x1="546" y1="560" x2="736" y2="560" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="546" y="482">M1 载荷—滑移型：κN|v|</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="546" y="506">M2 不可逆耗散型：Pᵢᵣᵣ</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="546" y="530">需稳滑扫速测力破简并</text><line x1="546" y1="560" x2="736" y2="560" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
     <rect x="544" y="572" width="194" height="58" fill="#F9EFEA" />
     <text x="641" y="592" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#C05227">PENDING E2/E6-B</text>
     <text x="641" y="616" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#C05227">M1 vs M2 判别</text>
@@ -126,7 +126,7 @@
     <rect x="780" y="418" width="218" height="226" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
     <rect x="780" y="418" width="218" height="36" fill="#EEF4F7" />
     <text x="794" y="442" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">04 足迹与成像</text>
-    <text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="794" y="482">轨迹回划与多点叠加</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="794" y="506">有限足迹空间卷积核</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="794" y="530">相机灰度响应与光学 PSF</text><line x1="794" y1="560" x2="984" y2="560" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="794" y="482">轨迹回划与多点叠加</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="794" y="506">有限足迹空间卷积核</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="794" y="530">相机灰度响应与光学 PSF</text><line x1="794" y1="560" x2="984" y2="560" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
     <rect x="792" y="572" width="194" height="58" fill="#EEF4F7" />
     <text x="889" y="592" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">OUTPUT ARTIFACT</text>
     <text x="889" y="616" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">空间剖面 I(ξ) 与照片</text>
@@ -138,7 +138,7 @@
     <rect x="1028" y="418" width="216" height="226" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
     <rect x="1028" y="418" width="216" height="36" fill="#E4EDF2" />
     <text x="1042" y="442" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">05 盲测与留出</text>
-    <text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="1042" y="482">ACF+FFT 零先验检峰</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="1042" y="506">冻结参数整笔闭卷预测</text><text font-size="14" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="1042" y="530">SVD 可辨识性 + 盲反演</text><line x1="1042" y1="560" x2="1230" y2="560" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="1042" y="482">ACF+FFT 零先验检峰</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="1042" y="506">冻结参数整笔闭卷预测</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57" x="1042" y="530">SVD 可辨识性 + 盲反演</text><line x1="1042" y1="560" x2="1230" y2="560" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
     <rect x="1040" y="572" width="192" height="58" fill="#EEF4F7" />
     <text x="1136" y="592" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">OUTPUT ARTIFACT</text>
     <text x="1136" y="616" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#2E6B8A">点距 λ · 误差 · 边界</text>
@@ -154,7 +154,7 @@
   
   <g id="p02-footer">
     <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.3 · develop @ 96d2d3e</text>
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.4 · develop @ 96d2d3e</text>
     <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：文献综述 literature-review.md &amp; 建模方案 §1.1–1.3</text>
   </g>
 </svg>

@@ -53,7 +53,7 @@
     <rect x="852" y="486" width="392" height="26" fill="#F9EFEA" />
     <text x="868" y="504" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#C05227">RETRACTION · 正式撤除 Hopf</text>
     <text x="868" y="538" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#C05227">单侧雅可比实部 &lt;= -3.837 s⁻¹</text>
-    <text font-size="12" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="868" y="566">全速域无右半平面穿越，无局部 Hopf 证据。</text><text font-size="12" fill="#3D4B57" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="868" y="588"><tspan>统一改述为：<tspan font-weight="bold">双稳共存与有限扰动起振</tspan>。</tspan>
+    <text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57" x="868" y="566">全速域无右半平面穿越，无局部 Hopf 证据。</text><text font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57" x="868" y="588"><tspan>统一改述为：<tspan font-weight="bold">双稳共存与有限扰动起振</tspan>。</tspan>
     </text></g>
 
   <g id="p09-pending-slot">
@@ -64,7 +64,7 @@
 
   <g id="p09-footer">
     <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.3 · develop @ 96d2d3e</text>
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.4 · develop @ 96d2d3e</text>
     <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：V4-P0 起振吸引域与分岔审计(2026-12-15) fig2 · 撤除未证实 Hopf 措辞</text>
   </g>
 </svg>
