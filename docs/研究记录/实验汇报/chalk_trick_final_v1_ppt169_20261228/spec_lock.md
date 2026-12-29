@@ -54,6 +54,7 @@
 - fig_p1_mass: images/fig_p1_mass.png | no-crop
 - fig_p1_window: images/fig_p1_window.png | no-crop
 - cad_v4r4_overview: images/cad_v4r4_overview.png | no-crop
+- cad_v4r4_planA_multiview: images/cad_v4r4_planA_multiview.png | no-crop
 - cad_plan_b: images/cad_plan_b.png | no-crop
 - fig_p1_daq: images/fig_p1_daq.png | no-crop
 - exp_e6_peak_val: images/exp_e6_peak_val.png | no-crop
@@ -77,29 +78,32 @@
 - P09: dense
 - P10: dense
 - P11: dense
-- P12: breathing
+- P12: dense
 - P13: dense
 - P14: dense
 - P15: dense
-- P16: dense
+- P16: breathing
 - P17: dense
 - P18: dense
 - P19: dense
 - P20: dense
 - P21: dense
-- P22: anchor
+- P22: dense
+- P23: dense
+- P24: dense
+- P25: dense
+- P26: anchor
 
 ## page_charts
-- P02: pipeline_with_stages
-- P04: comparison_table
-- P07: kpi_cards
-- P11: horizontal_bar_chart
-- P16: basic_table
-- P18: basic_table
-- P19: basic_table
+- P05: pipeline_with_stages
+- P11: kpi_cards
+- P15: horizontal_bar_chart
 - P20: basic_table
-- P21: labeled_card
-- P22: project_schedule_table
+- P22: basic_table
+- P23: basic_table
+- P24: basic_table
+- P25: labeled_card
+- P26: project_schedule_table
 
 ## forbidden
 - Mixing icon libraries

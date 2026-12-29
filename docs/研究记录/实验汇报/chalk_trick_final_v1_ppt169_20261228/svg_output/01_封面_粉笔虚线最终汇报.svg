@@ -14,7 +14,7 @@
     <rect x="996" y="34" width="176" height="32" fill="#FFFFFF" />
     <text x="1084" y="55" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#5C6F7E">develop @ 96d2d3e</text>
     <rect x="1182" y="34" width="62" height="32" fill="#C05227" />
-    <text x="1213" y="55" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#FFFFFF">V1.5</text>
+    <text x="1213" y="55" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#FFFFFF">V1.6</text>
   </g>
 
   <g id="cover-hero">
@@ -29,54 +29,54 @@
     <rect x="768" y="102" width="476" height="44" fill="#E4EDF2" />
     <line x1="768" y1="146" x2="1244" y2="146" stroke="#DDE4EA" stroke-width="1" />
     <use data-icon="tabler-outline/clock" x="782" y="113" width="22" height="22" fill="#2E6B8A" stroke-width="2" />
-    <text x="812" y="131" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="bold" fill="#2E6B8A">12 MIN AGENDA · 22 SLIDES</text>
+    <text x="812" y="131" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="bold" fill="#2E6B8A">12 MIN AGENDA · 26 SLIDES</text>
 
     <line x1="768" y1="198" x2="1244" y2="198" stroke="#DDE4EA" stroke-width="1" />
     <text x="780" y="178" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="bold" fill="#2E6B8A">01</text>
-    <text x="814" y="178" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#3D4B57">题目、文献张力与探索观测</text>
-    <text x="1232" y="178" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P02–03 · 1.5m</text>
+    <text x="814" y="178" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#3D4B57">题目背景、文献空白与预实验</text>
+    <text x="1232" y="178" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P02–06 · 1.5m</text>
 
     <line x1="768" y1="250" x2="1244" y2="250" stroke="#DDE4EA" stroke-width="1" />
     <text x="780" y="230" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="bold" fill="#2E6B8A">02</text>
-    <text x="814" y="230" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#3D4B57">理论建模：v1→v4 与能量闭合</text>
-    <text x="1232" y="230" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P04–06 · 2.5m</text>
+    <text x="814" y="230" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#3D4B57">理论建模：v4、装置与能量闭合</text>
+    <text x="1232" y="230" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P07–10 · 2.5m</text>
 
     <line x1="768" y1="302" x2="1244" y2="302" stroke="#DDE4EA" stroke-width="1" />
     <text x="780" y="282" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="bold" fill="#2E6B8A">03</text>
     <text x="814" y="282" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#3D4B57">数值审计与 0.75 g 路线反转</text>
-    <text x="1232" y="282" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P07–12 · 2.5m</text>
+    <text x="1232" y="282" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P11–16 · 2.5m</text>
 
     <line x1="768" y1="354" x2="1244" y2="354" stroke="#DDE4EA" stroke-width="1" />
     <text x="780" y="334" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="bold" fill="#2E6B8A">04</text>
     <text x="814" y="334" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#3D4B57">装置工程、采集排雷与盲测管线</text>
-    <text x="1232" y="334" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P13–15 · 1.5m</text>
+    <text x="1232" y="334" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P17–19 · 1.5m</text>
 
     <rect x="769" y="355" width="474" height="50" fill="#F9EFEA" />
     <line x1="768" y1="406" x2="1244" y2="406" stroke="#DDE4EA" stroke-width="1" />
     <text x="780" y="386" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="bold" fill="#C05227">05</text>
     <text x="814" y="386" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#C05227">基础标定与 M1/M2 判别 [待填]</text>
-    <text x="1232" y="386" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#C05227">P16 · 1.0m</text>
+    <text x="1232" y="386" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#C05227">P20 · 1.0m</text>
 
     <rect x="769" y="407" width="474" height="50" fill="#F9EFEA" />
     <line x1="768" y1="458" x2="1244" y2="458" stroke="#DDE4EA" stroke-width="1" />
     <text x="780" y="438" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="bold" fill="#C05227">06</text>
     <text x="814" y="438" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#C05227">受控虚线、相图与留出 [待填]</text>
-    <text x="1232" y="438" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#C05227">P17–18 · 2.0m</text>
+    <text x="1232" y="438" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#C05227">P21–22 · 2.0m</text>
 
     <rect x="769" y="459" width="474" height="50" fill="#F9EFEA" />
     <line x1="768" y1="510" x2="1244" y2="510" stroke="#DDE4EA" stroke-width="1" />
     <text x="780" y="490" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="bold" fill="#C05227">07</text>
     <text x="814" y="490" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#C05227">普遍性拓展与痕迹盲反演 [待填]</text>
-    <text x="1232" y="490" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#C05227">P19 · 0.5m</text>
+    <text x="1232" y="490" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#C05227">P23 · 0.5m</text>
 
     <line x1="768" y1="562" x2="1244" y2="562" stroke="#DDE4EA" stroke-width="1" />
     <text x="780" y="542" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="bold" fill="#2E6B8A">08</text>
     <text x="814" y="542" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" fill="#3D4B57">不确定度、结论边界与文献</text>
-    <text x="1232" y="542" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P20 · 0.5m</text>
+    <text x="1232" y="542" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P24 · 0.5m</text>
 
     <text x="780" y="594" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold" fill="#2E6B8A">09–10</text>
     <text x="840" y="594" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17" font-weight="bold" fill="#2E6B8A">Q&amp;A 预案与待补任务清单</text>
-    <text x="1232" y="594" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P21–22</text>
+    <text x="1232" y="594" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#5C6F7E">P25–26</text>
   </g>
 
   <g id="cover-footer">

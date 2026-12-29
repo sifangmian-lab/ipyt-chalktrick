@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg-canvas">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="0" width="1280" height="5" fill="#2E6B8A" />
+  </g>
+
+  <g id="p06-header">
+    <rect x="36" y="13" width="84" height="24" fill="#2E6B8A" />
+    <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 01</text>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">早期探索性观测与测量陷阱暴露</text>
+    <rect x="1086" y="13" width="82" height="24" fill="#2E6B8A" />
+    <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">探索初测</text>
+    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">06 / 26</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#2E6B8A" stroke-width="1.5" />
+  </g>
+
+  <g id="p06-title">
+    <text x="36" y="84" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="28" font-weight="bold" fill="#2E6B8A">手绘复现现象预实验</text>
+    <line x1="36" y1="98" x2="1244" y2="98" stroke="#DDE4EA" stroke-width="1" />
+  </g>
+
+  <g id="p06-figures">
+    <rect x="36" y="110" width="688" height="422" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="36" y="110" width="688" height="28" fill="#E4EDF2" />
+    <line x1="36" y1="138" x2="724" y2="138" stroke="#2E6B8A" stroke-width="1.5" />
+    <text x="48" y="129" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">FIG A · 2026-10-29 手绘配对录音与笔痕脉冲对照（exp-audio-marks）</text>
+    <image href="../images/exp_audio_marks.png" x="44" y="146" width="672" height="336" preserveAspectRatio="xMidYMid meet" />
+    <rect x="37" y="490" width="686" height="41" fill="#EEF4F7" />
+    <line x1="36" y1="490" x2="724" y2="490" stroke="#DDE4EA" stroke-width="1" />
+    <text x="48" y="515" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">29# 50.6 Hz / 30# 102.6 Hz 非恒速声峰；高亮灰度 &gt;=250 占 <tspan font-weight="bold" fill="#C05227">31%–36%</tspan>，手绘点距与亮度起伏显著。</text>
+
+    <rect x="736" y="110" width="508" height="422" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="736" y="110" width="508" height="28" fill="#E4EDF2" />
+    <line x1="736" y1="138" x2="1244" y2="138" stroke="#2E6B8A" stroke-width="1.5" />
+    <text x="748" y="129" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">FIG B · E6 三笔画跨曝光剖面（14.48 px/mm, n=3）</text>
+    <image href="../images/exp_e6_profiles.png" x="738" y="146" width="504" height="336" preserveAspectRatio="xMidYMid meet" />
+    <rect x="737" y="490" width="506" height="41" fill="#EEF4F7" />
+    <line x1="736" y1="490" x2="1244" y2="490" stroke="#DDE4EA" stroke-width="1" />
+    <text x="748" y="515" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">笔痕出现明显<tspan font-weight="bold" fill="#C05227">侧向偏移与不规则形貌</tspan>；阈值/基线漂移 2.43–4.24 px &gt;&gt; 曝光 0.42 px。</text>
+  </g>
+
+  <g id="p06-diagnosis-logic">
+    <rect x="36" y="548" width="590" height="130" fill="#F9EFEA" stroke="#C05227" stroke-width="1" />
+    <rect x="36" y="548" width="590" height="30" fill="#C05227" />
+    <use data-icon="tabler-outline/alert-triangle" x="48" y="554" width="18" height="18" fill="#FFFFFF" stroke-width="2" />
+    <text x="74" y="568" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">发现问题 · 手绘预实验暴露的核心缺陷</text>
+    <text x="52" y="606" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57">
+      <tspan x="52" dy="0">• 手持施压与运动无约束，导致<tspan font-weight="bold" fill="#C05227">痕迹出现侧向偏移和不规则问题</tspan></tspan>
+      <tspan x="52" dy="26">• 叠加手绘非恒速拖动、高亮过曝饱和及算法阈值/基线敏感</tspan>
+      <tspan x="52" dy="26" font-size="12" fill="#5C6F7E">同步线索：E1 斜面静摩擦初测 μₛ 位于口述范围 [0.6848, 0.6878]；实测粉笔为圆锥台</tspan>
+    </text>
+
+    <rect x="642" y="548" width="602" height="130" fill="#EEF4F7" stroke="#2E6B8A" stroke-width="1" />
+    <rect x="642" y="548" width="602" height="30" fill="#2E6B8A" />
+    <use data-icon="tabler-outline/tool" x="654" y="554" width="18" height="18" fill="#FFFFFF" stroke-width="2" />
+    <text x="680" y="568" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">设计提示 · 推动受控实验装置与测量方案升级</text>
+    <text x="658" y="606" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57">
+      <tspan x="658" dy="0">• <tspan font-weight="bold" fill="#2E6B8A">提示需限制横向自由度并采用受控刚性滑台</tspan></tspan>
+      <tspan x="658" dy="26">• 锁定恒速、定倾角 θ₀、定预载 N₀，消除侧偏与手部抖动干扰</tspan>
+      <tspan x="658" dy="26" font-size="12" fill="#5C6F7E">同步配套：灰卡线性标定 + 零先验盲测检峰（受控三联图待 E-06 补入 P21）</tspan>
+    </text>
+  </g>
+
+  <g id="p06-footer">
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.6 · develop @ 96d2d3e</text>
+    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：E1 斜面静摩擦(10-29) · 粉笔实测 · E5E6 · E6-20261113-profiles</text>
+  </g>
+</svg>

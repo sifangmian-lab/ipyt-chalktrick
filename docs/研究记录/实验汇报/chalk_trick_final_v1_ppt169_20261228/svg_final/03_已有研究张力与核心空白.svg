@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg-canvas">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="0" width="1280" height="5" fill="#2E6B8A" />
+  </g>
+
+  <g id="p03-header">
+    <rect x="36" y="13" width="84" height="24" fill="#2E6B8A" />
+    <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 01</text>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">已有研究的学术张力与核心空白</text>
+    <rect x="1086" y="13" width="82" height="24" fill="#2A8278" />
+    <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">已完成</text>
+    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">03 / 26</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#2E6B8A" stroke-width="1.5" />
+  </g>
+
+  <g id="p03-title">
+    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#2E6B8A">已有研究存在三组核心张力，尚未闭合全链路定量验证</text>
+    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#5C6F7E">从力学机理、摩擦沉积本构到观测反演三个层面逐一剥离缺口，明确本项目真正需要补齐的科学问题。</text>
+    <line x1="36" y1="116" x2="1244" y2="116" stroke="#DDE4EA" stroke-width="1" />
+  </g>
+
+  <g id="p03-tensions">
+    <rect x="36" y="136" width="386" height="352" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="36" y="136" width="386" height="44" fill="#E4EDF2" />
+    <rect x="36" y="136" width="6" height="44" fill="#2E6B8A" />
+    
+  <g transform="translate(54.0, 147.0) scale(0.8333333333333334)" fill="none" stroke="#2E6B8A" stroke-width="2">
+    <path d="M5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M5 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M15 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M7 8l0 8" />
+    <path d="M9 18h6a2 2 0 0 0 2 -2v-5" />
+    <path d="M14 14l3 -3l3 3" />
+  </g>
+    <text x="82" y="163" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16" font-weight="bold" fill="#2E6B8A">张力 1 · 黏滑 vs 离面碰撞</text>
+
+    <rect x="52" y="196" width="354" height="72" fill="#EEF4F7" />
+    <text x="64" y="218" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#2E6B8A">ROUTE A · 平面黏滑阵营</text>
+    <text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="64" y="241">Rabinowicz / IPT 2023 / Sundström：</text><text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="64" y="260">归因于 μₛ &gt; μₖ 与梁弹性储能—释放。</text><rect x="52" y="280" width="354" height="72" fill="#F9EFEA" />
+    <text x="64" y="302" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#C05227">ROUTE B · sprag-slip / 离面阵营</text>
+    <text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="64" y="325">Leine (2002) / Champneys (2016)：</text><text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="64" y="344">强调法切几何耦合、离面腾空与碰撞。</text><line x1="52" y1="368" x2="406" y2="368" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
+    <text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="54" y="394" font-weight="bold">缺口 1：</text><text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="54" y="416">柔性加载下二者可叠加，却无实验在同</text><text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="54" y="438">一周期内直接区分停滑 v=0、卸载 N=0</text><text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="54" y="460">与真实几何开缝 δ&lt;0 的先后顺序。</text><rect x="447" y="136" width="386" height="352" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="447" y="136" width="386" height="44" fill="#E4EDF2" />
+    <rect x="447" y="136" width="6" height="44" fill="#2E6B8A" />
+    
+  <g transform="translate(465.0, 147.0) scale(0.8333333333333334)" fill="none" stroke="#2E6B8A" stroke-width="2">
+    <path d="M3 19a2 2 0 0 0 2 2c2 0 2 -4 3 -9s1 -9 3 -9a2 2 0 0 1 2 2" />
+    <path d="M5 12h6" />
+    <path d="M15 12l6 6" />
+    <path d="M15 18l6 -6" />
+  </g>
+    <text x="493" y="163" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16" font-weight="bold" fill="#2E6B8A">张力 2 · 简化本构与成像断层</text>
+
+    <rect x="463" y="196" width="354" height="72" fill="#EEF4F7" />
+    <text x="475" y="218" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#2E6B8A">CONSTITUTIVE · 摩擦假设过于粗糙</text>
+    <text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="475" y="241">既有粉笔模型均用恒定双系数 Coulomb，</text><text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="475" y="260">缺速度弱化、老化与能量闭合核算。</text><rect x="463" y="280" width="354" height="72" fill="#F9EFEA" />
+    <text x="475" y="302" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#C05227">DEPOSITION &amp; OPTICS · 黑箱跳跃</text>
+    <text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="475" y="325">常默认“接触滑移 = 均匀留痕”，未区分</text><text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="475" y="344">载荷磨耗与耗散，忽略足迹卷积与过曝。</text><line x1="463" y1="368" x2="817" y2="368" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
+    <text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="465" y="394" font-weight="bold">缺口 2：</text><text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="465" y="416">未检验力学变量如何映射为真实粉痕灰</text><text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="465" y="438">度剖面；对 M1（载荷—滑移）与 M2</text><text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="465" y="460">（不可逆耗散）的可区分性完全空白。</text><rect x="858" y="136" width="386" height="352" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="858" y="136" width="386" height="44" fill="#E4EDF2" />
+    <rect x="858" y="136" width="6" height="44" fill="#2E6B8A" />
+    
+  <g transform="translate(876.0, 147.0) scale(0.8333333333333334)" fill="none" stroke="#2E6B8A" stroke-width="2">
+    <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+    <path d="M21 21l-6 -6" />
+  </g>
+    <text x="904" y="163" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16" font-weight="bold" fill="#2E6B8A">张力 3 · 事后拟合与反演盲区</text>
+
+    <rect x="874" y="196" width="354" height="72" fill="#EEF4F7" />
+    <text x="886" y="218" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#2E6B8A">EXPERIMENT · 缺多轴解耦与同步</text>
+    <text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="886" y="241">多依赖手绘或单自由度简装，缺独立</text><text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="886" y="260">(kₓ, kᵧ, kθ) 标定与声—光—力对齐。</text><rect x="874" y="280" width="354" height="72" fill="#F9EFEA" />
+    <text x="886" y="302" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#C05227">VALIDATION · 缺闭卷留出与病态边界</text>
+    <text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="886" y="325">停留在事后调参拟合，未量化参数简并</text><text fill="#3D4B57" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="886" y="344">及非线性滞回/混沌对反演的制约。</text><line x1="874" y1="368" x2="1228" y2="368" stroke="#DDE4EA" stroke-width="1" stroke-dasharray="4,4" />
+    <text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="876" y="394" font-weight="bold">缺口 3：</text><text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="876" y="416">缺乏“先标定、再冻结参数、整笔盲测</text><text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="876" y="438">留出”的可证伪检验，亦未标出无法从</text><text fill="#C05227" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="876" y="460">笔痕唯一反推参数的零空间与失稳区。</text></g>
+
+  <g id="p03-gap-summary">
+    <rect x="36" y="510" width="1208" height="158" fill="#F9EFEA" stroke="#C05227" stroke-width="1.5" />
+    <rect x="36" y="510" width="1208" height="36" fill="#C05227" />
+    
+  <g transform="translate(54.0, 518.0) scale(0.8333333333333334)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="84" y="534" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">CORE RESEARCH GAP · 4 条学术锚点 → 1 个尚未填补的核心空白</text>
+    <text x="58" y="582" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="21" font-weight="bold" fill="#2E6B8A">尚缺“多自由度柔性动力学 + 动态耗散闭合 + 有限足迹成像 + 冻结留出与反演边界”完整闭环</text>
+    <rect x="58" y="604" width="268" height="44" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <text x="192" y="631" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">① 4-DOF 柔性耦合与离面接触</text>
+    <rect x="356" y="604" width="268" height="44" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <text x="490" y="631" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">② 能量闭合与 M1/M2 机制判别</text>
+    <rect x="654" y="604" width="268" height="44" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <text x="788" y="631" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">③ 有限足迹光学与零先验盲测</text>
+    <rect x="952" y="604" width="268" height="44" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <text x="1086" y="631" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">④ 冻结参数留出与 SVD 零空间</text>
+  </g>
+
+  <g id="p03-footer">
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.6 · develop @ 96d2d3e</text>
+    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：文献综述 literature-review.md §4–8</text>
+  </g>
+</svg>

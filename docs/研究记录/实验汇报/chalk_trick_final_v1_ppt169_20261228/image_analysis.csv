@@ -1,23 +1,24 @@
 No,Filename,Width,Height,AspectRatio,PixelAspectRatio,RatioSource,UsageCount,DisplayRatioVariants,AssetKind,SvgRenderable,PptxNativeSupported,SizeKB,Category,ImageArea_SxS,TextArea_SxS
 1,cad_plan_b.png,3100,1680,1.85,1.85,pixel,1,,bitmap,True,True,438.1,Wide landscape,812x440,328x600
 2,cad_v4r4_overview.png,3200,1520,2.11,2.11,pixel,1,,bitmap,True,True,763.0,Ultra-wide,812x386,328x600
-3,exp_audio_marks.png,2560,1280,2.00,2.00,pixel,1,,bitmap,True,True,352.8,Wide landscape,812x406,328x600
-4,exp_e6_peak_val.png,2610,827,3.16,3.16,pixel,1,,bitmap,True,True,165.5,Ultra-wide,1160x368,1160x212
-5,exp_e6_profiles.png,1920,1280,1.50,1.50,pixel,1,,bitmap,True,True,1371.3,Standard landscape,812x541,328x600
-6,exp_p2_rehearsal.png,1984,736,2.70,2.70,pixel,1,,bitmap,True,True,78.0,Ultra-wide,1160x430,1160x150
-7,fig_p0_basin.png,2376,1692,1.40,1.40,pixel,1,,bitmap,True,True,236.8,Standard landscape,843x600,297x600
-8,fig_p0_energy.png,2376,936,2.54,2.54,pixel,1,,bitmap,True,True,134.5,Ultra-wide,812x320,328x600
-9,fig_p0_friction.png,2304,936,2.46,2.46,pixel,1,,bitmap,True,True,275.6,Ultra-wide,812x330,328x600
-10,fig_p0_hysteresis.png,2376,900,2.64,2.64,pixel,1,,bitmap,True,True,139.8,Ultra-wide,812x308,328x600
-11,fig_p0_m1m2.png,2340,900,2.60,2.60,pixel,1,,bitmap,True,True,203.5,Ultra-wide,812x312,328x600
-12,fig_p1_daq.png,1952,768,2.54,2.54,pixel,1,,bitmap,True,True,215.5,Ultra-wide,812x319,328x600
-13,fig_p1_mass.png,2480,736,3.37,3.37,pixel,1,,bitmap,True,True,98.0,Ultra-wide,1160x344,1160x236
-14,fig_p1_window.png,2016,768,2.62,2.62,pixel,1,,bitmap,True,True,63.4,Ultra-wide,812x309,328x600
-15,fig_v3_force.png,2592,1458,1.78,1.78,pixel,1,,bitmap,True,True,213.2,Wide landscape,812x457,328x600
-16,fig_v4_s0.png,2070,1368,1.51,1.51,pixel,1,,bitmap,True,True,304.6,Wide landscape,812x537,328x600
-17,formula_001.png,1292,82,15.76,15.76,pixel,1,,bitmap,True,True,15.9,Ultra-wide,1160x74,1160x506
-18,formula_002.png,1208,155,7.79,7.79,pixel,1,,bitmap,True,True,21.5,Ultra-wide,1160x149,1160x431
-19,formula_003.png,1104,69,16.00,16.00,pixel,1,,bitmap,True,True,12.9,Ultra-wide,1160x72,1160x508
-20,formula_004.png,965,148,6.52,6.52,pixel,1,,bitmap,True,True,17.4,Ultra-wide,1160x178,1160x402
-21,formula_005.png,922,146,6.32,6.32,pixel,1,,bitmap,True,True,17.8,Ultra-wide,1160x184,1160x396
-22,formula_006.png,905,71,12.75,12.75,pixel,1,,bitmap,True,True,14.2,Ultra-wide,1160x91,1160x489
+3,cad_v4r4_planA_multiview.png,2880,1800,1.60,1.60,pixel,1,,bitmap,True,True,796.3,Wide landscape,812x508,328x600
+4,exp_audio_marks.png,2560,1280,2.00,2.00,pixel,1,,bitmap,True,True,352.8,Wide landscape,812x406,328x600
+5,exp_e6_peak_val.png,2610,827,3.16,3.16,pixel,1,,bitmap,True,True,165.5,Ultra-wide,1160x368,1160x212
+6,exp_e6_profiles.png,1920,1280,1.50,1.50,pixel,1,,bitmap,True,True,1371.3,Standard landscape,812x541,328x600
+7,exp_p2_rehearsal.png,1984,736,2.70,2.70,pixel,1,,bitmap,True,True,78.0,Ultra-wide,1160x430,1160x150
+8,fig_p0_basin.png,2376,1692,1.40,1.40,pixel,1,,bitmap,True,True,236.8,Standard landscape,843x600,297x600
+9,fig_p0_energy.png,2376,936,2.54,2.54,pixel,1,,bitmap,True,True,134.5,Ultra-wide,812x320,328x600
+10,fig_p0_friction.png,2304,936,2.46,2.46,pixel,1,,bitmap,True,True,275.6,Ultra-wide,812x330,328x600
+11,fig_p0_hysteresis.png,2376,900,2.64,2.64,pixel,1,,bitmap,True,True,139.8,Ultra-wide,812x308,328x600
+12,fig_p0_m1m2.png,2340,900,2.60,2.60,pixel,1,,bitmap,True,True,203.5,Ultra-wide,812x312,328x600
+13,fig_p1_daq.png,1952,768,2.54,2.54,pixel,1,,bitmap,True,True,215.5,Ultra-wide,812x319,328x600
+14,fig_p1_mass.png,2480,736,3.37,3.37,pixel,1,,bitmap,True,True,98.0,Ultra-wide,1160x344,1160x236
+15,fig_p1_window.png,2016,768,2.62,2.62,pixel,1,,bitmap,True,True,63.4,Ultra-wide,812x309,328x600
+16,fig_v3_force.png,2592,1458,1.78,1.78,pixel,1,,bitmap,True,True,213.2,Wide landscape,812x457,328x600
+17,fig_v4_s0.png,2070,1368,1.51,1.51,pixel,1,,bitmap,True,True,304.6,Wide landscape,812x537,328x600
+18,formula_001.png,1292,82,15.76,15.76,pixel,1,,bitmap,True,True,15.9,Ultra-wide,1160x74,1160x506
+19,formula_002.png,1208,155,7.79,7.79,pixel,1,,bitmap,True,True,21.4,Ultra-wide,1160x149,1160x431
+20,formula_003.png,1104,69,16.00,16.00,pixel,1,,bitmap,True,True,12.9,Ultra-wide,1160x72,1160x508
+21,formula_004.png,965,148,6.52,6.52,pixel,1,,bitmap,True,True,17.4,Ultra-wide,1160x178,1160x402
+22,formula_005.png,922,146,6.32,6.32,pixel,1,,bitmap,True,True,17.8,Ultra-wide,1160x184,1160x396
+23,formula_006.png,905,71,12.75,12.75,pixel,1,,bitmap,True,True,14.2,Ultra-wide,1160x91,1160x489

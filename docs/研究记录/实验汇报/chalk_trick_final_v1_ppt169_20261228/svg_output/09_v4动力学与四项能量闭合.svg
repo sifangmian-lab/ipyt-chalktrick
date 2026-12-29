@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg-canvas">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="0" width="1280" height="5" fill="#2E6B8A" />
+  </g>
+
+  <g id="p09-header">
+    <rect x="36" y="13" width="84" height="24" fill="#2E6B8A" />
+    <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 02</text>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">理论建模：v4 接触能量闭合与四项接口功率恒等式</text>
+    <rect x="1086" y="13" width="82" height="24" fill="#2A8278" />
+    <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">已完成</text>
+    <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <text x="1210" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">09 / 26</text>
+    <line x1="36" y1="45" x2="1244" y2="45" stroke="#2E6B8A" stroke-width="1.5" />
+  </g>
+
+  <g id="p09-title">
+    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#2E6B8A">变载耦合项使能量收支闭合至 10⁻⁵ 量级，揭开刷毛储能真相</text>
+    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#5C6F7E">对比 rational（有理平滑）、hermite（C¹ 平滑）与 step（硬阶跃 A=1）三种接触活性函数下的严格功率恒等式。</text>
+    <line x1="36" y1="116" x2="1244" y2="116" stroke="#DDE4EA" stroke-width="1" />
+  </g>
+
+  <g id="p09-eq1-annotated">
+    <rect x="36" y="126" width="1208" height="162" fill="#EEF4F7" />
+    <rect x="36" y="126" width="276" height="24" fill="#2E6B8A" />
+    <text x="48" y="142" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#FFFFFF">EQ 1 · 四项接口功率恒等式（逐项物理标识）</text>
+    <image href="../images/formula_001.png" x="199" y="156" width="882" height="56" preserveAspectRatio="xMidYMid meet" />
+
+    <line x1="235" y1="212" x2="141" y2="224" stroke="#2E6B8A" stroke-width="1" stroke-dasharray="3,2" />
+    <line x1="330" y1="212" x2="339" y2="224" stroke="#2E6B8A" stroke-width="1" stroke-dasharray="3,2" />
+    <line x1="460" y1="212" x2="538" y2="224" stroke="#2A8278" stroke-width="1" stroke-dasharray="3,2" />
+    <line x1="612" y1="212" x2="738" y2="224" stroke="#7A8B99" stroke-width="1" stroke-dasharray="3,2" />
+    <line x1="779" y1="212" x2="937" y2="224" stroke="#7A8B99" stroke-width="1" stroke-dasharray="3,2" />
+    <line x1="982" y1="212" x2="1137" y2="224" stroke="#C05227" stroke-width="1" stroke-dasharray="3,2" />
+
+    <rect x="48" y="224" width="186" height="54" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <rect x="48" y="224" width="186" height="4" fill="#2E6B8A" />
+    <text x="141" y="246" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">① Pfric</text>
+    <text x="141" y="266" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#3D4B57">摩擦总输入功率 (力×滑速)</text>
+
+    <rect x="246" y="224" width="186" height="54" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <rect x="246" y="224" width="186" height="4" fill="#2E6B8A" />
+    <text x="339" y="246" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">② dEₛ / dt</text>
+    <text x="339" y="266" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#3D4B57">刷毛弹性储能变化率</text>
+
+    <rect x="444" y="224" width="188" height="54" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <rect x="444" y="224" width="188" height="4" fill="#2A8278" />
+    <text x="538" y="246" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2A8278">③ Pirr,slip (&gt;=0)</text>
+    <text x="538" y="266" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#3D4B57">真实滑移磨耗 (主导项)</text>
+
+    <rect x="644" y="224" width="188" height="54" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <rect x="644" y="224" width="188" height="4" fill="#7A8B99" />
+    <text x="738" y="246" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#5C6F7E">④ Pact,leak</text>
+    <text x="738" y="266" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#3D4B57">平滑区活性泄漏 (A&lt;1 产生)</text>
+
+    <rect x="844" y="224" width="186" height="54" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <rect x="844" y="224" width="186" height="4" fill="#7A8B99" />
+    <text x="937" y="246" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#5C6F7E">⑤ Pair,relax (&gt;=0)</text>
+    <text x="937" y="266" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#3D4B57">离板弛豫耗散 (1.2% / ~0%)</text>
+
+    <rect x="1042" y="224" width="190" height="54" fill="#F9EFEA" stroke="#C05227" stroke-width="1" />
+    <rect x="1042" y="224" width="190" height="4" fill="#C05227" />
+    <text x="1137" y="246" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#C05227">⑥ Pload,coupling</text>
+    <text x="1137" y="266" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#C05227" font-weight="bold">变载耦合项 (9.2%–10.3%)</text>
+  </g>
+
+  <g id="p09-eq2-and-closure">
+    <rect x="36" y="302" width="688" height="162" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="36" y="302" width="290" height="24" fill="#E4EDF2" />
+    <text x="48" y="318" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="bold" fill="#2E6B8A">EQ 2 · 候选刷毛储能与变载耦合项（放大）</text>
+    <image href="../images/formula_002.png" x="52" y="334" width="655" height="84" preserveAspectRatio="xMidYMid meet" />
+    <rect x="48" y="426" width="664" height="28" fill="#EEF4F7" />
+    <text x="380" y="445" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">Nᵢ：第 i 点法向载荷  ·  ℓb：刷毛特征长度  ·  sᵢ：归一化刷毛伸张量  ·  dNᵢ/dt：法向载荷变化率</text>
+
+    <rect x="740" y="302" width="504" height="162" fill="#EEF4F7" />
+    <rect x="740" y="302" width="504" height="26" fill="#E4EDF2" />
+    <use data-icon="tabler-outline/math-function" x="752" y="306" width="18" height="18" fill="#2E6B8A" stroke-width="2" />
+    <text x="778" y="320" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">五类工况严格闭合误差核验（P0-2 全量审计）</text>
+
+    <text x="758" y="356" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57">4-DOF 机械能闭合相对误差：</text>
+    <text x="1226" y="356" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#2A8278">&lt;= 2.7×10⁻⁵</text>
+    <line x1="758" y1="372" x2="1226" y2="372" stroke="#DDE4EA" stroke-width="1" />
+
+    <text x="758" y="398" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#3D4B57">四项接口功率闭合相对误差：</text>
+    <text x="1226" y="398" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#2A8278">&lt;= 1.2×10⁻⁵</text>
+    <line x1="758" y1="414" x2="1226" y2="414" stroke="#DDE4EA" stroke-width="1" />
+
+    <text x="758" y="442" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#C05227">注：即使在接触期 A = 1 的 hermite / step 下，变载耦合仍占 9.2% (0.0350 mJ)</text>
+  </g>
+
+  <g id="p09-breakdown-and-finding">
+    <rect x="36" y="478" width="580" height="200" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="36" y="478" width="580" height="28" fill="#E4EDF2" />
+    <line x1="36" y1="506" x2="616" y2="506" stroke="#2E6B8A" stroke-width="1" />
+    <use data-icon="tabler-outline/activity" x="48" y="483" width="18" height="18" fill="#2E6B8A" stroke-width="2" />
+    <text x="74" y="497" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">单周期摩擦功去向对照：rational vs hermite / step</text>
+
+    <text x="52" y="542" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#3D4B57">rational</text>
+    <rect x="122" y="522" width="387" height="30" fill="#E4EDF2" />
+    <rect x="509" y="522" width="49" height="30" fill="#C05227" />
+    <rect x="558" y="522" width="34" height="30" fill="#2E6B8A" />
+    <rect x="592" y="522" width="6" height="30" fill="#7A8B99" />
+    <text x="315" y="542" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">滑移磨耗 81.4%（0.3853 mJ 总功）</text>
+    <text x="533" y="542" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#FFFFFF">10.3%</text>
+
+    <text x="52" y="592" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2A8278">hermite</text>
+    <text x="52" y="608" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#5C6F7E">/ step (A=1)</text>
+    <rect x="122" y="574" width="432" height="30" fill="#E4EDF2" />
+    <rect x="554" y="574" width="44" height="30" fill="#C05227" />
+    <text x="338" y="594" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">滑移磨耗 ~90.8%（活性泄漏压回 ~0%）</text>
+    <text x="576" y="594" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="bold" fill="#FFFFFF">9.2%</text>
+
+    <rect x="52" y="630" width="12" height="12" fill="#E4EDF2" stroke="#2E6B8A" stroke-width="1" />
+    <text x="70" y="641" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#3D4B57">真实滑移磨耗</text>
+    <rect x="172" y="630" width="12" height="12" fill="#C05227" />
+    <text x="190" y="641" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#C05227" font-weight="bold">变载耦合 (9.2%–10.3%)</text>
+    <rect x="352" y="630" width="12" height="12" fill="#2E6B8A" />
+    <text x="370" y="641" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#3D4B57">活性泄漏 (7.1%→0%)</text>
+    <rect x="502" y="630" width="12" height="12" fill="#7A8B99" />
+    <text x="520" y="641" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="11" fill="#3D4B57">离板弛豫</text>
+    <text x="52" y="665" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#5C6F7E">注：周期 ΔEₛ = -1.29×10⁻⁶ mJ；名义轨道切换 A=1 后周期仅偏 0.4%。</text>
+
+    <rect x="632" y="478" width="612" height="200" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="632" y="478" width="612" height="28" fill="#E4EDF2" />
+    <line x1="632" y1="506" x2="1244" y2="506" stroke="#2E6B8A" stroke-width="1.5" />
+    <text x="646" y="497" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">KEY FINDING · 为何变载耦合核心、而活性泄漏并不如其重要？</text>
+
+    <rect x="648" y="518" width="580" height="72" fill="#F9EFEA" />
+    <rect x="648" y="518" width="5" height="72" fill="#C05227" />
+    <text x="664" y="540" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#C05227">变载耦合是不可消除的物理项（恒占 9.2%–10.3%）</text>
+    <text x="664" y="562" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">接触后半段卸载期（dNᵢ/dt &lt; 0）刷毛伸张 sᵢ² 大于加载期，导致净释放储能；</text>
+    <text x="664" y="580" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">即使彻底拆除平滑（hermite / step, A = 1），该项仍非零（0.0350 mJ）。</text>
+
+    <rect x="648" y="600" width="580" height="66" fill="#EEF4F7" />
+    <rect x="648" y="600" width="5" height="66" fill="#2E6B8A" />
+    <text x="664" y="622" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">活性泄漏仅属平滑函数副产物（7.1% → ~0%）</text>
+    <text x="664" y="644" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">它源于 rational 平滑在承载期人为残留 1−Aᵢ &gt; 0；改用 hermite / step 后</text>
+    <text x="664" y="660" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" fill="#3D4B57">即刻归零，且仅影响极低速判别，不改变主线物理机制（见 P14 排雷）。</text>
+  </g>
+
+  <g id="p09-footer">
+    <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.6 · develop @ 96d2d3e</text>
+    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：v4 能量收支与接触摩擦本构重推报告(2026-12-15) · P0-2</text>
+  </g>
+</svg>

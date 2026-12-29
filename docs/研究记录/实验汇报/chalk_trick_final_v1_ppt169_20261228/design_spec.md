@@ -10,7 +10,7 @@
 | ---- | ----- |
 | **Project Name** | chalk_trick_final_v1 |
 | **Canvas Format** | PPT 16:9 (1280×720) |
-| **Page Count** | 22（由初版 20 页按批注拆分旧 P08/P09 扩展为 22 页，对应 12 min IYPT/CUPT 标准答辩主线，完整覆盖大纲第 1–10 部分） |
+| **Page Count** | 26（v1.6 按 11 条批注由 22 页扩至 26 页：拆分原 P02 为背景文献/研究张力/研究思路/五层因果链 4 页，原 P04 聚焦 v4 并新建最新版方案 A 装置多视角页；对应 12 min IYPT/CUPT 标准答辩主线） |
 | **Design Style** | `custom`（严谨学术，并生动展示研究过程） + `brutalist`（粗野主义报刊网格、硬直角、重分割线） |
 | **Target Audience** | IYPT/CUPT 评委专家、物理竞赛指导教师与课题组评审（学术答辩，严格区分已验证结果与待补实验留空） |
 | **Use Case** | 最终汇报初版 PPTX（12 分钟标准答辩；第 5–7 部分未完成物理实验与待补数值计算严格留空并标注验收门槛） |
@@ -176,16 +176,15 @@ Catalog read: 71 templates
 
 | Page | Template | Path | Summary-quote (verbatim from `charts_index.json`) | Usage |
 | ---- | -------- | ---- | ------------------------------------------------- | ----- |
-| P02 | pipeline_with_stages | `templates/charts/pipeline_with_stages.svg` | "Pick for 3-5 horizontal pipeline stages, each = title + 1-line description + output artifact, connected by arrows (data pipelines, ETL, build pipelines)." | 5 阶段全链路物理因果链（驱动→接触→沉积→成像→盲测反演），每阶段含明确输出物 |
-| P04 | comparison_table | `templates/charts/comparison_table.svg` | "Pick for 2-4 plans/products compared across many feature rows (dense matrix)." | v1→v4 四代模型维度对照矩阵 |
-| P07 | kpi_cards | `templates/charts/kpi_cards.svg` | "Pick for 4-8 standalone numeric metrics shown as overview cards (2x2 or 1x4) — exec summary opener, dashboard headline, quarterly recap, results-at-a-glance." | 跨求解器与自动化回归 4 项硬核校验指标（8.82×10⁻⁸ / 4.737 ms / ≤5.66×10⁻⁵ / 51 PASS） |
-| P09 | horizontal_bar_chart | `templates/charts/horizontal_bar_chart.svg` | "Pick for ranking 5-12 items, especially with long labels." | S0 顺序差分消融拆解条形图（有限半径八点 73.5% / 归一化刷毛 16.7% / 弯曲模态 9.8%），含 `<!-- chart-plot-area: ... -->` |
-| P14 | basic_table | `templates/charts/basic_table.svg` | "Pick for plain tabular text/number grid, 3-8 columns." | E3 标称 vs 实测待填表 + M1/M2 判别待填表 |
-| P16 | basic_table | `templates/charts/basic_table.svg` | "Pick for plain tabular text/number grid, 3-8 columns." | 整笔留出预测误差与非振荡对照待填表 |
-| P17 | basic_table | `templates/charts/basic_table.svg` | "Pick for plain tabular text/number grid, 3-8 columns." | 多材料/多表面普遍性验证待填矩阵 |
-| P18 | basic_table | `templates/charts/basic_table.svg` | "Pick for plain tabular text/number grid, 3-8 columns." | 系统误差与不确定度来源汇总表 |
-| P19 | labeled_card | `templates/charts/labeled_card.svg` | "Pick for 3-4 parallel aspects of one subject with per-aspect titles + short body (self-introduction, four-pillar overview, capability quadrant)." | Q1–Q8 答辩高频尖锐问题双栏四行快查矩阵 |
-| P20 | project_schedule_table | `templates/charts/project_schedule_table.svg` | "Pick for table-style task tracker (task / owner / status / timeline)." | E-01~E-08 待补实验与 S-01~S-06 待补计算追踪总表 |
+| P05 | pipeline_with_stages | `templates/charts/pipeline_with_stages.svg` | "Pick for 3-5 horizontal pipeline stages, each = title + 1-line description + output artifact, connected by arrows (data pipelines, ETL, build pipelines)." | 5 阶段全链路物理因果链（驱动→接触→沉积→成像→盲测反演），每阶段含明确输出物 |
+| P11 | kpi_cards | `templates/charts/kpi_cards.svg` | "Pick for 4-8 standalone numeric metrics shown as overview cards (2x2 or 1x4) — exec summary opener, dashboard headline, quarterly recap, results-at-a-glance." | 跨求解器与自动化回归 4 项硬核校验指标（8.82×10⁻⁸ / 4.737 ms / ≤5.66×10⁻⁵ / 51 PASS） |
+| P15 | horizontal_bar_chart | `templates/charts/horizontal_bar_chart.svg` | "Pick for ranking 5-12 items, especially with long labels." | S0 顺序差分消融拆解条形图（有限半径八点 73.5% / 归一化刷毛 16.7% / 弯曲模态 9.8%），含 `<!-- chart-plot-area: ... -->` |
+| P20 | basic_table | `templates/charts/basic_table.svg` | "Pick for plain tabular text/number grid, 3-8 columns." | E3 标称 vs 实测待填表 + M1/M2 判别待填表 |
+| P22 | basic_table | `templates/charts/basic_table.svg` | "Pick for plain tabular text/number grid, 3-8 columns." | 整笔留出预测误差与非振荡对照待填表 |
+| P23 | basic_table | `templates/charts/basic_table.svg` | "Pick for plain tabular text/number grid, 3-8 columns." | 多材料/多表面普遍性验证待填矩阵 |
+| P24 | basic_table | `templates/charts/basic_table.svg` | "Pick for plain tabular text/number grid, 3-8 columns." | 系统误差与不确定度来源汇总表 |
+| P25 | labeled_card | `templates/charts/labeled_card.svg` | "Pick for 3-4 parallel aspects of one subject with per-aspect titles + short body (self-introduction, four-pillar overview, capability quadrant)." | Q1–Q8 答辩高频尖锐问题双栏四行快查矩阵 |
+| P26 | project_schedule_table | `templates/charts/project_schedule_table.svg` | "Pick for table-style task tracker (task / owner / status / timeline)." | E-01~E-08 待补实验与 S-01~S-06 待补计算追踪总表 |
 
 **Runners-up considered**:
 
@@ -212,7 +211,8 @@ Catalog read: 71 templates
 | `fig_v4_s0.png` | 2070x1368 | 1.51 | P09 S0 单痕基准 v4 vs v3 | Plot | #53 Vertical image stack + #70 Image with thin colored matte frame | user | Existing | `simulations/V4_全量重算v3对照_2026-12-05/figures/fig01_s0_benchmark_v4_vs_v3.png` |
 | `fig_p1_mass.png` | 2480x736 | 3.37 | P10 0.75 g 随动质量红线阈值 | Plot | #6 Bottom-band image + top title + middle text + #70 Image with thin colored matte frame | user | Existing | `simulations/V4_P1_机构质量几何与联合工作窗_2026-12-15/fig1_stage_mass_impact_and_thresholds.png` |
 | `fig_p1_window.png` | 2016x768 | 2.62 | P10 路线 B 三维联合工作窗 | Plot | #6 Bottom-band image + top title + middle text + #70 Image with thin colored matte frame | user | Existing | `simulations/V4_P1_机构质量几何与联合工作窗_2026-12-15/fig3_joint_3d_operating_window.png` |
-| `cad_v4r4_overview.png` | 3200x1520 | 2.11 | P11 v4r4 工艺分色总览渲染 | Diagram | #41 Background image + measurement lines and module tags (engineering overlay) + #70 Image with thin colored matte frame | user | Existing | `assets/实验装置/chalk-apparatus-v4r4/views/01_v4r4_process_color_overview.png` |
+| `cad_v4r4_overview.png` | 3200x1520 | 2.11 | P17 v4r4 工艺分色总览渲染 | Diagram | #41 Background image + measurement lines and module tags (engineering overlay) + #70 Image with thin colored matte frame | user | Existing | `assets/实验装置/chalk-apparatus-v4r4/views/01_v4r4_process_color_overview.png` |
+| `cad_v4r4_planA_multiview.png` | 2880x1800 | 1.60 | P08 最新版装置（v4r4 + 方案 A 3DP S02/S04 + S06）四视角组合总览 | Diagram | #50 Tiled 2×2 multi-view CAD render + right specification cards | user | Generated-from-CAD | `code/tools/render_ppt_apparatus_multiview.py` |
 | `cad_plan_b.png` | 3100x1680 | 1.85 | P11 Plan B 实作工作流与三直发包 | Diagram | #48 Side-by-side comparison (before/after, A/B, then/now) + #70 Image with thin colored matte frame | user | Existing | `assets/实验装置/chalk-apparatus-v4r4/plan_b/views_plan_b_02_workflow_and_packages.png` |
 | `fig_p1_daq.png` | 1952x768 | 2.54 | P12 传感器共振与采样率漏脉审计 | Plot | #46 Background image + bordered "lens" rectangle highlighting a sub-region + #5 Top-band image + bottom multi-column text | user | Existing | `simulations/V4_P1_采集链带宽与同步相位审计_2026-12-15/fig1_sensor_resonance_and_sampling.png` |
 | `exp_e6_peak_val.png` | 2610x827 | 3.16 | P13 512 组盲测漏峰与倍频率对比 | Plot | #53 Vertical image stack + #70 Image with thin colored matte frame | user | Existing | `experiments/E6_20261215_peak_validation/fig1_synthetic_error_fn_fp.png` |
@@ -226,17 +226,37 @@ Catalog read: 71 templates
 
 ---
 
-## IX. Content Outline (22 Slides · v1.1 Revision, 12 min IYPT/CUPT Defense)
+## IX. Content Outline (26 Slides · v1.6 Revision, 12 min IYPT/CUPT Defense)
 
-> v1.1 修订（2026-12-29）落实全部 11 条用户批注：全套低饱和度配色重算并重渲染 6 张公式 PNG；P01 缩短主标题并移除副标题；P03 / P06 大幅提高图表占比；P04 替换为仓库 `cad_v4r4_overview.png` 3D 装配总览图；旧 P08 拆分为新 P08（保接触起振吸引域）与新 P09（滞回双稳与撤除 Hopf）；旧 P09 拆分为新 P10（P0-2 接触平滑排雷）与新 P11（S0 顺序差分消融与弯曲必要性）；原 P10–P20 顺延为 P12–P22 并同步更新页码与交叉引用。
+> v1.6 修订（2026-12-29）落实用户在 v1.5 浏览器审阅中保存的 4 页共 11 条批注及 2 项确认：
+> - 原 P02 拆分为 4 页：`P02` 研究背景与文献脉络、`P03` 已有研究张力与核心空白、`P04` 本研究思路与四项任务、`P05` 五层物理量因果链；
+> - 原 P03 → `P06` 手绘复现现象预实验：改主标题、删副标题与底部 4 卡片、大幅放大双图，底部改为「侧向偏移/不规则 → 限制横向自由度并采用受控刚性滑台」设计逻辑块；
+> - 原 P04 → `P07` v4 四自由度动力学模型（仅保留 v4 详述并改标题）+ 新建 `P08` 最新版实验装置多视角总览（`v4r4 Plan B + 方案 A 3DP PETG S02/S04 + SUS301 S06`，4 视角）；
+> - 原 P05 → `P09` v4 动力学与四项能量闭合：删 `fig_p0_energy.png`、为 `EQ 1` 添加 6 项物理量标识、放大 `EQ 2`、补充「为何活性泄漏不如变载耦合重要」；
+> - 原 P06–P22 顺延为 `P10–P26`，同步更新页码、P25 Q&A 跳转页码、P26 待补任务回填页码与封面 `V1.6` 议程。
 
 ### Cover
-#### Slide 01 - 封面｜粉笔虚线（Chalk Trick）最终汇报修订版（v1.5）
+#### Slide 01 - 封面｜粉笔虚线（Chalk Trick）最终汇报修订版（v1.6）
 - **Rhythm**: `anchor`
-- **Layout**: Brutalist 报刊海报式封面（非对称左 `712px` 极简主标题光学居中区 + 右 `476px` 放大版 12 min 章节节奏索引表，中轴 `x=748`；v1.5 移除封面底线框、状态图例与 eyebrow 副说明）
-- **Title**: 粉笔虚线现象
-- **Subtitle**: 探究满足此现象的物理参数
-- **Content**: 基线 `develop @ 96d2d3e` · 2026-12-29 · 版本徽章 `V1.5`；左栏极简 `PHYSICS REPORT` 徽章 + 主标题 + 副标题；右栏放大 `12 MIN AGENDA · 22 SLIDES` 议程表（标题/章节 `18px`，页码时长 `15px`，合计 12.0 min）。
+- **Title**: 粉笔虚线现象 / 探究满足此现象的物理参数
+- **Content**: 版本徽章 `V1.6`；右栏 `12 MIN AGENDA · 26 SLIDES` 同步映射 P02–P26。
+
+### Part 1: 题目背景、文献空白、研究思路与预实验（P02–P06）
+- **P02** `研究背景与文献脉络`（`已完成`）：官方命题 + 4 大文献脉络（Rabinowicz / 动态摩擦 / Painlevé-sprag-slip / IPT 2023 & 类比）
+- **P03** `已有研究张力与核心空白`（`已完成`）：3 组核心张力并排对照 + 底部核心研究空白块
+- **P04** `本研究思路与四项任务`（`已完成`）：分环节解耦策略 + T1–T4 递进任务卡 + 4 步推进路线
+- **P05** `五层物理量因果链`（`已完成`, `pipeline_with_stages`）：驱动 → 接触摩擦 → 沉积候选 → 足迹成像 → 零先验盲测与留出
+- **P06** `手绘复现现象预实验`（`探索初测`）：无副标题、无底 4 卡、放大双图 + 侧偏/不规则 → 限制横向自由度与受控刚性滑台逻辑块
+
+### Part 2: 理论建模、最新版装置与能量闭合（P07–P10）
+- **P07** `v4 四自由度动力学模型`（`已完成`）：仅保留 v4 四模块详述 + 广义坐标速查 + 三类边界事件区分
+- **P08** `最新版实验装置多视角总览`（`已完成`）：`cad_v4r4_planA_multiview.png` 4 视角组合 + 方案 A 3DP 参数/阻尼闭环卡片
+- **P09** `v4 动力学与四项能量闭合`（`已完成`）：删旧图、EQ1 逐项标识、EQ2 放大、双本构功去向对照与「变载耦合 vs 活性泄漏」论证
+- **P10** `M1 与 M2 沉积律与简并发现`（原 P06）
+
+### Part 3–10（原 P07–P22 顺延为 P11–P26，内容沿用 v1.5，页码/引用已同步）
+
+#### (Archived v1.1–v1.5 outline retained below for traceability)
 
 ### Part 1: 题目陈述、文献张力与探索性观测
 #### Slide 02 - 题目命题与全链路因果框架
