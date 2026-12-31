@@ -10,11 +10,11 @@
     <text x="48" y="55" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">IYPT / CHALK TRICK</text>
     <text x="234" y="55" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">最终汇报修订稿 · 学术答辩</text>
     <rect x="836" y="34" width="150" height="32" fill="#FFFFFF" />
-    <text x="911" y="55" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#5C6F7E">2026-12-29</text>
+    <text x="911" y="55" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#5C6F7E">2026-12-31</text>
     <rect x="996" y="34" width="176" height="32" fill="#FFFFFF" />
     <text x="1084" y="55" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#5C6F7E">develop @ 96d2d3e</text>
     <rect x="1182" y="34" width="62" height="32" fill="#C05227" />
-    <text x="1213" y="55" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#FFFFFF">V1.6</text>
+    <text x="1213" y="55" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#FFFFFF">V1.7</text>
   </g>
 
   <g id="cover-hero">

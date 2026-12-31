@@ -7,7 +7,7 @@
   <g id="p02-header">
     <rect x="36" y="13" width="84" height="24" fill="#2E6B8A" />
     <text x="78" y="30" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#FFFFFF">SEC 01</text>
-    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">研究背景调查与四大文献脉络</text>
+    <text x="132" y="30" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" font-weight="bold" fill="#2E6B8A">研究背景调查与文献演进脉络</text>
     <rect x="1086" y="13" width="82" height="24" fill="#2A8278" />
     <text x="1127" y="30" text-anchor="middle" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">已完成</text>
     <rect x="1176" y="13" width="68" height="24" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
@@ -16,56 +16,85 @@
   </g>
 
   <g id="p02-title">
-    <text x="36" y="82" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#2E6B8A">研究背景调查：从课堂演示到四大摩擦动力学文献脉络</text>
-    <text x="36" y="106" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#5C6F7E">专门针对粉笔虚线的同行评议系统研究几近空白，必须借重黏滑摩擦、动态本构与非光滑碰撞三大成熟传统。</text>
-    <line x1="36" y1="116" x2="1244" y2="116" stroke="#DDE4EA" stroke-width="1" />
+    <text x="36" y="80" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" font-weight="bold" fill="#2E6B8A">研究背景调查：按时间与逻辑演进的四阶段文献脉络</text>
+    <text x="36" y="104" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#5C6F7E">直接针对粉笔虚线的同行评议研究几近空白，按 1895–2024 演进梳理从经典奠基到赛题定量的四阶段脉络。</text>
+    <line x1="36" y1="114" x2="1244" y2="114" stroke="#DDE4EA" stroke-width="1" />
   </g>
 
   <g id="p02-problem-banner">
-    <rect x="36" y="130" width="1208" height="62" fill="#EEF4F7" />
-    <rect x="36" y="130" width="6" height="62" fill="#2E6B8A" />
+    <rect x="36" y="124" width="1208" height="56" fill="#EEF4F7" />
+    <rect x="36" y="124" width="6" height="56" fill="#2E6B8A" />
     
-  <g transform="translate(56.0, 150.0) scale(0.9166666666666666)" fill="none" stroke="#2E6B8A" stroke-width="2">
+  <g transform="translate(54.0, 141.0) scale(0.9166666666666666)" fill="none" stroke="#2E6B8A" stroke-width="2">
     <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
     <path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" />
     <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
   </g>
-    <text x="88" y="154" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">OFFICIAL PROBLEM · IYPT / CUPT &amp; IPT 2023 "THE CHALK TRICK"</text>
-    <text x="88" y="178" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" fill="#3D4B57">连续拖动粉笔却留下周期性点序列（Walter Lewin 钝角“推划”演示）；需研究支配此现象的物理参数，并拓展至其他书写材料与表面。</text>
+    <text x="86" y="145" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#2E6B8A">PROBLEM ORIGIN · 经典课堂演示（Walter Lewin）→ IPT 2023 &amp; IYPT / CUPT "THE CHALK TRICK"</text>
+    <text x="86" y="169" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" fill="#3D4B57">钝角“推划”连续拖动粉笔却留下周期性点序列；赛题要求揭示支配此现象的物理参数，并拓展至其他书写材料与表面。</text>
+  </g>
+
+  <g id="p02-timeline-spine">
+    <rect x="36" y="190" width="284" height="30" fill="#E4EDF2" />
+    <text x="178" y="210" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#2E6B8A">01 · 1895–1966 经典力学奠基</text>
+    <polygon points="326,199 338,205 326,211" fill="#2E6B8A" />
+
+    <rect x="344" y="190" width="284" height="30" fill="#E4EDF2" />
+    <text x="486" y="210" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#2E6B8A">02 · 1973–1999 动态本构升级</text>
+    <polygon points="634,199 646,205 634,211" fill="#2E6B8A" />
+
+    <rect x="652" y="190" width="284" height="30" fill="#E4EDF2" />
+    <text x="794" y="210" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#2E6B8A">03 · 2002–2016 离面碰撞与联测</text>
+    <polygon points="942,199 954,205 942,211" fill="#C05227" />
+
+    <rect x="960" y="190" width="284" height="30" fill="#F9EFEA" stroke="#C05227" stroke-width="1" />
+    <text x="1102" y="210" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" fill="#C05227">04 · 2023–2024 直面粉笔赛题</text>
   </g>
 
   <g id="p02-lit-grid">
-    <rect x="36" y="210" width="594" height="206" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
-    <rect x="36" y="210" width="594" height="36" fill="#E4EDF2" />
-    <rect x="36" y="210" width="46" height="36" fill="#2E6B8A" />
-    <text x="59" y="234" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#FFFFFF">01</text>
-    <text x="96" y="234" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#2E6B8A">经典黏滑锚点与微观接触结</text>
-    <text fill="#2E6B8A" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="56" y="274" font-weight="bold">• Rabinowicz (1956, 1958)</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="72" y="296">最早以粉笔点划线阐释黏滑：锐角画连续线、钝角推划储能</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="72" y="318">呈断续斑点，且握力越大滑距越短（μₛ &gt; μₖ 双值判据）。</text><text fill="#2E6B8A" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="56" y="348" font-weight="bold">• Bowden–Tabor (1939/50) &amp; Brace–Byerlee (1966)</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="72" y="370">微凸体接触结黏着—断裂循环；弹性储能失稳与地震同构，</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="72" y="392">奠定跨越十余量级的弹簧—滑块物理类比基础。</text><rect x="650" y="210" width="594" height="206" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
-    <rect x="650" y="210" width="594" height="36" fill="#E4EDF2" />
-    <rect x="650" y="210" width="46" height="36" fill="#2E6B8A" />
-    <text x="673" y="234" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#FFFFFF">02</text>
-    <text x="710" y="234" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#2E6B8A">动态摩擦本构：速率—状态与刷毛记忆</text>
-    <text fill="#2E6B8A" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="670" y="274" font-weight="bold">• Dieterich (1978/79) · Ruina (1983) · Marone (1998)</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="296">引入时间老化与速度弱化（a − b &lt; 0），给出稳滑失稳的</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="318">临界刚度判据 kcrit 与周期黏滑 / 慢滑移 / 稳滑分区。</text><text fill="#2E6B8A" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="670" y="348" font-weight="bold">• Heslot / Berthoud · Baumberger–Caroli (2006) · LuGre</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="370">揭示静接触期亚毫米蠕变对数老化，并提供可连续积分的</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="392">动态刷毛内态记忆与耗散核算语言。</text><rect x="36" y="434" width="594" height="206" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
-    <rect x="36" y="434" width="594" height="36" fill="#EEF4F7" />
-    <rect x="36" y="434" width="46" height="36" fill="#C05227" />
-    <text x="59" y="458" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#FFFFFF">03</text>
-    <text x="96" y="458" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#2E6B8A">刚性接触、Painlevé 悖论与离面碰撞</text>
-    <text fill="#C05227" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="56" y="498" font-weight="bold">• Painlevé (1895) · Leine–Brogliato–Nijmeijer (2002)</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="72" y="520">证明刚体 Coulomb 摩擦接触可发生解非唯一与撞跳周期运动，</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="72" y="542">在现实摩擦系数范围内即可诱发跳动（hopping / bouncing）。</text><text fill="#C05227" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="56" y="572" font-weight="bold">• Spurr (1961) · Champneys–Várkonyi (2016)</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="72" y="594">提出 sprag-slip 机制：法切几何耦合等效负刚度失稳，直接以</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="72" y="616">“推粉笔”为例主张离面腾空（lift-off）与碰撞是关键成分。</text><rect x="650" y="434" width="594" height="206" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
-    <rect x="650" y="434" width="594" height="36" fill="#EEF4F7" />
-    <rect x="650" y="434" width="46" height="36" fill="#2E6B8A" />
-    <text x="673" y="458" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="bold" fill="#FFFFFF">04</text>
-    <text x="710" y="458" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#2E6B8A">直面粉笔报告与跨系统测量范式</text>
-    <text fill="#2E6B8A" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="670" y="498" font-weight="bold">• IPT 2023 源报告 (2903) &amp; Sundström (2024)</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="520">前者用橡胶梁模拟手柔度并做三阶段循环；后者用 1D 弹簧</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="542">拟合点距—速度线性关系（r = 0.99），均停留在双系数假设。</text><text fill="#2E6B8A" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="670" y="572" font-weight="bold">• 弓弦分区 / 刹车尖叫 / 高速摄影与声学</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="594">借鉴 Schelleng 力—速分区图思想，及 Rubinstein–Fineberg</text><text fill="#3D4B57" font-size="14" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="616">高速成像与 Akay 摩擦声学联测范式（多机制防欠定教训）。</text></g>
+    <rect x="36" y="230" width="592" height="198" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="36" y="230" width="592" height="34" fill="#E4EDF2" />
+    <rect x="36" y="230" width="42" height="34" fill="#2E6B8A" />
+    <text x="57" y="252" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">01</text>
+    <text x="90" y="252" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#2E6B8A">经典奠基：刚体接触悖论与黏滑框架</text>
+    <text x="612" y="252" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#5C6F7E">1895–1966</text>
+    <text fill="#2E6B8A" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="54" y="291" font-weight="bold">• Painlevé (1895) → Bowden–Tabor (1939, 1950)</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="70" y="313">前者揭示刚体 Coulomb 接触可致解非唯一（悖论源头）；后者</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="70" y="335">建立微凸体接触结黏着—断裂图像，阐明真实接触面积起源。</text><text fill="#2E6B8A" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="54" y="366" font-weight="bold">• Rabinowicz (1956, 1958) · Spurr (1961) · Brace–Byerlee (1966)</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="70" y="388">Rabinowicz 首以钝角推粉笔说明 μₛ &gt; μₖ 黏滑；Spurr 提出法切</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="70" y="410">耦合 sprag-slip；Brace–Byerlee 确立跨量级弹簧—滑块储能范式。</text><polygon points="635,321 646,329 635,337" fill="#2E6B8A" />
+
+    <rect x="652" y="230" width="592" height="198" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="652" y="230" width="592" height="34" fill="#E4EDF2" />
+    <rect x="652" y="230" width="42" height="34" fill="#2E6B8A" />
+    <text x="673" y="252" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">02</text>
+    <text x="706" y="252" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#2E6B8A">动态摩擦升级：速度弱化、老化与模式分区</text>
+    <text x="1228" y="252" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#5C6F7E">1973–1999</text>
+    <text fill="#2E6B8A" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="670" y="291" font-weight="bold">• Schelleng (1973) → Dieterich (1978, 1979) · Ruina (1983)</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="313">弓弦力—速分区图提供模式界定范式；Dieterich–Ruina 建立</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="335">速率—状态摩擦律，引入时间老化与速度弱化（a − b &lt; 0）。</text><text fill="#2E6B8A" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="670" y="366" font-weight="bold">• Heslot (1994) · LuGre (1995) · Marone (1998) · Berthoud (1999)</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="388">揭示静接触亚毫米蠕变对数老化，给出稳滑临界刚度 kcrit 分区，</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="410">并以 LuGre 刷毛内态提供可连续积分与耗散核算的力学语言。</text><line x1="948" y1="428" x2="948" y2="435" stroke="#2E6B8A" stroke-width="1.5" />
+    <line x1="948" y1="435" x2="332" y2="435" stroke="#2E6B8A" stroke-width="1.5" />
+    <polygon points="326,435 338,435 332,442" fill="#2E6B8A" />
+
+    <rect x="36" y="442" width="592" height="198" fill="#FFFFFF" stroke="#DDE4EA" stroke-width="1" />
+    <rect x="36" y="442" width="592" height="34" fill="#EEF4F7" />
+    <rect x="36" y="442" width="42" height="34" fill="#2E6B8A" />
+    <text x="57" y="464" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">03</text>
+    <text x="90" y="464" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#2E6B8A">机制融合与现代联测：离面碰撞与粉笔理论</text>
+    <text x="612" y="464" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#5C6F7E">2002–2016</text>
+    <text fill="#2E6B8A" font-size="13" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="54" y="503" font-weight="bold">• Leine (2002) · Akay (2002) · Fineberg (2004) · Baumberger (2006)</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="70" y="525">证明摩擦碰撞可诱发跳动周期（hopping）；建立摩擦声学、高速</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="70" y="547">脱黏前沿成像与现代干摩擦统一框架（含多机制防欠定教训）。</text><text fill="#2E6B8A" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="54" y="578" font-weight="bold">• Champneys–Várkonyi (2016)（承接 Painlevé 与 Spurr 路线）</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="70" y="600">直接以“推粉笔”为核心实例，提出 sprag-slip / reverse chatter，</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="70" y="622">主张离面腾空（lift-off）与碰撞是周期虚线的关键几何成分。</text><polygon points="635,533 646,541 635,549" fill="#C05227" />
+
+    <rect x="652" y="442" width="592" height="198" fill="#FFFFFF" stroke="#CFD8DF" stroke-width="1" />
+    <rect x="652" y="442" width="592" height="34" fill="#F9EFEA" />
+    <rect x="652" y="442" width="42" height="34" fill="#C05227" />
+    <text x="673" y="464" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">04</text>
+    <text x="706" y="464" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="bold" fill="#C05227">直面粉笔赛题：IPT 定量尝试与未竟边界</text>
+    <text x="1228" y="464" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="bold" fill="#C05227">2023–2024</text>
+    <text fill="#C05227" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="670" y="503" font-weight="bold">• IPT 2023 源报告 (2903)</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="525">以弹性橡胶梁模拟人手柔度，构建“黏—跳—画”三阶段循环，</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="547">辅以斜面实测 μₛ、μₖ 与梁刚度标定，定量估算虚线节距。</text><text fill="#C05227" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="670" y="578" font-weight="bold">• Sundström (2024)</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="600">以 1D 弹簧—变摩擦力拟合点距—速度线性律（r = 0.99）并搭</text><text fill="#3D4B57" font-size="13.5" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" x="686" y="622">装置复现；但两者均止步于双系数 Coulomb，缺离面与成像闭环。</text></g>
 
   <g id="p02-takeaway">
-    <rect x="36" y="652" width="1208" height="30" fill="#E4EDF2" />
-    <rect x="36" y="652" width="6" height="30" fill="#2E6B8A" />
-    <text x="54" y="672" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">现状小结：直接面向“粉笔虚线”的定量实验—模型对照主要见于 IPT 参赛报告，尚缺同行评议全链路闭环研究。</text>
+    <rect x="36" y="650" width="1208" height="30" fill="#E4EDF2" />
+    <rect x="36" y="650" width="6" height="30" fill="#2E6B8A" />
+    <text x="54" y="670" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="bold" fill="#2E6B8A">演进小结：跨越百年已具备黏滑、动态本构与离面碰撞工具，但直面“粉笔虚线”仍止步于 IPT 双系数模型，尚缺同行评议全链路闭环。</text>
   </g>
 
   <g id="p02-footer">
     <line x1="36" y1="690" x2="1244" y2="690" stroke="#2E6B8A" stroke-width="1" />
-    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.6 · develop @ 96d2d3e</text>
-    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：文献综述 literature-review.md §1–7</text>
+    <text x="36" y="709" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">粉笔虚线（Chalk Trick）最终汇报修订稿 v1.7 · develop @ 96d2d3e</text>
+    <text x="1244" y="709" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#7A8B99">来源：docs/文献综述（粉笔虚线现象文献综述）§1–8</text>
   </g>
 </svg>
